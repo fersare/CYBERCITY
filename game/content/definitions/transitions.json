@@ -1,0 +1,233 @@
+{
+  "schema_version": 1,
+  "transitions": [
+    {
+      "transition_id": "district_corporate_entry",
+      "file": "res://assets/transitions/district_corporate_entry_v1.png",
+      "trigger": "gallery",
+      "label_key": "transition.district_corporate_entry"
+    },
+    {
+      "transition_id": "district_crisis",
+      "file": "res://assets/transitions/district_crisis_v1.png",
+      "trigger": "gallery",
+      "label_key": "transition.district_crisis"
+    },
+    {
+      "transition_id": "district_industrial_entry",
+      "file": "res://assets/transitions/district_industrial_entry_v1.png",
+      "trigger": "gallery",
+      "label_key": "transition.district_industrial_entry"
+    },
+    {
+      "transition_id": "district_port_entry",
+      "file": "res://assets/transitions/district_port_entry_v1.png",
+      "trigger": "gallery",
+      "label_key": "transition.district_port_entry"
+    },
+    {
+      "transition_id": "district_street_entry",
+      "file": "res://assets/transitions/district_street_entry_v1.png",
+      "trigger": "map_entry:alley_neon_docks",
+      "label_key": "transition.district_street_entry"
+    },
+    {
+      "transition_id": "faction_control_shift",
+      "file": "res://assets/transitions/faction_control_shift_v1.png",
+      "trigger": "gallery",
+      "label_key": "transition.faction_control_shift"
+    },
+    {
+      "transition_id": "weather_time_shift",
+      "file": "res://assets/transitions/weather_time_shift_v1.png",
+      "trigger": "gallery",
+      "label_key": "transition.weather_time_shift"
+    },
+    {
+      "transition_id": "world_director_news",
+      "file": "res://assets/transitions/world_director_news_v1.png",
+      "trigger": "gallery",
+      "label_key": "transition.world_director_news"
+    },
+    {
+      "transition_id": "cyberware_feedback",
+      "file": "res://assets/transitions/cyberware_feedback_v1.png",
+      "trigger": "nids:dissociative",
+      "label_key": "transition.cyberware_feedback"
+    },
+    {
+      "transition_id": "false_threat_detection",
+      "file": "res://assets/transitions/false_threat_detection_v1.png",
+      "trigger": "nids:unstable",
+      "label_key": "transition.false_threat_detection"
+    },
+    {
+      "transition_id": "identity_collapse",
+      "file": "res://assets/transitions/identity_collapse_v1.png",
+      "trigger": "nids:collapse",
+      "label_key": "transition.identity_collapse"
+    },
+    {
+      "transition_id": "memory_fragmentation",
+      "file": "res://assets/transitions/memory_fragmentation_v1.png",
+      "trigger": "nids:fractured",
+      "label_key": "transition.memory_fragmentation"
+    },
+    {
+      "transition_id": "microglitch",
+      "file": "res://assets/transitions/microglitch_v1.png",
+      "trigger": "nids:strained",
+      "label_key": "transition.microglitch"
+    },
+    {
+      "transition_id": "overclock",
+      "file": "res://assets/transitions/overclock_v1.png",
+      "trigger": "overclock_started",
+      "label_key": "transition.overclock"
+    },
+    {
+      "transition_id": "boss_arrival",
+      "file": "res://assets/transitions/boss_arrival_v1.png",
+      "trigger": "boss_arrival",
+      "label_key": "transition.boss_arrival"
+    },
+    {
+      "transition_id": "cero_entrance",
+      "file": "res://assets/transitions/cero_entrance_v1.png",
+      "trigger": "gallery",
+      "label_key": "transition.cero_entrance"
+    },
+    {
+      "transition_id": "defeat_retention",
+      "file": "res://assets/transitions/defeat_retention_v1.png",
+      "trigger": "combat_defeat",
+      "label_key": "transition.defeat_retention"
+    },
+    {
+      "transition_id": "enemy_detection",
+      "file": "res://assets/transitions/enemy_detection_v1.png",
+      "trigger": "detection_alert",
+      "label_key": "transition.enemy_detection"
+    },
+    {
+      "transition_id": "environmental_telegraph",
+      "file": "res://assets/transitions/environmental_telegraph_v1.png",
+      "trigger": "gallery",
+      "label_key": "transition.environmental_telegraph"
+    },
+    {
+      "transition_id": "victory_escape",
+      "file": "res://assets/transitions/victory_escape_v1.png",
+      "trigger": "combat_victory",
+      "label_key": "transition.victory_escape"
+    },
+    {
+      "transition_id": "cargo_terminal",
+      "file": "res://assets/transitions/cargo_terminal_v1.png",
+      "trigger": "gallery",
+      "label_key": "transition.cargo_terminal"
+    },
+    {
+      "transition_id": "elevated_highway",
+      "file": "res://assets/transitions/elevated_highway_v1.png",
+      "trigger": "gallery",
+      "label_key": "transition.elevated_highway"
+    },
+    {
+      "transition_id": "ferry_water_transport",
+      "file": "res://assets/transitions/ferry_water_transport_v1.png",
+      "trigger": "gallery",
+      "label_key": "transition.ferry_water_transport"
+    },
+    {
+      "transition_id": "hidden_market_clinic",
+      "file": "res://assets/transitions/hidden_market_clinic_v1.png",
+      "trigger": "gallery",
+      "label_key": "transition.hidden_market_clinic"
+    },
+    {
+      "transition_id": "infrastructure_descent",
+      "file": "res://assets/transitions/infrastructure_descent_v1.png",
+      "trigger": "gallery",
+      "label_key": "transition.infrastructure_descent"
+    },
+    {
+      "transition_id": "location_entry_gate",
+      "file": "res://assets/transitions/location_entry_gate_v1.png",
+      "trigger": "gallery",
+      "label_key": "transition.location_entry_gate"
+    },
+    {
+      "transition_id": "metro_car_interior",
+      "file": "res://assets/transitions/metro_car_interior_v1.png",
+      "trigger": "gallery",
+      "label_key": "transition.metro_car_interior"
+    },
+    {
+      "transition_id": "metro_high_speed_tunnel",
+      "file": "res://assets/transitions/metro_high_speed_tunnel_v1.png",
+      "trigger": "gallery",
+      "label_key": "transition.metro_high_speed_tunnel"
+    },
+    {
+      "transition_id": "metro_platform_arrival",
+      "file": "res://assets/transitions/metro_platform_arrival_v1.png",
+      "trigger": "gallery",
+      "label_key": "transition.metro_platform_arrival"
+    },
+    {
+      "transition_id": "metro_station_arrival",
+      "file": "res://assets/transitions/metro_station_arrival_v1.png",
+      "trigger": "gallery",
+      "label_key": "transition.metro_station_arrival"
+    },
+    {
+      "transition_id": "security_checkpoint",
+      "file": "res://assets/transitions/security_checkpoint_v1.png",
+      "trigger": "gallery",
+      "label_key": "transition.security_checkpoint"
+    },
+    {
+      "transition_id": "taxi_cabin_retrovisor",
+      "file": "res://assets/transitions/taxi_cabin_retrovisor_v1.png",
+      "trigger": "gallery",
+      "label_key": "transition.taxi_cabin_retrovisor"
+    },
+    {
+      "transition_id": "taxi_window_rain",
+      "file": "res://assets/transitions/taxi_window_rain_v1.png",
+      "trigger": "gallery",
+      "label_key": "transition.taxi_window_rain"
+    },
+    {
+      "transition_id": "undercity_service_tunnel",
+      "file": "res://assets/transitions/undercity_service_tunnel_v1.png",
+      "trigger": "gallery",
+      "label_key": "transition.undercity_service_tunnel"
+    },
+    {
+      "transition_id": "walk_connection_alley",
+      "file": "res://assets/transitions/walk_connection_alley_v1.png",
+      "trigger": "gallery",
+      "label_key": "transition.walk_connection_alley"
+    },
+    {
+      "transition_id": "walk_elevated_walkway_night",
+      "file": "res://assets/transitions/walk_elevated_walkway_night_v1.png",
+      "trigger": "gallery",
+      "label_key": "transition.walk_elevated_walkway_night"
+    },
+    {
+      "transition_id": "walk_urban_crossroad",
+      "file": "res://assets/transitions/walk_urban_crossroad_v1.png",
+      "trigger": "gallery",
+      "label_key": "transition.walk_urban_crossroad"
+    },
+    {
+      "transition_id": "water_energy_plant",
+      "file": "res://assets/transitions/water_energy_plant_v1.png",
+      "trigger": "gallery",
+      "label_key": "transition.water_energy_plant"
+    }
+  ]
+}

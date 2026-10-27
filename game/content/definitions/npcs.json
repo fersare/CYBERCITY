@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "npcs": [
+    {
+      "npc_id": "alley_guard",
+      "label_key": "npc.alley_guard",
+      "kind": "guard",
+      "patrol": [{"x": 70, "y": 30}, {"x": 70, "y": 70}, {"x": 40, "y": 70}, {"x": 40, "y": 30}],
+      "speed": 6.0,
+      "vision_range": 25.0,
+      "vision_half_angle": 35.0,
+      "perception": 10.0,
+      "takedown_xp": 20
+    },
+    {
+      "npc_id": "dock_worker",
+      "label_key": "npc.dock_worker",
+      "kind": "civilian",
+      "patrol": [],
+      "speed": 3.0,
+      "vision_range": 12.0,
+      "vision_half_angle": 40.0,
+      "perception": 4.0,
+      "takedown_xp": 0
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "statuses": [
+    {"status_id": "training_burning", "duration_ticks": 180, "tick_interval": 60, "damage_per_tick": 4, "damage_type": "thermal", "max_stacks": 3},
+    {"status_id": "training_shocked", "duration_ticks": 120, "tick_interval": 60, "damage_per_tick": 2, "damage_type": "electric", "max_stacks": 1},
+    {"status_id": "training_weakened", "duration_ticks": 180, "tick_interval": 0, "damage_per_tick": 0, "damage_type": "neural", "max_stacks": 1}
+  ]
+}

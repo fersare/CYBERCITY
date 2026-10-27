@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "properties": [
+    {"property_id":"prop_cheap_room","name":"Habitación cápsula","kind":"cheap_room","price":12000,"sector_id":"sector_street","location_id":"loc_neon_market","benefits":["rest","storage"],"storage":20,"security":1},
+    {"property_id":"prop_apartment","name":"Apartamento Nexus","kind":"apartment","price":38000,"sector_id":"sector_street","location_id":"loc_neon_market","benefits":["rest","storage","social"],"storage":40,"security":2},
+    {"property_id":"prop_workshop","name":"Taller Industrial","kind":"workshop","price":72000,"sector_id":"sector_industrial","location_id":"loc_industrial_plant","benefits":["rest","storage","crafting","garage"],"storage":80,"security":2},
+    {"property_id":"prop_secure_condo","name":"Condominio Aegis","kind":"secure_condo","price":125000,"sector_id":"sector_corporate","location_id":"loc_corporate_plaza","benefits":["rest","storage","garage","security"],"storage":70,"security":4},
+    {"property_id":"prop_penthouse","name":"Penthouse Helix","kind":"penthouse","price":250000,"sector_id":"sector_corporate","location_id":"loc_corporate_plaza","benefits":["rest","storage","garage","security","social"],"storage":100,"security":5},
+    {"property_id":"prop_safehouse","name":"Refugio del Puerto","kind":"safehouse","price":96000,"sector_id":"sector_port","location_id":"loc_port_repair","benefits":["rest","storage","garage","heat_decay"],"storage":60,"security":4}
+  ]
+}

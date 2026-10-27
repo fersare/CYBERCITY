@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "events": [
+    {"event_id": "ev_found_credits", "label_key": "travel_event.found_credits", "weight": 5, "effects": {"credits_min": 20, "credits_max": 60, "minutes": 0, "discover": ""}},
+    {"event_id": "ev_informant", "label_key": "travel_event.informant", "weight": 3, "effects": {"credits_min": 0, "credits_max": 0, "minutes": 10, "discover": "loc_hidden_antenna"}},
+    {"event_id": "ev_delay", "label_key": "travel_event.delay", "weight": 4, "effects": {"credits_min": 0, "credits_max": 0, "minutes": 30, "discover": ""}}
+  ]
+}

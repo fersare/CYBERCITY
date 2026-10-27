@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "cost": {"low_ceiling": 10, "mid_ceiling": 15, "low_cost": 1, "mid_cost": 2, "high_cost": 3},
+  "attributes": [
+    {"attribute_id": "strength", "label_key": "attribute.strength", "description_key": "attribute.strength.desc", "min_value": 1, "max_value": 20},
+    {"attribute_id": "agility", "label_key": "attribute.agility", "description_key": "attribute.agility.desc", "min_value": 1, "max_value": 20},
+    {"attribute_id": "endurance", "label_key": "attribute.endurance", "description_key": "attribute.endurance.desc", "min_value": 1, "max_value": 20},
+    {"attribute_id": "technique", "label_key": "attribute.technique", "description_key": "attribute.technique.desc", "min_value": 1, "max_value": 20},
+    {"attribute_id": "intelligence", "label_key": "attribute.intelligence", "description_key": "attribute.intelligence.desc", "min_value": 1, "max_value": 20},
+    {"attribute_id": "neural_integrity", "label_key": "attribute.neural_integrity", "description_key": "attribute.neural_integrity.desc", "min_value": 1, "max_value": 20}
+  ]
+}

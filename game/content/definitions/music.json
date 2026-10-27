@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "tracks": [
+    {
+      "track_id": "music_main_menu",
+      "title": "Cyber City Awakening",
+      "file": "res://assets/audio/music/music_main_menu.mp3",
+      "contexts": ["menu"]
+    },
+    {
+      "track_id": "music_character_creation",
+      "title": "Nobody in the Megacity",
+      "file": "res://assets/audio/music/music_character_creation.mp3",
+      "contexts": ["creator"]
+    },
+    {
+      "track_id": "music_tp_01",
+      "title": "TP 1",
+      "file": "res://assets/audio/music/music_tp_01.mp3",
+      "playlist": "tp_random",
+      "contexts": ["gameplay"]
+    },
+    {
+      "track_id": "music_tp_02",
+      "title": "TP 2",
+      "file": "res://assets/audio/music/music_tp_02.mp3",
+      "playlist": "tp_random",
+      "contexts": ["gameplay"]
+    },
+    {
+      "track_id": "music_tp_03",
+      "title": "TP 3",
+      "file": "res://assets/audio/music/music_tp_03.mp3",
+      "playlist": "tp_random",
+      "contexts": ["gameplay"]
+    },
+    {
+      "track_id": "music_tp_04",
+      "title": "TP 4",
+      "file": "res://assets/audio/music/music_tp_04.mp3",
+      "playlist": "tp_random",
+      "contexts": ["gameplay"]
+    },
+    {
+      "track_id": "music_tpl_01",
+      "title": "TPL 1",
+      "file": "res://assets/audio/music/music_tpl_01.mp3",
+      "playlist": "tp_random",
+      "contexts": ["gameplay"]
+    }
+  ],
+  "playlists": {
+    "tp_random": {
+      "shuffle": true,
+      "tracks": [
+        "music_tp_01",
+        "music_tp_02",
+        "music_tp_03",
+        "music_tp_04",
+        "music_tpl_01"
+      ]
+    }
+  },
+  "contexts": {
+    "menu": {"track_id": "music_main_menu"},
+    "creator": {"track_id": "music_character_creation"},
+    "gameplay": {"playlist_id": "tp_random"}
+  }
+}

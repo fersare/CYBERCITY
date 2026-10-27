@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "inter_sector_distance": 80.0,
+  "modes": [
+    {"mode_id": "walk", "label_key": "travel.walk", "minutes_per_unit": 2.0, "credits_per_unit": 0, "risk": 0.02, "event_chance": 0.10, "transition": "walk_urban_crossroad", "tags": ["street"]},
+    {"mode_id": "metro", "label_key": "travel.metro", "minutes_per_unit": 0.8, "credits_per_unit": 2, "risk": 0.05, "event_chance": 0.15, "transition": "metro_station_arrival", "tags": ["transport"]},
+    {"mode_id": "taxi", "label_key": "travel.taxi", "minutes_per_unit": 1.0, "credits_per_unit": 5, "risk": 0.03, "event_chance": 0.12, "transition": "taxi_window_rain", "tags": ["transport"]},
+    {"mode_id": "vehicle", "label_key": "travel.vehicle", "minutes_per_unit": 0.6, "credits_per_unit": 0, "requires_owned_vehicle": true, "risk": 0.08, "event_chance": 0.18, "transition": "elevated_highway", "tags": ["transport", "personal"]},
+    {"mode_id": "underground", "label_key": "travel.underground", "minutes_per_unit": 1.2, "credits_per_unit": 1, "risk": 0.10, "event_chance": 0.20, "transition": "undercity_service_tunnel", "tags": ["clandestine"]}
+  ]
+}

@@ -1,0 +1,28 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import os from 'node:os';
+import crypto from 'node:crypto';
+import {spawnSync} from 'node:child_process';
+const root=path.resolve(import.meta.dirname,'..');
+const target=fs.mkdtempSync(path.join(os.tmpdir(),'cybercity-v6-publication-'));
+const manifest=path.resolve(root,process.argv[2]);
+const publish=args=>spawnSync(process.execPath,[path.join(root,'tools/publish_map_v6.mjs'),`--target=${target}`,...args],{encoding:'utf8'});
+const files=['locations.json','map_routes.json'];
+const hash=file=>crypto.createHash('sha256').update(fs.readFileSync(file)).digest('hex');
+for(const name of files)fs.copyFileSync(path.join(root,'game/content/definitions',name),path.join(target,name));
+const before=files.map(n=>hash(path.join(target,n)));
+assert.notEqual(publish([]).status,0);
+const stale=JSON.parse(fs.readFileSync(manifest));
+stale.files['map_routes.json']='stale';
+const stalePath=path.join(target,'stale-review.json');
+fs.writeFileSync(stalePath,JSON.stringify(stale));
+assert.notEqual(publish([`--approval=${stalePath}`]).status,0);
+assert.deepEqual(files.map(n=>hash(path.join(target,n))),before);
+assert.notEqual(publish([`--approval=${manifest}`,'--inject-after-first']).status,0);
+assert.deepEqual(files.map(n=>hash(path.join(target,n))),before,'Partial publication must restore both catalogs');
+const success=publish([`--approval=${manifest}`]);
+assert.equal(success.status,0,success.stderr);
+assert.deepEqual(files.map(n=>hash(path.join(target,n))),files.map(n=>hash(path.join(root,'design/map_v6/candidate',n))));
+console.log(JSON.stringify({status:'PASS',missing_review_rejected:true,stale_review_rejected:true,rollback:true,
+ exact_pair_published:true,isolated_target:target}));

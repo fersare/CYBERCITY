@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "tables": [
+    {
+      "table_id": "loot_street_cache",
+      "rolls": 2,
+      "entries": [
+        {"entry_id": "street_medkit", "kind": "item", "item_id": "medkit", "weight": 10, "min_qty": 1, "max_qty": 2, "context_tags": []},
+        {"entry_id": "street_credits", "kind": "credits", "weight": 8, "min_qty": 50, "max_qty": 150, "context_tags": []},
+        {"entry_id": "street_ammo", "kind": "item", "item_id": "ammo_pistol", "weight": 8, "min_qty": 6, "max_qty": 12, "context_tags": []},
+        {"entry_id": "street_scrap", "kind": "item", "item_id": "mat_mechanical", "weight": 7, "min_qty": 1, "max_qty": 3, "context_tags": []},
+        {"entry_id": "street_blade", "kind": "weapon", "weapon_id": "w_street_machete", "weight": 2, "min_qty": 1, "max_qty": 1, "condition_pool": ["used", "damaged"], "context_tags": ["combat_tier_1"]}
+      ]
+    },
+    {
+      "table_id": "loot_gang_drop",
+      "rolls": 3,
+      "entries": [
+        {"entry_id": "gang_credits", "kind": "credits", "weight": 10, "min_qty": 100, "max_qty": 300, "context_tags": []},
+        {"entry_id": "gang_pistol", "kind": "weapon", "weapon_id": "w_volk_snub", "weight": 3, "min_qty": 1, "max_qty": 1, "condition_pool": ["used", "good"], "context_tags": ["combat_tier_1"]},
+        {"entry_id": "gang_shells", "kind": "item", "item_id": "ammo_shell", "weight": 6, "min_qty": 2, "max_qty": 6, "context_tags": []},
+        {"entry_id": "gang_chems", "kind": "item", "item_id": "mat_chemical", "weight": 5, "min_qty": 1, "max_qty": 2, "context_tags": []},
+        {"entry_id": "gang_nested", "kind": "table", "table_id": "loot_street_cache", "weight": 3, "min_qty": 1, "max_qty": 1, "context_tags": []}
+      ]
+    },
+    {
+      "table_id": "loot_corpo_cache",
+      "rolls": 2,
+      "entries": [
+        {"entry_id": "corpo_credits", "kind": "credits", "weight": 10, "min_qty": 400, "max_qty": 900, "context_tags": ["corporate"]},
+        {"entry_id": "corpo_rifle", "kind": "weapon", "weapon_id": "w_volk_carbine", "weight": 2, "min_qty": 1, "max_qty": 1, "condition_pool": ["good", "pristine"], "context_tags": ["corporate", "combat_tier_2"]},
+        {"entry_id": "corpo_electronics", "kind": "item", "item_id": "mat_electronic", "weight": 7, "min_qty": 2, "max_qty": 4, "context_tags": ["corporate"]},
+        {"entry_id": "corpo_optic", "kind": "mod", "mod_id": "mod_optic_reflex", "weight": 3, "min_qty": 1, "max_qty": 1, "context_tags": ["corporate"]}
+      ]
+    },
+    {
+      "table_id": "loot_clinic_stash",
+      "rolls": 2,
+      "entries": [
+        {"entry_id": "clinic_medkit", "kind": "item", "item_id": "medkit", "weight": 10, "min_qty": 1, "max_qty": 3, "context_tags": ["clinic"]},
+        {"entry_id": "clinic_neural", "kind": "item", "item_id": "mat_neural", "weight": 4, "min_qty": 1, "max_qty": 2, "context_tags": ["clinic"]},
+        {"entry_id": "clinic_armor", "kind": "armor", "armor_id": "a_street_weave", "weight": 2, "min_qty": 1, "max_qty": 1, "condition_pool": ["good"], "context_tags": ["clinic"]}
+      ]
+    }
+  ]
+}

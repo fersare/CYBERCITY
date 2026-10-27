@@ -1,10 +1,13 @@
 # Godot generated files
 game/.godot/
 game/android/
+.tooling/
 
 # Local exports and reports
 builds/
 reports/
+design/verification/**/*appdata*/
+design/verification/**/shader_cache/
 *.log
 *.tmp
 

@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "vendors": [
+    {
+      "vendor_id": "vendor_neon_market", "name": "Mercado Neón", "location_id": "loc_neon_market", "kind": "market", "opens": 6, "closes": 24,
+      "offers": [
+        {"item_id":"street_knife","price":90,"stock":2},{"item_id":"field_knife","price":260,"stock":1},{"item_id":"police_baton","price":180,"stock":2},
+        {"item_id":"hacking_deck","price":650,"stock":1},{"item_id":"medkit","price":120,"stock":5},{"item_id":"ammo_pistol","price":35,"stock":8},
+        {"item_id":"ammo_rifle","price":60,"stock":6},{"item_id":"ammo_shell","price":55,"stock":5},{"item_id":"mat_chemical","price":45,"stock":8},
+        {"item_id":"w_volk_snub","price":720,"stock":1},{"item_id":"w_street_machete","price":480,"stock":1},{"item_id":"a_street_weave","price":600,"stock":1}
+      ]
+    },
+    {
+      "vendor_id": "vendor_street_clinic", "name": "Clínica Vector", "location_id": "loc_street_clinic", "kind": "clinic", "opens": 0, "closes": 24,
+      "offers": [
+        {"item_id":"item_neuro_dampener","price":210,"stock":4},{"item_id":"cw_reflex_accelerator","price":4200,"stock":1},{"item_id":"cw_optical_camo","price":5100,"stock":1},
+        {"item_id":"cw_neural_interrupt","price":3800,"stock":1},{"item_id":"cw_grip_hands","price":1800,"stock":1},{"item_id":"cw_blood_filter","price":2900,"stock":1}
+      ]
+    },
+    {
+      "vendor_id": "vendor_corporate_clinic", "name": "Atria Biotechnics", "location_id": "loc_corporate_clinic", "kind": "clinic", "opens": 7, "closes": 22,
+      "offers": [
+        {"item_id":"cw_neural_firewall","price":6200,"stock":1},{"item_id":"cw_combat_spine","price":9800,"stock":1},{"item_id":"cw_synthetic_tendons","price":5700,"stock":1},
+        {"item_id":"cw_target_predictor","price":6500,"stock":1},{"item_id":"cw_dermal_shield","price":7100,"stock":1},{"item_id":"cw_combat_drone","price":11200,"stock":1},
+        {"item_id":"cw_pain_editor","price":8300,"stock":1},{"item_id":"cw_hydraulic_frame","price":10500,"stock":1}
+      ]
+    },
+    {
+      "vendor_id": "vendor_industrial_scrap", "name": "Patio Cero", "location_id": "loc_industrial_scrap", "kind": "workshop", "opens": 6, "closes": 24,
+      "offers": [
+        {"item_id":"toolkit","price":320,"stock":3},{"item_id":"mat_mechanical","price":35,"stock":12},{"item_id":"mat_electronic","price":70,"stock":10},
+        {"item_id":"mat_neural","price":140,"stock":5},{"item_id":"w_volk_scatter","price":1800,"stock":1},{"item_id":"w_volk_carbine","price":2300,"stock":1},
+        {"item_id":"w_volk_sledge","price":1250,"stock":1},{"item_id":"w_kestrel_breacher","price":4600,"stock":1},{"item_id":"a_volk_plate","price":2700,"stock":1}
+      ]
+    },
+    {
+      "vendor_id": "vendor_port_container", "name": "Terminal 47", "location_id": "loc_port_container", "kind": "market", "opens": 6, "closes": 24,
+      "offers": [
+        {"item_id":"corporate_pistol","price":850,"stock":1},{"item_id":"military_pistol","price":1600,"stock":1},{"item_id":"ammo_cell","price":110,"stock":4},
+        {"item_id":"mat_military","price":180,"stock":5},{"item_id":"w_kestrel_p9","price":1400,"stock":1},{"item_id":"w_kestrel_rifle_k7","price":5200,"stock":1},
+        {"item_id":"w_onom_exec","price":3200,"stock":1},{"item_id":"a_kestrel_shell","price":6800,"stock":1}
+      ]
+    },
+    {
+      "vendor_id": "vendor_darknet", "name": "NULL//BAZAAR", "location_id": "loc_hidden_antenna", "kind": "darknet", "opens": 0, "closes": 24,
+      "offers": [
+        {"item_id":"w_onom_marksman","price":6900,"stock":1},{"item_id":"w_onom_monoedge","price":7600,"stock":1},
+        {"item_id":"w_heliox_torchblade","price":9200,"stock":1},{"item_id":"w_oathkeeper","price":15000,"stock":1},{"item_id":"a_heliox_mesh","price":7200,"stock":1}
+      ]
+    }
+  ]
+}

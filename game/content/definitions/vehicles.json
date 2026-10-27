@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "vehicles": [
+    {"vehicle_id":"veh_kestrel_s1","name":"Kestrel S1","price":18000,"speed":58,"armor":22,"storage":18,"stealth":42,"handling":72,"security":35},
+    {"vehicle_id":"veh_volk_runner","name":"Volk Runner","price":28500,"speed":66,"armor":38,"storage":34,"stealth":30,"handling":62,"security":44},
+    {"vehicle_id":"veh_mirage_lumen","name":"Mirage Lumen","price":42000,"speed":74,"armor":26,"storage":16,"stealth":68,"handling":78,"security":61},
+    {"vehicle_id":"veh_heliox_courier","name":"Heliox Courier","price":53000,"speed":64,"armor":48,"storage":70,"stealth":28,"handling":54,"security":57},
+    {"vehicle_id":"veh_frsare_ghost","name":"FRSARE Ghost","price":78000,"speed":82,"armor":34,"storage":20,"stealth":86,"handling":88,"security":79},
+    {"vehicle_id":"veh_aegis_interceptor","name":"Aegis Interceptor","price":112000,"speed":88,"armor":72,"storage":24,"stealth":36,"handling":82,"security":90},
+    {"vehicle_id":"veh_dock_mastiff","name":"Dock Mastiff","price":69000,"speed":48,"armor":84,"storage":92,"stealth":12,"handling":42,"security":68},
+    {"vehicle_id":"veh_onom_vector","name":"ONOM Vector","price":165000,"speed":96,"armor":55,"storage":28,"stealth":74,"handling":94,"security":96}
+  ]
+}

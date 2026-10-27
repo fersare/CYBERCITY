@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "content_version": 3,
+  "banners": [
+    {"banner_id":"banner_corporate","name":"Ruptura de protocolo","category":"Corporativo","description":"La información cambia de manos. Iris abre una brecha en la red corporativa y decide qué merece salir a la luz.","alignment":"corporate","protagonist":"crew_iris_vale","background_id":"crew_iris_vale","figure_id":"crew_iris_vale","art_version":3,"text_safe_zone":[0.03,0.55,0.46,0.42],"pool":"mixed_v3","featured":["crew_iris_vale","crew_dax_mercer","crew_sena_cho"]},
+    {"banner_id":"banner_underground","name":"Sin dejar rastro","category":"Subterráneo","description":"Entre tejados y señales intervenidas, Rook convierte cada punto ciego en una salida.","alignment":"underground","protagonist":"crew_rook_ash","background_id":"crew_rook_ash","figure_id":"crew_rook_ash","art_version":3,"text_safe_zone":[0.03,0.55,0.46,0.42],"pool":"mixed_v3","featured":["crew_rook_ash","crew_nox_rivera","crew_mara_quill"]},
+    {"banner_id":"banner_independent","name":"Fuera de órbita","category":"Independiente","description":"Kael no espera permiso. Un operador independiente que transforma el impulso de la ciudad en ventaja.","alignment":"independent","protagonist":"crew_kael_orbit","background_id":"crew_kael_orbit","figure_id":"crew_kael_orbit","art_version":3,"text_safe_zone":[0.03,0.55,0.46,0.42],"pool":"mixed_v3","featured":["crew_kael_orbit","crew_yuna_tess","crew_elian_cross"]},
+    {"banner_id":"banner_faction","name":"La ciudad responde","category":"Facciones","description":"Vesper disputa el control de las calles. Liderazgo y presión táctica al servicio de una ciudad que no se rinde.","alignment":"faction","protagonist":"crew_vesper_kade","background_id":"crew_vesper_kade","figure_id":"crew_vesper_kade","art_version":3,"text_safe_zone":[0.03,0.55,0.46,0.42],"pool":"mixed_v3","featured":["crew_vesper_kade","crew_tomas_vek","crew_lia_morrow"]}
+  ]
+}

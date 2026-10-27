@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "treatments": [
+    {"treatment_id": "medication_dampener", "label_key": "treatment.medication_dampener", "description_key": "treatment.medication_dampener.desc", "kind": "medication", "clinic_required": false, "clinics": [], "credits_cost": 0, "material_costs": {}, "item_costs": {"item_neuro_dampener": 1}, "stress_delta": -30, "degradation_delta": 0, "degradation_floor": -1, "tags": ["medication"]},
+    {"treatment_id": "neural_therapy", "label_key": "treatment.neural_therapy", "description_key": "treatment.neural_therapy.desc", "kind": "therapy", "clinic_required": true, "clinics": [], "credits_cost": 800, "material_costs": {}, "item_costs": {}, "stress_delta": -10, "degradation_delta": -5, "degradation_floor": 20, "tags": ["therapy"]},
+    {"treatment_id": "deep_reset", "label_key": "treatment.deep_reset", "description_key": "treatment.deep_reset.desc", "kind": "reset", "clinic_required": true, "clinics": ["clinic_frsare_center"], "credits_cost": 3000, "material_costs": {}, "item_costs": {}, "stress_delta": -40, "degradation_delta": -20, "degradation_floor": 5, "tags": ["reset", "frsare"]},
+    {"treatment_id": "red_veil_experimental", "label_key": "treatment.red_veil_experimental", "description_key": "treatment.red_veil_experimental.desc", "kind": "experimental", "clinic_required": true, "clinics": ["clinic_red_veil"], "credits_cost": 1500, "material_costs": {"mat_chemical": 2}, "item_costs": {}, "stress_delta": 30, "degradation_delta": -12, "degradation_floor": 10, "tags": ["experimental", "red_veil"]}
+  ]
+}

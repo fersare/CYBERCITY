@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "items": [
+    {"item_id": "street_knife", "label_key": "item.street_knife", "category": "weapon", "quality": "civilian", "condition": "used", "slots": ["weapon"], "tags": ["melee", "blade"], "stackable": false},
+    {"item_id": "field_knife", "label_key": "item.field_knife", "category": "weapon", "quality": "professional", "condition": "good", "slots": ["weapon"], "tags": ["melee", "blade"], "stackable": false},
+    {"item_id": "police_baton", "label_key": "item.police_baton", "category": "weapon", "quality": "security", "condition": "good", "slots": ["weapon"], "tags": ["melee", "blunt"], "stackable": false},
+    {"item_id": "corporate_pistol", "label_key": "item.corporate_pistol", "category": "weapon", "quality": "professional", "condition": "good", "slots": ["weapon"], "tags": ["ranged", "pistol"], "stackable": false},
+    {"item_id": "military_pistol", "label_key": "item.military_pistol", "category": "weapon", "quality": "military", "condition": "good", "slots": ["weapon"], "tags": ["ranged", "pistol"], "stackable": false},
+    {"item_id": "hacking_deck", "label_key": "item.hacking_deck", "category": "tool", "quality": "professional", "condition": "good", "slots": ["tool"], "tags": ["netrunning"], "stackable": false},
+    {"item_id": "toolkit", "label_key": "item.toolkit", "category": "tool", "quality": "professional", "condition": "good", "slots": ["tool"], "tags": ["crafting"], "stackable": false},
+    {"item_id": "medkit", "label_key": "item.medkit", "category": "consumable", "quality": "professional", "condition": "pristine", "slots": [], "tags": ["healing"], "stackable": true, "max_stack": 10, "effect": {"type": "heal", "amount": 50}},
+    {"item_id": "ammo_pistol", "label_key": "item.ammo_pistol", "category": "consumable", "quality": "civilian", "condition": "pristine", "slots": [], "tags": ["ammo"], "stackable": true, "max_stack": 100, "effect": {"type": "ammo", "amount": 12}},
+    {"item_id": "ammo_rifle", "label_key": "item.ammo_rifle", "category": "consumable", "quality": "professional", "condition": "pristine", "slots": [], "tags": ["ammo"], "stackable": true, "max_stack": 120, "effect": {"type": "ammo", "amount": 30}},
+    {"item_id": "ammo_shell", "label_key": "item.ammo_shell", "category": "consumable", "quality": "professional", "condition": "pristine", "slots": [], "tags": ["ammo"], "stackable": true, "max_stack": 40, "effect": {"type": "ammo", "amount": 8}},
+    {"item_id": "ammo_cell", "label_key": "item.ammo_cell", "category": "consumable", "quality": "prototype", "condition": "pristine", "slots": [], "tags": ["ammo"], "stackable": true, "max_stack": 40, "effect": {"type": "ammo", "amount": 10}},
+    {"item_id": "mat_mechanical", "label_key": "item.mat_mechanical", "category": "material", "quality": "civilian", "condition": "pristine", "slots": [], "tags": ["crafting"], "stackable": true, "max_stack": 99},
+    {"item_id": "mat_electronic", "label_key": "item.mat_electronic", "category": "material", "quality": "professional", "condition": "pristine", "slots": [], "tags": ["crafting"], "stackable": true, "max_stack": 99},
+    {"item_id": "mat_neural", "label_key": "item.mat_neural", "category": "material", "quality": "prototype", "condition": "pristine", "slots": [], "tags": ["crafting"], "stackable": true, "max_stack": 99},
+    {"item_id": "mat_chemical", "label_key": "item.mat_chemical", "category": "material", "quality": "civilian", "condition": "pristine", "slots": [], "tags": ["crafting"], "stackable": true, "max_stack": 99},
+    {"item_id": "mat_military", "label_key": "item.mat_military", "category": "material", "quality": "military", "condition": "pristine", "slots": [], "tags": ["crafting"], "stackable": true, "max_stack": 99},
+    {"item_id": "item_neuro_dampener", "label_key": "item.neuro_dampener", "category": "consumable", "quality": "professional", "condition": "pristine", "slots": [], "tags": ["neural", "medication"], "stackable": true, "max_stack": 5, "effect": {"type": "stress_relief", "amount": 30}}
+  ]
+}

@@ -1,0 +1,25 @@
+import assert from 'node:assert/strict';
+import {intersection,pointOnSegment,inspectTopology} from './map_topology.mjs';
+assert.deepEqual(intersection([0,0],[10,10],[0,10],[10,0]),[5,5]);
+assert.equal(intersection([0,0],[1,1],[2,0],[2,3]),null);
+assert.equal(intersection([0,0],[10,0],[0,1],[10,1]),null);
+assert.equal(pointOnSegment([5,.01],[0,0],[10,0],.02),true);
+assert.equal(pointOnSegment([11,0],[0,0],[10,0],.02),false);
+assert.equal(pointOnSegment([1,1],[1,1],[1,1],0),true);
+const edge=(id,from,to,p)=>({edge_id:id,from,to,global_points:p,transport_kind:'access'});
+const nodes=[{node_id:'a',x:10,y:10},{node_id:'b',x:90,y:10},{node_id:'c',x:50,y:10},{node_id:'d',x:50,y:90}];
+const locations={sectors:[{sector_id:'s',global_bounds:[0,0,1,1]}],locations:[{location_id:'l',sector_id:'s',road_node:'a',x:10,y:10}]};
+const catalog={sectors:[{sector_id:'s',nodes,edges:[edge('ab','a','b',[[10,10],[90,10]]),edge('cd','c','d',[[50,10],[50,90]])]}],portals:[]};
+let r=inspectTopology(catalog,locations);
+assert.equal(r.errors.length,0);
+assert.equal(r.missing_junctions[0].code,'NODE_PASSED_WITHOUT_TURN');
+assert.equal(r.unresolved_crossings.length,1); // Never auto-join a potential overpass.
+catalog.sectors[0].edges=[edge('ac','a','c',[[10,10],[50,10]]),edge('cb','c','b',[[50,10],[90,10]]),edge('cd','c','d',[[50,10],[50,90]])];
+r=inspectTopology(catalog,locations);
+assert.equal(r.missing_junctions.length,0);
+assert.equal(r.unresolved_crossings.length,0);
+catalog.sectors[0].edges.push(edge('ca','c','a',[[50,10],[10,10]]));
+assert.equal(inspectTopology(catalog,locations).duplicate_edges.length,1);
+catalog.sectors[0].edges[0].global_points[0]=[11,10];
+assert.equal(inspectTopology(catalog,locations).errors[0].code,'START_MISMATCH');
+console.log('PASS topology diagnostics; visual geography is not certified.');

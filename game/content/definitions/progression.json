@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "max_level": 60,
+  "starting_attribute_points": 4,
+  "starting_skill_points": 2,
+  "attribute_points_per_level": 2,
+  "skill_points_per_level": 1,
+  "max_build_presets": 8,
+  "xp_curve": {"base": 100, "growth": 1.15}
+}

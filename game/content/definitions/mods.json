@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "mods": [
+    {"mod_id": "mod_optic_reflex", "label_key": "mod.mod_optic_reflex", "mod_slot": "optic", "compatible_families": ["pistols", "rifles"], "stat_deltas": {"critical_chance_bonus": 0.05}, "tags": ["optic"]},
+    {"mod_id": "mod_optic_longeye", "label_key": "mod.mod_optic_longeye", "mod_slot": "optic", "compatible_families": ["rifles"], "stat_deltas": {"critical_chance_bonus": 0.08, "stamina_cost_multiplier": 1.05}, "tags": ["optic"]},
+    {"mod_id": "mod_barrel_comp", "label_key": "mod.mod_barrel_comp", "mod_slot": "barrel", "compatible_families": ["pistols", "shotguns", "rifles"], "stat_deltas": {"impact_bonus": 6}, "tags": ["barrel"]},
+    {"mod_id": "mod_barrel_vented", "label_key": "mod.mod_barrel_vented", "mod_slot": "barrel", "compatible_families": ["pistols", "rifles"], "stat_deltas": {"stamina_cost_multiplier": 0.9}, "tags": ["barrel"]},
+    {"mod_id": "mod_mag_extended", "label_key": "mod.mod_mag_extended", "mod_slot": "magazine", "compatible_families": ["pistols", "shotguns", "rifles"], "stat_deltas": {"magazine_bonus": 0.5}, "tags": ["magazine"]},
+    {"mod_id": "mod_mag_drum", "label_key": "mod.mod_mag_drum", "mod_slot": "magazine", "compatible_families": ["shotguns", "rifles"], "stat_deltas": {"magazine_bonus": 1.0, "stamina_cost_multiplier": 1.1}, "tags": ["magazine"]},
+    {"mod_id": "mod_firmware_smart", "label_key": "mod.mod_firmware_smart", "mod_slot": "firmware", "compatible_families": ["pistols", "rifles", "blades"], "stat_deltas": {"damage_multiplier": 1.08}, "tags": ["firmware"]},
+    {"mod_id": "mod_firmware_overdrive", "label_key": "mod.mod_firmware_overdrive", "mod_slot": "firmware", "compatible_families": ["rifles", "blades"], "stat_deltas": {"damage_multiplier": 1.15, "stamina_cost_multiplier": 1.15}, "tags": ["firmware"]},
+    {"mod_id": "mod_internal_grip", "label_key": "mod.mod_internal_grip", "mod_slot": "internal", "compatible_families": ["pistols", "shotguns", "rifles", "blades", "blunt"], "stat_deltas": {"stamina_cost_multiplier": 0.9}, "tags": ["internal"]},
+    {"mod_id": "mod_ammo_ap", "label_key": "mod.mod_ammo_ap", "mod_slot": "ammo", "compatible_families": ["pistols", "shotguns", "rifles"], "stat_deltas": {"armor_penetration_bonus": 4}, "tags": ["ammo"]}
+  ]
+}

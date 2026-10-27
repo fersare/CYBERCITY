@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "nids_bands": [
+    {"state_id": "stable", "label_key": "nids.stable", "description_key": "nids.stable.desc", "min": 0, "max": 19, "gameplay_flags": []},
+    {"state_id": "strained", "label_key": "nids.strained", "description_key": "nids.strained.desc", "min": 20, "max": 39, "gameplay_flags": ["microglitch"]},
+    {"state_id": "unstable", "label_key": "nids.unstable", "description_key": "nids.unstable.desc", "min": 40, "max": 59, "gameplay_flags": ["hud_flicker"]},
+    {"state_id": "fractured", "label_key": "nids.fractured", "description_key": "nids.fractured.desc", "min": 60, "max": 79, "gameplay_flags": ["overclock_locked"]},
+    {"state_id": "dissociative", "label_key": "nids.dissociative", "description_key": "nids.dissociative.desc", "min": 80, "max": 94, "gameplay_flags": ["overclock_locked"]},
+    {"state_id": "collapse", "label_key": "nids.collapse", "description_key": "nids.collapse.desc", "min": 95, "max": 100, "gameplay_flags": ["overclock_locked", "install_locked", "critical_event"]}
+  ],
+  "load_zones": [
+    {"zone_id": "green", "max_pct": 80, "nids_penalty": 0},
+    {"zone_id": "yellow", "max_pct": 100, "nids_penalty": 5},
+    {"zone_id": "orange", "max_pct": 120, "nids_penalty": 15},
+    {"zone_id": "red", "max_pct": 150, "nids_penalty": 30},
+    {"zone_id": "black", "max_pct": -1, "nids_penalty": 50}
+  ],
+  "nids_weights": {"degradation": 0.7, "stress": 0.1},
+  "stress": {"overclock_start": 15, "overclock_degradation": 2, "install_clash": 5, "combat_result": 8, "max_start_stress": 70},
+  "recovery": {"rest_factor_per_hour": 1.0},
+  "overclock": {"duration_minutes": 30, "bonuses": {"ram_mult": 1.5, "damage_mult": 1.15, "dodge_cost_mult": 0.9}},
+  "clash": {"load_bonus": 4},
+  "install_fee": {"civilian": 50, "professional": 100, "security": 200, "military": 400, "prototype": 800, "experimental": 1500},
+  "removal_fee": {"civilian": 25, "professional": 50, "security": 100, "military": 200, "prototype": 400, "experimental": 750}
+}

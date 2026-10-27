@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "armor": [
+    {
+      "armor_id": "a_street_weave",
+      "label_key": "armor.a_street_weave",
+      "quality": "civilian",
+      "armor_value": 4,
+      "resistances": {
+        "kinetic": 0.05
+      },
+      "slots": [
+        "armor"
+      ],
+      "tags": [
+        "light"
+      ],
+      "condition": "used"
+    },
+    {
+      "armor_id": "a_volk_plate",
+      "label_key": "armor.a_volk_plate",
+      "quality": "security",
+      "armor_value": 10,
+      "resistances": {
+        "kinetic": 0.1
+      },
+      "slots": [
+        "armor"
+      ],
+      "tags": [
+        "heavy"
+      ],
+      "condition": "good"
+    },
+    {
+      "armor_id": "a_kestrel_shell",
+      "label_key": "armor.a_kestrel_shell",
+      "quality": "military",
+      "armor_value": 16,
+      "resistances": {
+        "kinetic": 0.15,
+        "thermal": 0.1
+      },
+      "slots": [
+        "armor"
+      ],
+      "tags": [
+        "heavy"
+      ],
+      "condition": "good"
+    },
+    {
+      "armor_id": "a_heliox_mesh",
+      "label_key": "armor.a_heliox_mesh",
+      "quality": "prototype",
+      "armor_value": 8,
+      "resistances": {
+        "thermal": 0.2,
+        "electric": 0.15
+      },
+      "slots": [
+        "armor"
+      ],
+      "tags": [
+        "light"
+      ],
+      "condition": "pristine"
+    }
+  ]
+}

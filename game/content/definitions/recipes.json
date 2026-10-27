@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "repair": {"credits_per_wear_point": 2, "material_item_id": "mat_mechanical", "material_per_repair": 1, "wear_restored": 25},
+  "dismantle_yield": {
+    "civilian": {"mat_mechanical": 1},
+    "professional": {"mat_mechanical": 2},
+    "security": {"mat_mechanical": 2, "mat_electronic": 1},
+    "military": {"mat_mechanical": 3, "mat_electronic": 1, "mat_military": 1},
+    "prototype": {"mat_electronic": 2, "mat_neural": 1},
+    "experimental": {"mat_electronic": 2, "mat_neural": 1, "mat_military": 1}
+  },
+  "recipes": [
+    {"recipe_id": "r_medkit", "label_key": "recipe.r_medkit", "inputs": {"mat_chemical": 2, "mat_electronic": 1}, "credits_cost": 50, "outputs": [{"item_id": "medkit", "quantity": 1}], "tags": ["crafting"]},
+    {"recipe_id": "r_ammo_pistol_box", "label_key": "recipe.r_ammo_pistol_box", "inputs": {"mat_chemical": 1, "mat_mechanical": 1}, "credits_cost": 20, "outputs": [{"item_id": "ammo_pistol", "quantity": 12}], "tags": ["crafting"]},
+    {"recipe_id": "r_ammo_rifle_box", "label_key": "recipe.r_ammo_rifle_box", "inputs": {"mat_chemical": 2, "mat_mechanical": 1}, "credits_cost": 30, "outputs": [{"item_id": "ammo_rifle", "quantity": 30}], "tags": ["crafting"]},
+    {"recipe_id": "r_ammo_shell_box", "label_key": "recipe.r_ammo_shell_box", "inputs": {"mat_chemical": 2, "mat_mechanical": 2}, "credits_cost": 30, "outputs": [{"item_id": "ammo_shell", "quantity": 8}], "tags": ["crafting"]},
+    {"recipe_id": "r_street_knife", "label_key": "recipe.r_street_knife", "inputs": {"mat_mechanical": 3}, "credits_cost": 40, "outputs": [{"item_id": "street_knife", "quantity": 1}], "tags": ["crafting"]},
+    {"recipe_id": "r_optic_reflex", "label_key": "recipe.r_optic_reflex", "inputs": {"mat_electronic": 3, "mat_mechanical": 1}, "credits_cost": 120, "outputs": [{"item_id": "mod_optic_reflex", "quantity": 1}], "tags": ["crafting"]}
+  ]
+}

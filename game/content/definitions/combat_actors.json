@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "actors": [
+    {
+      "actor_id": "training_player",
+      "team": "player",
+      "max_hp": 120,
+      "max_stamina": 110,
+      "armor": 6,
+      "poise": 20,
+      "range_id": "close",
+      "can_be_downed": true,
+      "resistances": {"kinetic": 0.05, "thermal": 0.0, "electric": 0.0, "neural": 0.0, "chemical": 0.0},
+      "action_ids": ["training_basic_attack", "training_counter", "training_dodge", "training_parry", "training_block", "training_change_range", "training_revive"]
+    },
+    {
+      "actor_id": "training_ally",
+      "team": "player",
+      "max_hp": 90,
+      "max_stamina": 90,
+      "armor": 3,
+      "poise": 14,
+      "range_id": "close",
+      "can_be_downed": true,
+      "resistances": {"kinetic": 0.0, "thermal": 0.0, "electric": 0.0, "neural": 0.0, "chemical": 0.0},
+      "action_ids": ["training_basic_attack", "training_dodge", "training_block", "training_revive"]
+    },
+    {
+      "actor_id": "training_guard",
+      "team": "enemy",
+      "max_hp": 100,
+      "max_stamina": 100,
+      "armor": 8,
+      "poise": 18,
+      "range_id": "close",
+      "can_be_downed": false,
+      "resistances": {"kinetic": 0.1, "thermal": 0.0, "electric": 0.0, "neural": 0.0, "chemical": 0.0},
+      "action_ids": ["training_enemy_jab", "training_enemy_unblockable"]
+    },
+    {
+      "actor_id": "training_boss",
+      "team": "enemy",
+      "max_hp": 300,
+      "max_stamina": 160,
+      "armor": 16,
+      "poise": 36,
+      "range_id": "mid",
+      "can_be_downed": false,
+      "boss": true,
+      "boss_phase_thresholds": [0.66, 0.33],
+      "resistances": {"kinetic": 0.2, "thermal": 0.15, "electric": 0.1, "neural": 0.25, "chemical": 0.15},
+      "action_ids": ["training_enemy_jab", "training_boss_slam"]
+    }
+  ]
+}

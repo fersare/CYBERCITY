@@ -1,0 +1,3797 @@
+{
+  "schema_version": 4,
+  "locations": [
+    {
+      "location_id": "loc_neon_market",
+      "name": "Mercado Neón",
+      "entry": "approach",
+      "mission_node": "focus",
+      "hostile_node": "focus",
+      "vendor_id": "vendor_neon_market",
+      "contact_name": "Nadia",
+      "greeting": "Si necesitas algo que dure, mira las piezas antes de pagar.",
+      "contact": "res://assets/combat/v3/contacts/loc_neon_market.png",
+      "nodes": [
+        {
+          "id": "approach",
+          "name": "Calle cubierta",
+          "description": "Las luces del mercado se reflejan bajo el viaducto. Los puestos siguen abiertos a ambos lados de la calle.",
+          "image": "res://assets/exploration/locations_v2/loc_neon_market_approach.png",
+          "indoor": false,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.15,
+            0.8
+          ],
+          "exits": [
+            {
+              "to": "primary",
+              "direction": "forward",
+              "anchor": [
+                0.52,
+                0.59
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            },
+            {
+              "to": "branch",
+              "direction": "right",
+              "anchor": [
+                0.81,
+                0.64
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            }
+          ],
+          "interactions": [],
+          "short_name": "Acceso"
+        },
+        {
+          "id": "primary",
+          "name": "Pasarela comercial",
+          "description": "La pasarela permite localizar los puestos sin perder de vista el acceso.",
+          "image": "res://assets/locations/loc_street_market_v1.png",
+          "indoor": false,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.44,
+            0.52
+          ],
+          "exits": [
+            {
+              "to": "approach",
+              "direction": "back",
+              "anchor": [
+                0.17,
+                0.84
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            },
+            {
+              "to": "focus",
+              "direction": "right",
+              "anchor": [
+                0.79,
+                0.62
+              ],
+              "minutes": 2,
+              "kind": "walk"
+            },
+            {
+              "to": "branch",
+              "direction": "left",
+              "anchor": [
+                0.23,
+                0.51
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            }
+          ],
+          "interactions": [],
+          "short_name": "Mercado"
+        },
+        {
+          "id": "focus",
+          "name": "Puesto de piezas",
+          "description": "El toldo protege piezas, herramientas y el acceso al mostrador.",
+          "image": "res://assets/exploration/locations_v2/loc_neon_market_focus.png",
+          "indoor": false,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.76,
+            0.34
+          ],
+          "exits": [
+            {
+              "to": "primary",
+              "direction": "back",
+              "anchor": [
+                0.22,
+                0.74
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            },
+            {
+              "to": "shop",
+              "direction": "forward",
+              "anchor": [
+                0.73,
+                0.56
+              ],
+              "minutes": 1,
+              "kind": "door"
+            }
+          ],
+          "interactions": [
+            {
+              "id": "mission",
+              "label": "OPERACIÓN EN ESTE PUNTO",
+              "anchor": [
+                0.57,
+                0.51
+              ],
+              "condition": "mission"
+            }
+          ],
+          "short_name": "Piezas"
+        },
+        {
+          "id": "branch",
+          "name": "Pasaje de servicio",
+          "description": "Un cable suelto recorre la pared. Hay material aprovechable junto al cajón de mantenimiento.",
+          "image": "res://assets/exploration/v4/loc_neon_market_branch.png",
+          "indoor": false,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.18,
+            0.27
+          ],
+          "exits": [
+            {
+              "to": "primary",
+              "direction": "back",
+              "anchor": [
+                0.23,
+                0.53
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            },
+            {
+              "to": "approach",
+              "direction": "left",
+              "anchor": [
+                0.13,
+                0.8
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            }
+          ],
+          "interactions": [
+            {
+              "id": "collect",
+              "value": "loc_neon_market:parts",
+              "item_id": "mat_mechanical",
+              "quantity": 1,
+              "label": "RECUPERAR PIEZA",
+              "anchor": [
+                0.83,
+                0.79
+              ],
+              "condition": "unclaimed"
+            }
+          ],
+          "short_name": "Pasaje"
+        },
+        {
+          "id": "shop",
+          "name": "Taller de piezas",
+          "description": "Si necesitas algo que dure, mira las piezas antes de pagar.",
+          "image": "res://assets/exploration/v4/loc_neon_market_shop.png",
+          "indoor": true,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.93,
+            0.23
+          ],
+          "exits": [
+            {
+              "to": "focus",
+              "direction": "back",
+              "anchor": [
+                0.16,
+                0.72
+              ],
+              "minutes": 2,
+              "kind": "door"
+            }
+          ],
+          "interactions": [
+            {
+              "id": "vendor",
+              "label": "HABLAR CON NADIA",
+              "value": "vendor_neon_market",
+              "anchor": [
+                0.36,
+                0.6
+              ],
+              "condition": "open"
+            }
+          ],
+          "short_name": "Comercio"
+        }
+      ]
+    },
+    {
+      "location_id": "loc_street_clinic",
+      "name": "Clínica Vector",
+      "entry": "approach",
+      "mission_node": "focus",
+      "hostile_node": "focus",
+      "vendor_id": "vendor_street_clinic",
+      "contact_name": "Dra. Vector",
+      "greeting": "Revisamos compatibilidad y coste antes de tocar tu sistema neural.",
+      "contact": "res://assets/combat/v3/contacts/loc_street_clinic.png",
+      "nodes": [
+        {
+          "id": "approach",
+          "name": "Entrada de Vector",
+          "description": "La puerta clínica corta el ruido de la calle. El indicador de guardia permanece encendido.",
+          "image": "res://assets/exploration/locations_v2/loc_street_clinic_approach.png",
+          "indoor": false,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.15,
+            0.8
+          ],
+          "exits": [
+            {
+              "to": "primary",
+              "direction": "forward",
+              "anchor": [
+                0.52,
+                0.59
+              ],
+              "minutes": 1,
+              "kind": "door"
+            }
+          ],
+          "interactions": [],
+          "short_name": "Acceso"
+        },
+        {
+          "id": "primary",
+          "name": "Recepción",
+          "description": "La recepción distribuye las consultas hacia la sala de intervención y el dispensario.",
+          "image": "res://assets/locations/loc_street_clinic_v1.png",
+          "indoor": true,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.44,
+            0.52
+          ],
+          "exits": [
+            {
+              "to": "approach",
+              "direction": "back",
+              "anchor": [
+                0.17,
+                0.84
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            },
+            {
+              "to": "focus",
+              "direction": "right",
+              "anchor": [
+                0.79,
+                0.62
+              ],
+              "minutes": 2,
+              "kind": "door"
+            },
+            {
+              "to": "branch",
+              "direction": "left",
+              "anchor": [
+                0.23,
+                0.51
+              ],
+              "minutes": 1,
+              "kind": "door"
+            }
+          ],
+          "interactions": [],
+          "short_name": "Clínica"
+        },
+        {
+          "id": "focus",
+          "name": "Sala de intervención",
+          "description": "Los instrumentos están preparados; instalar un implante requiere una intervención, no solo comprarlo.",
+          "image": "res://assets/exploration/locations_v2/loc_street_clinic_focus.png",
+          "indoor": true,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.76,
+            0.34
+          ],
+          "exits": [
+            {
+              "to": "primary",
+              "direction": "back",
+              "anchor": [
+                0.22,
+                0.74
+              ],
+              "minutes": 1,
+              "kind": "door"
+            },
+            {
+              "to": "shop",
+              "direction": "forward",
+              "anchor": [
+                0.73,
+                0.56
+              ],
+              "minutes": 1,
+              "kind": "door"
+            }
+          ],
+          "interactions": [
+            {
+              "id": "mission",
+              "label": "OPERACIÓN EN ESTE PUNTO",
+              "anchor": [
+                0.57,
+                0.51
+              ],
+              "condition": "mission"
+            }
+          ],
+          "short_name": "Intervención"
+        },
+        {
+          "id": "branch",
+          "name": "Pasillo de suministros",
+          "description": "Armarios de suministros y conductos de aire acompañan el pasillo lateral.",
+          "image": "res://assets/exploration/v4/loc_street_clinic_branch.png",
+          "indoor": true,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.18,
+            0.27
+          ],
+          "exits": [
+            {
+              "to": "primary",
+              "direction": "back",
+              "anchor": [
+                0.53,
+                0.68
+              ],
+              "minutes": 1,
+              "kind": "door"
+            }
+          ],
+          "interactions": [],
+          "short_name": "Suministros"
+        },
+        {
+          "id": "shop",
+          "name": "Dispensario e intervención",
+          "description": "Revisamos compatibilidad y coste antes de tocar tu sistema neural.",
+          "image": "res://assets/exploration/v4/loc_street_clinic_shop.png",
+          "indoor": true,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.93,
+            0.23
+          ],
+          "exits": [
+            {
+              "to": "focus",
+              "direction": "back",
+              "anchor": [
+                0.16,
+                0.72
+              ],
+              "minutes": 2,
+              "kind": "door"
+            }
+          ],
+          "interactions": [
+            {
+              "id": "vendor",
+              "label": "HABLAR CON DRA. VECTOR",
+              "value": "vendor_street_clinic",
+              "anchor": [
+                0.36,
+                0.6
+              ],
+              "condition": "open"
+            }
+          ],
+          "short_name": "Dispensario"
+        }
+      ]
+    },
+    {
+      "location_id": "loc_hidden_antenna",
+      "name": "Antena oculta",
+      "entry": "approach",
+      "mission_node": "focus",
+      "hostile_node": "focus",
+      "vendor_id": "vendor_darknet",
+      "contact_name": "Operador Null",
+      "greeting": "Sin nombres ni intermediarios. Comprueba tu equipo antes de salir.",
+      "contact": "res://assets/combat/v3/contacts/loc_hidden_antenna.png",
+      "nodes": [
+        {
+          "id": "approach",
+          "name": "Acceso a la azotea",
+          "description": "Una escalera de servicio lleva por encima de los toldos del barrio.",
+          "image": "res://assets/exploration/locations_v2/loc_hidden_antenna_approach.png",
+          "indoor": false,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.15,
+            0.8
+          ],
+          "exits": [
+            {
+              "to": "primary",
+              "direction": "forward",
+              "anchor": [
+                0.52,
+                0.59
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            },
+            {
+              "to": "branch",
+              "direction": "right",
+              "anchor": [
+                0.81,
+                0.64
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            }
+          ],
+          "interactions": [],
+          "short_name": "Acceso"
+        },
+        {
+          "id": "primary",
+          "name": "Azotea técnica",
+          "description": "Las antenas reciben transmisiones entre los conductos y las cajas de enlace.",
+          "image": "res://assets/locations/v2_missing/loc_hidden_antenna.png",
+          "indoor": false,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.44,
+            0.52
+          ],
+          "exits": [
+            {
+              "to": "approach",
+              "direction": "back",
+              "anchor": [
+                0.17,
+                0.84
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            },
+            {
+              "to": "focus",
+              "direction": "right",
+              "anchor": [
+                0.79,
+                0.62
+              ],
+              "minutes": 2,
+              "kind": "walk"
+            },
+            {
+              "to": "branch",
+              "direction": "left",
+              "anchor": [
+                0.23,
+                0.51
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            }
+          ],
+          "interactions": [],
+          "short_name": "Azotea"
+        },
+        {
+          "id": "focus",
+          "name": "Terminal de señal",
+          "description": "El terminal concentra una señal que podría interesar a una operación activa.",
+          "image": "res://assets/exploration/locations_v2/loc_hidden_antenna_focus.png",
+          "indoor": false,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.76,
+            0.34
+          ],
+          "exits": [
+            {
+              "to": "primary",
+              "direction": "back",
+              "anchor": [
+                0.22,
+                0.74
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            },
+            {
+              "to": "shop",
+              "direction": "forward",
+              "anchor": [
+                0.73,
+                0.56
+              ],
+              "minutes": 1,
+              "kind": "door"
+            }
+          ],
+          "interactions": [
+            {
+              "id": "mission",
+              "label": "OPERACIÓN EN ESTE PUNTO",
+              "anchor": [
+                0.57,
+                0.51
+              ],
+              "condition": "mission"
+            }
+          ],
+          "short_name": "Enlace"
+        },
+        {
+          "id": "branch",
+          "name": "Cuarto de enlace",
+          "description": "El cuarto de enlace protege el punto de contacto clandestino.",
+          "image": "res://assets/exploration/v4/loc_hidden_antenna_branch.png",
+          "indoor": true,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.18,
+            0.27
+          ],
+          "exits": [
+            {
+              "to": "primary",
+              "direction": "back",
+              "anchor": [
+                0.53,
+                0.68
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            },
+            {
+              "to": "approach",
+              "direction": "left",
+              "anchor": [
+                0.13,
+                0.8
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            }
+          ],
+          "interactions": [],
+          "short_name": "Enlace"
+        },
+        {
+          "id": "shop",
+          "name": "Punto de enlace",
+          "description": "Sin nombres ni intermediarios. Comprueba tu equipo antes de salir.",
+          "image": "res://assets/exploration/v4/loc_hidden_antenna_shop.png",
+          "indoor": true,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.93,
+            0.23
+          ],
+          "exits": [
+            {
+              "to": "focus",
+              "direction": "back",
+              "anchor": [
+                0.16,
+                0.72
+              ],
+              "minutes": 2,
+              "kind": "door"
+            }
+          ],
+          "interactions": [
+            {
+              "id": "vendor",
+              "label": "HABLAR CON OPERADOR NULL",
+              "value": "vendor_darknet",
+              "anchor": [
+                0.36,
+                0.6
+              ],
+              "condition": "open"
+            }
+          ],
+          "short_name": "Comercio"
+        }
+      ]
+    },
+    {
+      "location_id": "loc_corpo_gate",
+      "name": "Puerta corporativa",
+      "entry": "approach",
+      "mission_node": "focus",
+      "hostile_node": "focus",
+      "vendor_id": "",
+      "contact_name": "",
+      "greeting": "",
+      "contact": "res://assets/combat/v3/contacts/loc_corpo_gate.png",
+      "nodes": [
+        {
+          "id": "approach",
+          "name": "Perímetro",
+          "description": "La zona de control separa el tráfico del acceso corporativo.",
+          "image": "res://assets/exploration/locations_v2/loc_corpo_gate_approach.png",
+          "indoor": false,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.15,
+            0.8
+          ],
+          "exits": [
+            {
+              "to": "primary",
+              "direction": "forward",
+              "anchor": [
+                0.52,
+                0.59
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            },
+            {
+              "to": "branch",
+              "direction": "right",
+              "anchor": [
+                0.81,
+                0.64
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            }
+          ],
+          "interactions": [],
+          "short_name": "Acceso"
+        },
+        {
+          "id": "primary",
+          "name": "Control de acceso",
+          "description": "El paso entre barreras conduce al puesto vigilado. El corredor lateral conserva una salida al perímetro.",
+          "image": "res://assets/locations/v2_missing/loc_corpo_gate.png",
+          "indoor": false,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.44,
+            0.52
+          ],
+          "exits": [
+            {
+              "to": "approach",
+              "direction": "back",
+              "anchor": [
+                0.17,
+                0.84
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            },
+            {
+              "to": "focus",
+              "direction": "right",
+              "anchor": [
+                0.79,
+                0.62
+              ],
+              "minutes": 2,
+              "kind": "walk"
+            },
+            {
+              "to": "branch",
+              "direction": "left",
+              "anchor": [
+                0.23,
+                0.51
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            }
+          ],
+          "interactions": [],
+          "short_name": "Control"
+        },
+        {
+          "id": "focus",
+          "name": "Puesto de vigilancia",
+          "description": "Las cámaras y el puesto de vigilancia cubren la puerta interior.",
+          "image": "res://assets/exploration/locations_v2/loc_corpo_gate_focus.png",
+          "indoor": false,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.76,
+            0.34
+          ],
+          "exits": [
+            {
+              "to": "primary",
+              "direction": "back",
+              "anchor": [
+                0.22,
+                0.74
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            }
+          ],
+          "interactions": [
+            {
+              "id": "mission",
+              "label": "OPERACIÓN EN ESTE PUNTO",
+              "anchor": [
+                0.57,
+                0.51
+              ],
+              "condition": "mission"
+            }
+          ],
+          "short_name": "Vigilancia"
+        },
+        {
+          "id": "branch",
+          "name": "Corredor lateral",
+          "description": "Un corredor de servicio rodea las barreras; no elimina la vigilancia del control.",
+          "image": "res://assets/exploration/v4/loc_corpo_gate_branch.png",
+          "indoor": false,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.18,
+            0.27
+          ],
+          "exits": [
+            {
+              "to": "primary",
+              "direction": "back",
+              "anchor": [
+                0.53,
+                0.68
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            },
+            {
+              "to": "approach",
+              "direction": "left",
+              "anchor": [
+                0.13,
+                0.8
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            }
+          ],
+          "interactions": [],
+          "short_name": "Corredor"
+        }
+      ]
+    },
+    {
+      "location_id": "loc_corporate_clinic",
+      "name": "Atria Biotechnics",
+      "entry": "approach",
+      "mission_node": "focus",
+      "hostile_node": "focus",
+      "vendor_id": "vendor_corporate_clinic",
+      "contact_name": "Dra. Atria",
+      "greeting": "Los implantes se venden por separado. La instalación depende de tu capacidad neural.",
+      "contact": "res://assets/combat/v3/contacts/loc_corporate_clinic.png",
+      "nodes": [
+        {
+          "id": "approach",
+          "name": "Acceso de Atria",
+          "description": "El vestíbulo filtra el ruido de las avenidas corporativas.",
+          "image": "res://assets/exploration/locations_v2/loc_corporate_clinic_approach.png",
+          "indoor": false,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.15,
+            0.8
+          ],
+          "exits": [
+            {
+              "to": "primary",
+              "direction": "forward",
+              "anchor": [
+                0.52,
+                0.59
+              ],
+              "minutes": 1,
+              "kind": "door"
+            }
+          ],
+          "interactions": [],
+          "short_name": "Acceso"
+        },
+        {
+          "id": "primary",
+          "name": "Recepción clínica",
+          "description": "La recepción conecta diagnóstico, galería y dispensario.",
+          "image": "res://assets/locations/loc_corporate_clinic_v1.png",
+          "indoor": true,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.44,
+            0.52
+          ],
+          "exits": [
+            {
+              "to": "approach",
+              "direction": "back",
+              "anchor": [
+                0.17,
+                0.84
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            },
+            {
+              "to": "focus",
+              "direction": "right",
+              "anchor": [
+                0.79,
+                0.62
+              ],
+              "minutes": 2,
+              "kind": "door"
+            },
+            {
+              "to": "branch",
+              "direction": "left",
+              "anchor": [
+                0.23,
+                0.51
+              ],
+              "minutes": 1,
+              "kind": "door"
+            }
+          ],
+          "interactions": [],
+          "short_name": "Atria"
+        },
+        {
+          "id": "focus",
+          "name": "Sala de diagnóstico",
+          "description": "El equipo de diagnóstico permite valorar la estabilidad antes de una intervención.",
+          "image": "res://assets/exploration/locations_v2/loc_corporate_clinic_focus.png",
+          "indoor": true,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.76,
+            0.34
+          ],
+          "exits": [
+            {
+              "to": "primary",
+              "direction": "back",
+              "anchor": [
+                0.22,
+                0.74
+              ],
+              "minutes": 1,
+              "kind": "door"
+            },
+            {
+              "to": "shop",
+              "direction": "forward",
+              "anchor": [
+                0.73,
+                0.56
+              ],
+              "minutes": 1,
+              "kind": "door"
+            }
+          ],
+          "interactions": [
+            {
+              "id": "mission",
+              "label": "OPERACIÓN EN ESTE PUNTO",
+              "anchor": [
+                0.57,
+                0.51
+              ],
+              "condition": "mission"
+            }
+          ],
+          "short_name": "Diagnóstico"
+        },
+        {
+          "id": "branch",
+          "name": "Galería clínica",
+          "description": "Tras el vidrio, la galería conecta el dispensario con la recepción.",
+          "image": "res://assets/exploration/v4/loc_corporate_clinic_branch.png",
+          "indoor": true,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.18,
+            0.27
+          ],
+          "exits": [
+            {
+              "to": "primary",
+              "direction": "back",
+              "anchor": [
+                0.53,
+                0.68
+              ],
+              "minutes": 1,
+              "kind": "door"
+            }
+          ],
+          "interactions": [],
+          "short_name": "Galería"
+        },
+        {
+          "id": "shop",
+          "name": "Dispensario e intervención",
+          "description": "Los implantes se venden por separado. La instalación depende de tu capacidad neural.",
+          "image": "res://assets/exploration/v4/loc_corporate_clinic_shop.png",
+          "indoor": true,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.93,
+            0.23
+          ],
+          "exits": [
+            {
+              "to": "focus",
+              "direction": "back",
+              "anchor": [
+                0.16,
+                0.72
+              ],
+              "minutes": 2,
+              "kind": "door"
+            }
+          ],
+          "interactions": [
+            {
+              "id": "vendor",
+              "label": "HABLAR CON DRA. ATRIA",
+              "value": "vendor_corporate_clinic",
+              "anchor": [
+                0.36,
+                0.6
+              ],
+              "condition": "open"
+            }
+          ],
+          "short_name": "Dispensario"
+        }
+      ]
+    },
+    {
+      "location_id": "loc_corporate_plaza",
+      "name": "Plaza corporativa",
+      "entry": "approach",
+      "mission_node": "focus",
+      "hostile_node": "focus",
+      "vendor_id": "",
+      "contact_name": "",
+      "greeting": "",
+      "contact": "res://assets/combat/v3/contacts/loc_corporate_plaza.png",
+      "nodes": [
+        {
+          "id": "approach",
+          "name": "Acceso a la plaza",
+          "description": "Los soportales dan acceso a la plaza entre fachadas corporativas.",
+          "image": "res://assets/exploration/locations_v2/loc_corporate_plaza_approach.png",
+          "indoor": false,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.15,
+            0.8
+          ],
+          "exits": [
+            {
+              "to": "primary",
+              "direction": "forward",
+              "anchor": [
+                0.52,
+                0.59
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            },
+            {
+              "to": "branch",
+              "direction": "right",
+              "anchor": [
+                0.81,
+                0.64
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            }
+          ],
+          "interactions": [],
+          "short_name": "Acceso"
+        },
+        {
+          "id": "primary",
+          "name": "Plaza central",
+          "description": "Las avenidas se abren alrededor del punto de reunión.",
+          "image": "res://assets/locations/loc_corporate_plaza_v1.png",
+          "indoor": false,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.44,
+            0.52
+          ],
+          "exits": [
+            {
+              "to": "approach",
+              "direction": "back",
+              "anchor": [
+                0.17,
+                0.84
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            },
+            {
+              "to": "focus",
+              "direction": "right",
+              "anchor": [
+                0.79,
+                0.62
+              ],
+              "minutes": 2,
+              "kind": "walk"
+            },
+            {
+              "to": "branch",
+              "direction": "left",
+              "anchor": [
+                0.23,
+                0.51
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            }
+          ],
+          "interactions": [],
+          "short_name": "Plaza"
+        },
+        {
+          "id": "focus",
+          "name": "Punto de reunión",
+          "description": "Este es el lugar de contacto de las operaciones asignadas a la plaza.",
+          "image": "res://assets/exploration/locations_v2/loc_corporate_plaza_focus.png",
+          "indoor": false,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.76,
+            0.34
+          ],
+          "exits": [
+            {
+              "to": "primary",
+              "direction": "back",
+              "anchor": [
+                0.22,
+                0.74
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            }
+          ],
+          "interactions": [
+            {
+              "id": "mission",
+              "label": "OPERACIÓN EN ESTE PUNTO",
+              "anchor": [
+                0.57,
+                0.51
+              ],
+              "condition": "mission"
+            }
+          ],
+          "short_name": "Reunión"
+        },
+        {
+          "id": "branch",
+          "name": "Galería cubierta",
+          "description": "La galería conserva una vista de la plaza bajo el techo de vidrio.",
+          "image": "res://assets/exploration/v4/loc_corporate_plaza_branch.png",
+          "indoor": false,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.18,
+            0.27
+          ],
+          "exits": [
+            {
+              "to": "primary",
+              "direction": "back",
+              "anchor": [
+                0.53,
+                0.68
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            },
+            {
+              "to": "approach",
+              "direction": "left",
+              "anchor": [
+                0.13,
+                0.8
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            }
+          ],
+          "interactions": [],
+          "short_name": "Galería"
+        }
+      ]
+    },
+    {
+      "location_id": "loc_security_archive",
+      "name": "Archivo de seguridad",
+      "entry": "approach",
+      "mission_node": "focus",
+      "hostile_node": "focus",
+      "vendor_id": "",
+      "contact_name": "",
+      "greeting": "",
+      "contact": "res://assets/combat/v3/contacts/loc_security_archive.png",
+      "nodes": [
+        {
+          "id": "approach",
+          "name": "Acceso al archivo",
+          "description": "La entrada del archivo está flanqueada por cámaras y controles.",
+          "image": "res://assets/exploration/locations_v2/loc_security_archive_approach.png",
+          "indoor": false,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.15,
+            0.8
+          ],
+          "exits": [
+            {
+              "to": "primary",
+              "direction": "forward",
+              "anchor": [
+                0.52,
+                0.59
+              ],
+              "minutes": 1,
+              "kind": "door"
+            },
+            {
+              "to": "branch",
+              "direction": "right",
+              "anchor": [
+                0.81,
+                0.64
+              ],
+              "minutes": 1,
+              "kind": "door"
+            }
+          ],
+          "interactions": [],
+          "short_name": "Acceso"
+        },
+        {
+          "id": "primary",
+          "name": "Vestíbulo del archivo",
+          "description": "El vestíbulo conecta la consola con el depósito lateral.",
+          "image": "res://assets/locations/loc_corporate_security_archive_v1.png",
+          "indoor": true,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.44,
+            0.52
+          ],
+          "exits": [
+            {
+              "to": "approach",
+              "direction": "back",
+              "anchor": [
+                0.17,
+                0.84
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            },
+            {
+              "to": "focus",
+              "direction": "right",
+              "anchor": [
+                0.79,
+                0.62
+              ],
+              "minutes": 2,
+              "kind": "door"
+            },
+            {
+              "to": "branch",
+              "direction": "left",
+              "anchor": [
+                0.23,
+                0.51
+              ],
+              "minutes": 1,
+              "kind": "door"
+            }
+          ],
+          "interactions": [],
+          "short_name": "Archivo"
+        },
+        {
+          "id": "focus",
+          "name": "Consola de consulta",
+          "description": "Las consultas de una operación se realizan aquí. No toda información del archivo es pública.",
+          "image": "res://assets/exploration/locations_v2/loc_security_archive_focus.png",
+          "indoor": true,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.76,
+            0.34
+          ],
+          "exits": [
+            {
+              "to": "primary",
+              "direction": "back",
+              "anchor": [
+                0.22,
+                0.74
+              ],
+              "minutes": 1,
+              "kind": "door"
+            }
+          ],
+          "interactions": [
+            {
+              "id": "mission",
+              "label": "OPERACIÓN EN ESTE PUNTO",
+              "anchor": [
+                0.57,
+                0.51
+              ],
+              "condition": "mission"
+            }
+          ],
+          "short_name": "Consulta"
+        },
+        {
+          "id": "branch",
+          "name": "Depósito de expedientes",
+          "description": "Los archivadores y unidades de respaldo ocupan un depósito de acceso restringido.",
+          "image": "res://assets/exploration/v4/loc_security_archive_branch.png",
+          "indoor": true,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.18,
+            0.27
+          ],
+          "exits": [
+            {
+              "to": "primary",
+              "direction": "back",
+              "anchor": [
+                0.53,
+                0.68
+              ],
+              "minutes": 1,
+              "kind": "door"
+            },
+            {
+              "to": "approach",
+              "direction": "left",
+              "anchor": [
+                0.13,
+                0.8
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            }
+          ],
+          "interactions": [],
+          "short_name": "Depósito"
+        }
+      ]
+    },
+    {
+      "location_id": "loc_server_atrium",
+      "name": "Atrio de servidores",
+      "entry": "approach",
+      "mission_node": "focus",
+      "hostile_node": "focus",
+      "vendor_id": "",
+      "contact_name": "",
+      "greeting": "",
+      "contact": "res://assets/combat/v3/contacts/loc_server_atrium.png",
+      "nodes": [
+        {
+          "id": "approach",
+          "name": "Acceso técnico",
+          "description": "Los conductos de refrigeración marcan el acceso técnico.",
+          "image": "res://assets/exploration/locations_v2/loc_server_atrium_approach.png",
+          "indoor": false,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.15,
+            0.8
+          ],
+          "exits": [
+            {
+              "to": "primary",
+              "direction": "forward",
+              "anchor": [
+                0.52,
+                0.59
+              ],
+              "minutes": 1,
+              "kind": "door"
+            }
+          ],
+          "interactions": [],
+          "short_name": "Acceso"
+        },
+        {
+          "id": "primary",
+          "name": "Atrio de servidores",
+          "description": "El atrio reparte los pasillos entre racks y terminales.",
+          "image": "res://assets/locations/loc_corporate_server_atrium_v1.png",
+          "indoor": true,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.44,
+            0.52
+          ],
+          "exits": [
+            {
+              "to": "approach",
+              "direction": "back",
+              "anchor": [
+                0.17,
+                0.84
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            },
+            {
+              "to": "focus",
+              "direction": "right",
+              "anchor": [
+                0.79,
+                0.62
+              ],
+              "minutes": 2,
+              "kind": "door"
+            },
+            {
+              "to": "branch",
+              "direction": "left",
+              "anchor": [
+                0.23,
+                0.51
+              ],
+              "minutes": 1,
+              "kind": "door"
+            }
+          ],
+          "interactions": [],
+          "short_name": "Atrio"
+        },
+        {
+          "id": "focus",
+          "name": "Terminal de intervención",
+          "description": "La terminal es el punto de intervención de las operaciones del atrio.",
+          "image": "res://assets/exploration/locations_v2/loc_server_atrium_focus.png",
+          "indoor": true,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.76,
+            0.34
+          ],
+          "exits": [
+            {
+              "to": "primary",
+              "direction": "back",
+              "anchor": [
+                0.22,
+                0.74
+              ],
+              "minutes": 1,
+              "kind": "door"
+            }
+          ],
+          "interactions": [
+            {
+              "id": "mission",
+              "label": "OPERACIÓN EN ESTE PUNTO",
+              "anchor": [
+                0.57,
+                0.51
+              ],
+              "condition": "mission"
+            }
+          ],
+          "short_name": "Terminal"
+        },
+        {
+          "id": "branch",
+          "name": "Corredor de refrigeración",
+          "description": "La refrigeración impone un zumbido constante. El corredor vuelve hacia el acceso.",
+          "image": "res://assets/exploration/v4/loc_server_atrium_branch.png",
+          "indoor": true,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.18,
+            0.27
+          ],
+          "exits": [
+            {
+              "to": "primary",
+              "direction": "back",
+              "anchor": [
+                0.53,
+                0.68
+              ],
+              "minutes": 1,
+              "kind": "door"
+            }
+          ],
+          "interactions": [],
+          "short_name": "Refrigeración"
+        }
+      ]
+    },
+    {
+      "location_id": "loc_corporate_transit",
+      "name": "Terminal corporativa",
+      "entry": "approach",
+      "mission_node": "focus",
+      "hostile_node": "focus",
+      "vendor_id": "",
+      "contact_name": "",
+      "greeting": "",
+      "contact": "res://assets/combat/v3/contacts/loc_corporate_transit.png",
+      "nodes": [
+        {
+          "id": "approach",
+          "name": "Acceso a la terminal",
+          "description": "Los pasos elevados llevan al vestíbulo de la terminal.",
+          "image": "res://assets/exploration/locations_v2/loc_corporate_transit_approach.png",
+          "indoor": false,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.15,
+            0.8
+          ],
+          "exits": [
+            {
+              "to": "primary",
+              "direction": "forward",
+              "anchor": [
+                0.52,
+                0.59
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            },
+            {
+              "to": "branch",
+              "direction": "right",
+              "anchor": [
+                0.81,
+                0.64
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            }
+          ],
+          "interactions": [],
+          "short_name": "Acceso"
+        },
+        {
+          "id": "primary",
+          "name": "Vestíbulo de tránsito",
+          "description": "Desde el vestíbulo puedes acercarte a atención o al andén.",
+          "image": "res://assets/locations/loc_corporate_transit_hub_v1.png",
+          "indoor": false,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.44,
+            0.52
+          ],
+          "exits": [
+            {
+              "to": "approach",
+              "direction": "back",
+              "anchor": [
+                0.17,
+                0.84
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            },
+            {
+              "to": "focus",
+              "direction": "right",
+              "anchor": [
+                0.79,
+                0.62
+              ],
+              "minutes": 2,
+              "kind": "walk"
+            },
+            {
+              "to": "branch",
+              "direction": "left",
+              "anchor": [
+                0.23,
+                0.51
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            }
+          ],
+          "interactions": [],
+          "short_name": "Vestíbulo"
+        },
+        {
+          "id": "focus",
+          "name": "Atención al viajero",
+          "description": "La atención de la terminal ofrece orientación sobre los servicios de la ciudad.",
+          "image": "res://assets/exploration/locations_v2/loc_corporate_transit_focus.png",
+          "indoor": false,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.76,
+            0.34
+          ],
+          "exits": [
+            {
+              "to": "primary",
+              "direction": "back",
+              "anchor": [
+                0.22,
+                0.74
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            }
+          ],
+          "interactions": [
+            {
+              "id": "mission",
+              "label": "OPERACIÓN EN ESTE PUNTO",
+              "anchor": [
+                0.57,
+                0.51
+              ],
+              "condition": "mission"
+            }
+          ],
+          "short_name": "Atención"
+        },
+        {
+          "id": "branch",
+          "name": "Andén",
+          "description": "El borde de seguridad separa la circulación peatonal de las vías.",
+          "image": "res://assets/exploration/v4/loc_corporate_transit_branch.png",
+          "indoor": false,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.18,
+            0.27
+          ],
+          "exits": [
+            {
+              "to": "primary",
+              "direction": "back",
+              "anchor": [
+                0.53,
+                0.68
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            },
+            {
+              "to": "approach",
+              "direction": "left",
+              "anchor": [
+                0.13,
+                0.8
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            }
+          ],
+          "interactions": [],
+          "short_name": "Andén"
+        }
+      ]
+    },
+    {
+      "location_id": "loc_industrial_fabrication",
+      "name": "Nave de fabricación",
+      "entry": "approach",
+      "mission_node": "focus",
+      "hostile_node": "focus",
+      "vendor_id": "",
+      "contact_name": "",
+      "greeting": "",
+      "contact": "res://assets/combat/v3/contacts/loc_industrial_fabrication.png",
+      "nodes": [
+        {
+          "id": "approach",
+          "name": "Acceso a la nave",
+          "description": "La entrada da paso a una nave de maquinaria pesada.",
+          "image": "res://assets/exploration/locations_v2/loc_industrial_fabrication_approach.png",
+          "indoor": false,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.15,
+            0.8
+          ],
+          "exits": [
+            {
+              "to": "primary",
+              "direction": "forward",
+              "anchor": [
+                0.52,
+                0.59
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            },
+            {
+              "to": "branch",
+              "direction": "right",
+              "anchor": [
+                0.81,
+                0.64
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            }
+          ],
+          "interactions": [],
+          "short_name": "Acceso"
+        },
+        {
+          "id": "primary",
+          "name": "Línea de fabricación",
+          "description": "Las líneas de montaje rodean el acceso a control y la pasarela.",
+          "image": "res://assets/locations/loc_industrial_fabrication_hall_v1.png",
+          "indoor": true,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.44,
+            0.52
+          ],
+          "exits": [
+            {
+              "to": "approach",
+              "direction": "back",
+              "anchor": [
+                0.17,
+                0.84
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            },
+            {
+              "to": "focus",
+              "direction": "right",
+              "anchor": [
+                0.79,
+                0.62
+              ],
+              "minutes": 2,
+              "kind": "walk"
+            },
+            {
+              "to": "branch",
+              "direction": "left",
+              "anchor": [
+                0.23,
+                0.51
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            }
+          ],
+          "interactions": [],
+          "short_name": "Montaje"
+        },
+        {
+          "id": "focus",
+          "name": "Mesa de control",
+          "description": "La mesa de control es el punto de las operaciones de fabricación.",
+          "image": "res://assets/exploration/locations_v2/loc_industrial_fabrication_focus.png",
+          "indoor": true,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.76,
+            0.34
+          ],
+          "exits": [
+            {
+              "to": "primary",
+              "direction": "back",
+              "anchor": [
+                0.22,
+                0.74
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            }
+          ],
+          "interactions": [
+            {
+              "id": "mission",
+              "label": "OPERACIÓN EN ESTE PUNTO",
+              "anchor": [
+                0.57,
+                0.51
+              ],
+              "condition": "mission"
+            }
+          ],
+          "short_name": "Control"
+        },
+        {
+          "id": "branch",
+          "name": "Pasarela de montaje",
+          "description": "La pasarela permite observar el montaje. Un contenedor de descarte conserva piezas reutilizables.",
+          "image": "res://assets/exploration/v4/loc_industrial_fabrication_branch.png",
+          "indoor": true,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.18,
+            0.27
+          ],
+          "exits": [
+            {
+              "to": "primary",
+              "direction": "back",
+              "anchor": [
+                0.53,
+                0.68
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            },
+            {
+              "to": "approach",
+              "direction": "left",
+              "anchor": [
+                0.13,
+                0.8
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            }
+          ],
+          "interactions": [
+            {
+              "id": "collect",
+              "value": "loc_industrial_fabrication:parts",
+              "item_id": "mat_mechanical",
+              "quantity": 1,
+              "label": "RECUPERAR PIEZA",
+              "anchor": [
+                0.83,
+                0.79
+              ],
+              "condition": "unclaimed"
+            }
+          ],
+          "short_name": "Pasarela"
+        }
+      ]
+    },
+    {
+      "location_id": "loc_industrial_rail",
+      "name": "Patio ferroviario",
+      "entry": "approach",
+      "mission_node": "focus",
+      "hostile_node": "focus",
+      "vendor_id": "",
+      "contact_name": "",
+      "greeting": "",
+      "contact": "res://assets/combat/v3/contacts/loc_industrial_rail.png",
+      "nodes": [
+        {
+          "id": "approach",
+          "name": "Acceso al patio",
+          "description": "El camino de servicio bordea las vías del patio industrial.",
+          "image": "res://assets/exploration/locations_v2/loc_industrial_rail_approach.png",
+          "indoor": false,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.15,
+            0.8
+          ],
+          "exits": [
+            {
+              "to": "primary",
+              "direction": "forward",
+              "anchor": [
+                0.52,
+                0.59
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            }
+          ],
+          "interactions": [],
+          "short_name": "Acceso"
+        },
+        {
+          "id": "primary",
+          "name": "Vías de carga",
+          "description": "Las vías y los vagones delimitan los pasos permitidos; no se atraviesa el área ferroviaria por cualquier punto.",
+          "image": "res://assets/locations/loc_industrial_freight_rail_v1.png",
+          "indoor": false,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.44,
+            0.52
+          ],
+          "exits": [
+            {
+              "to": "approach",
+              "direction": "back",
+              "anchor": [
+                0.17,
+                0.84
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            },
+            {
+              "to": "focus",
+              "direction": "right",
+              "anchor": [
+                0.79,
+                0.62
+              ],
+              "minutes": 2,
+              "kind": "walk"
+            },
+            {
+              "to": "branch",
+              "direction": "left",
+              "anchor": [
+                0.23,
+                0.51
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            }
+          ],
+          "interactions": [],
+          "short_name": "Vías"
+        },
+        {
+          "id": "focus",
+          "name": "Control de carga",
+          "description": "La cabina de control reúne los documentos de la carga.",
+          "image": "res://assets/exploration/locations_v2/loc_industrial_rail_focus.png",
+          "indoor": false,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.76,
+            0.34
+          ],
+          "exits": [
+            {
+              "to": "primary",
+              "direction": "back",
+              "anchor": [
+                0.22,
+                0.74
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            }
+          ],
+          "interactions": [
+            {
+              "id": "mission",
+              "label": "OPERACIÓN EN ESTE PUNTO",
+              "anchor": [
+                0.57,
+                0.51
+              ],
+              "condition": "mission"
+            }
+          ],
+          "short_name": "Carga"
+        },
+        {
+          "id": "branch",
+          "name": "Muelle de transferencia",
+          "description": "La plataforma de transferencia conecta el patio con el acceso de servicio.",
+          "image": "res://assets/exploration/v4/loc_industrial_rail_branch.png",
+          "indoor": false,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.18,
+            0.27
+          ],
+          "exits": [
+            {
+              "to": "primary",
+              "direction": "back",
+              "anchor": [
+                0.53,
+                0.68
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            }
+          ],
+          "interactions": [],
+          "short_name": "Muelle"
+        }
+      ]
+    },
+    {
+      "location_id": "loc_industrial_plant",
+      "name": "Planta industrial",
+      "entry": "approach",
+      "mission_node": "focus",
+      "hostile_node": "focus",
+      "vendor_id": "",
+      "contact_name": "",
+      "greeting": "",
+      "contact": "res://assets/combat/v3/contacts/loc_industrial_plant.png",
+      "nodes": [
+        {
+          "id": "approach",
+          "name": "Acceso a la planta",
+          "description": "El acceso industrial conduce al interior de la planta.",
+          "image": "res://assets/exploration/locations_v2/loc_industrial_plant_approach.png",
+          "indoor": false,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.15,
+            0.8
+          ],
+          "exits": [
+            {
+              "to": "primary",
+              "direction": "forward",
+              "anchor": [
+                0.52,
+                0.59
+              ],
+              "minutes": 1,
+              "kind": "door"
+            },
+            {
+              "to": "branch",
+              "direction": "right",
+              "anchor": [
+                0.81,
+                0.64
+              ],
+              "minutes": 1,
+              "kind": "door"
+            }
+          ],
+          "interactions": [],
+          "short_name": "Acceso"
+        },
+        {
+          "id": "primary",
+          "name": "Patio energético",
+          "description": "Las máquinas dejan un paso despejado hacia control y turbinas.",
+          "image": "res://assets/locations/loc_industrial_plant_v1.png",
+          "indoor": false,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.44,
+            0.52
+          ],
+          "exits": [
+            {
+              "to": "approach",
+              "direction": "back",
+              "anchor": [
+                0.17,
+                0.84
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            },
+            {
+              "to": "focus",
+              "direction": "right",
+              "anchor": [
+                0.79,
+                0.62
+              ],
+              "minutes": 2,
+              "kind": "door"
+            },
+            {
+              "to": "branch",
+              "direction": "left",
+              "anchor": [
+                0.23,
+                0.51
+              ],
+              "minutes": 1,
+              "kind": "door"
+            }
+          ],
+          "interactions": [],
+          "short_name": "Generadores"
+        },
+        {
+          "id": "focus",
+          "name": "Puesto de control",
+          "description": "El puesto de control permite acceder a las funciones disponibles de esta propiedad.",
+          "image": "res://assets/exploration/locations_v2/loc_industrial_plant_focus.png",
+          "indoor": true,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.76,
+            0.34
+          ],
+          "exits": [
+            {
+              "to": "primary",
+              "direction": "back",
+              "anchor": [
+                0.22,
+                0.74
+              ],
+              "minutes": 1,
+              "kind": "door"
+            }
+          ],
+          "interactions": [
+            {
+              "id": "mission",
+              "label": "OPERACIÓN EN ESTE PUNTO",
+              "anchor": [
+                0.57,
+                0.51
+              ],
+              "condition": "mission"
+            }
+          ],
+          "short_name": "Control"
+        },
+        {
+          "id": "branch",
+          "name": "Sala de turbinas",
+          "description": "La sala de turbinas revela el tamaño de la instalación sin abrir una segunda propiedad.",
+          "image": "res://assets/exploration/v4/loc_industrial_plant_branch.png",
+          "indoor": true,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.18,
+            0.27
+          ],
+          "exits": [
+            {
+              "to": "primary",
+              "direction": "back",
+              "anchor": [
+                0.53,
+                0.68
+              ],
+              "minutes": 1,
+              "kind": "door"
+            },
+            {
+              "to": "approach",
+              "direction": "left",
+              "anchor": [
+                0.13,
+                0.8
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            }
+          ],
+          "interactions": [],
+          "short_name": "Turbinas"
+        }
+      ]
+    },
+    {
+      "location_id": "loc_industrial_pumping",
+      "name": "Estación de bombeo",
+      "entry": "approach",
+      "mission_node": "focus",
+      "hostile_node": "focus",
+      "vendor_id": "",
+      "contact_name": "",
+      "greeting": "",
+      "contact": "res://assets/combat/v3/contacts/loc_industrial_pumping.png",
+      "nodes": [
+        {
+          "id": "approach",
+          "name": "Acceso a la estación",
+          "description": "La pasarela de acceso llega a la estación junto al agua industrial.",
+          "image": "res://assets/exploration/locations_v2/loc_industrial_pumping_approach.png",
+          "indoor": false,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.15,
+            0.8
+          ],
+          "exits": [
+            {
+              "to": "primary",
+              "direction": "forward",
+              "anchor": [
+                0.52,
+                0.59
+              ],
+              "minutes": 1,
+              "kind": "door"
+            },
+            {
+              "to": "branch",
+              "direction": "right",
+              "anchor": [
+                0.81,
+                0.64
+              ],
+              "minutes": 1,
+              "kind": "door"
+            }
+          ],
+          "interactions": [],
+          "short_name": "Acceso"
+        },
+        {
+          "id": "primary",
+          "name": "Sala de bombas",
+          "description": "Las bombas conectan el circuito de agua con las galerías interiores.",
+          "image": "res://assets/locations/loc_industrial_pumping_station_v1.png",
+          "indoor": true,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.44,
+            0.52
+          ],
+          "exits": [
+            {
+              "to": "approach",
+              "direction": "back",
+              "anchor": [
+                0.17,
+                0.84
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            },
+            {
+              "to": "focus",
+              "direction": "right",
+              "anchor": [
+                0.79,
+                0.62
+              ],
+              "minutes": 2,
+              "kind": "door"
+            },
+            {
+              "to": "branch",
+              "direction": "left",
+              "anchor": [
+                0.23,
+                0.51
+              ],
+              "minutes": 1,
+              "kind": "door"
+            }
+          ],
+          "interactions": [],
+          "short_name": "Bombas"
+        },
+        {
+          "id": "focus",
+          "name": "Consola hidráulica",
+          "description": "La consola da acceso a los servicios disponibles en la estación.",
+          "image": "res://assets/exploration/locations_v2/loc_industrial_pumping_focus.png",
+          "indoor": true,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.76,
+            0.34
+          ],
+          "exits": [
+            {
+              "to": "primary",
+              "direction": "back",
+              "anchor": [
+                0.22,
+                0.74
+              ],
+              "minutes": 1,
+              "kind": "door"
+            }
+          ],
+          "interactions": [
+            {
+              "id": "mission",
+              "label": "OPERACIÓN EN ESTE PUNTO",
+              "anchor": [
+                0.57,
+                0.51
+              ],
+              "condition": "mission"
+            }
+          ],
+          "short_name": "Hidráulica"
+        },
+        {
+          "id": "branch",
+          "name": "Galería de válvulas",
+          "description": "La galería permite inspeccionar las válvulas; quedan componentes electrónicos en una caja de mantenimiento.",
+          "image": "res://assets/exploration/v4/loc_industrial_pumping_branch.png",
+          "indoor": true,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.18,
+            0.27
+          ],
+          "exits": [
+            {
+              "to": "primary",
+              "direction": "back",
+              "anchor": [
+                0.53,
+                0.68
+              ],
+              "minutes": 1,
+              "kind": "door"
+            },
+            {
+              "to": "approach",
+              "direction": "left",
+              "anchor": [
+                0.13,
+                0.8
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            }
+          ],
+          "interactions": [
+            {
+              "id": "collect",
+              "value": "loc_industrial_pumping:parts",
+              "item_id": "mat_electronic",
+              "quantity": 1,
+              "label": "RECUPERAR PIEZA",
+              "anchor": [
+                0.83,
+                0.79
+              ],
+              "condition": "unclaimed"
+            }
+          ],
+          "short_name": "Válvulas"
+        }
+      ]
+    },
+    {
+      "location_id": "loc_industrial_scrap",
+      "name": "Patio Cero",
+      "entry": "approach",
+      "mission_node": "focus",
+      "hostile_node": "focus",
+      "vendor_id": "vendor_industrial_scrap",
+      "contact_name": "Mako",
+      "greeting": "Trae el arma descargada si quieres venderla. Para reparar hacen falta materiales.",
+      "contact": "res://assets/combat/v3/contacts/loc_industrial_scrap.png",
+      "nodes": [
+        {
+          "id": "approach",
+          "name": "Acceso al desguace",
+          "description": "Los montones de chatarra dejan un camino hacia el taller.",
+          "image": "res://assets/exploration/locations_v2/loc_industrial_scrap_approach.png",
+          "indoor": false,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.15,
+            0.8
+          ],
+          "exits": [
+            {
+              "to": "primary",
+              "direction": "forward",
+              "anchor": [
+                0.52,
+                0.59
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            }
+          ],
+          "interactions": [],
+          "short_name": "Acceso"
+        },
+        {
+          "id": "primary",
+          "name": "Patio de chatarra",
+          "description": "El patio conecta el mostrador con el almacén. Algunas zonas continúan ocupadas por gente armada.",
+          "image": "res://assets/locations/loc_industrial_scrap_yard_v1.png",
+          "indoor": false,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.44,
+            0.52
+          ],
+          "exits": [
+            {
+              "to": "approach",
+              "direction": "back",
+              "anchor": [
+                0.17,
+                0.84
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            },
+            {
+              "to": "focus",
+              "direction": "right",
+              "anchor": [
+                0.79,
+                0.62
+              ],
+              "minutes": 2,
+              "kind": "walk"
+            },
+            {
+              "to": "branch",
+              "direction": "left",
+              "anchor": [
+                0.23,
+                0.51
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            }
+          ],
+          "interactions": [],
+          "short_name": "Patio"
+        },
+        {
+          "id": "focus",
+          "name": "Mostrador del taller",
+          "description": "Detrás del mostrador se encuentra el taller de reparación y recambios.",
+          "image": "res://assets/exploration/locations_v2/loc_industrial_scrap_focus.png",
+          "indoor": false,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.76,
+            0.34
+          ],
+          "exits": [
+            {
+              "to": "primary",
+              "direction": "back",
+              "anchor": [
+                0.22,
+                0.74
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            },
+            {
+              "to": "shop",
+              "direction": "forward",
+              "anchor": [
+                0.73,
+                0.56
+              ],
+              "minutes": 1,
+              "kind": "door"
+            }
+          ],
+          "interactions": [
+            {
+              "id": "mission",
+              "label": "OPERACIÓN EN ESTE PUNTO",
+              "anchor": [
+                0.57,
+                0.51
+              ],
+              "condition": "mission"
+            }
+          ],
+          "short_name": "Mostrador"
+        },
+        {
+          "id": "branch",
+          "name": "Almacén de motores",
+          "description": "Los motores desechados conservan una pieza mecánica recuperable.",
+          "image": "res://assets/exploration/v4/loc_industrial_scrap_branch.png",
+          "indoor": true,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.18,
+            0.27
+          ],
+          "exits": [
+            {
+              "to": "primary",
+              "direction": "back",
+              "anchor": [
+                0.53,
+                0.68
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            }
+          ],
+          "interactions": [
+            {
+              "id": "collect",
+              "value": "loc_industrial_scrap:parts",
+              "item_id": "mat_mechanical",
+              "quantity": 1,
+              "label": "RECUPERAR PIEZA",
+              "anchor": [
+                0.83,
+                0.79
+              ],
+              "condition": "unclaimed"
+            }
+          ],
+          "short_name": "Motores"
+        },
+        {
+          "id": "shop",
+          "name": "Taller del desguace",
+          "description": "Trae el arma descargada si quieres venderla. Para reparar hacen falta materiales.",
+          "image": "res://assets/exploration/v4/loc_industrial_scrap_shop.png",
+          "indoor": true,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.93,
+            0.23
+          ],
+          "exits": [
+            {
+              "to": "focus",
+              "direction": "back",
+              "anchor": [
+                0.16,
+                0.72
+              ],
+              "minutes": 2,
+              "kind": "door"
+            }
+          ],
+          "interactions": [
+            {
+              "id": "vendor",
+              "label": "HABLAR CON MAKO",
+              "value": "vendor_industrial_scrap",
+              "anchor": [
+                0.36,
+                0.6
+              ],
+              "condition": "open"
+            }
+          ],
+          "short_name": "Comercio"
+        }
+      ]
+    },
+    {
+      "location_id": "loc_port_terminal",
+      "name": "Terminal portuaria",
+      "entry": "approach",
+      "mission_node": "focus",
+      "hostile_node": "focus",
+      "vendor_id": "",
+      "contact_name": "",
+      "greeting": "",
+      "contact": "res://assets/combat/v3/contacts/loc_port_terminal.png",
+      "nodes": [
+        {
+          "id": "approach",
+          "name": "Acceso al puerto",
+          "description": "El camino llega a la terminal entre grúas y edificios de servicio.",
+          "image": "res://assets/exploration/locations_v2/loc_port_terminal_approach.png",
+          "indoor": false,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.15,
+            0.8
+          ],
+          "exits": [
+            {
+              "to": "primary",
+              "direction": "forward",
+              "anchor": [
+                0.52,
+                0.59
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            },
+            {
+              "to": "branch",
+              "direction": "right",
+              "anchor": [
+                0.81,
+                0.64
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            }
+          ],
+          "interactions": [],
+          "short_name": "Acceso"
+        },
+        {
+          "id": "primary",
+          "name": "Explanada portuaria",
+          "description": "El vestíbulo mantiene separadas las rutas de pasajeros y mercancías.",
+          "image": "res://assets/locations/loc_port_terminal_v1.png",
+          "indoor": false,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.44,
+            0.52
+          ],
+          "exits": [
+            {
+              "to": "approach",
+              "direction": "back",
+              "anchor": [
+                0.17,
+                0.84
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            },
+            {
+              "to": "focus",
+              "direction": "right",
+              "anchor": [
+                0.79,
+                0.62
+              ],
+              "minutes": 2,
+              "kind": "walk"
+            },
+            {
+              "to": "branch",
+              "direction": "left",
+              "anchor": [
+                0.23,
+                0.51
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            }
+          ],
+          "interactions": [],
+          "short_name": "Explanada"
+        },
+        {
+          "id": "focus",
+          "name": "Control de embarque",
+          "description": "Aquí se encuentran los contactos y operaciones de la terminal.",
+          "image": "res://assets/exploration/locations_v2/loc_port_terminal_focus.png",
+          "indoor": false,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.76,
+            0.34
+          ],
+          "exits": [
+            {
+              "to": "primary",
+              "direction": "back",
+              "anchor": [
+                0.22,
+                0.74
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            }
+          ],
+          "interactions": [
+            {
+              "id": "mission",
+              "label": "OPERACIÓN EN ESTE PUNTO",
+              "anchor": [
+                0.57,
+                0.51
+              ],
+              "condition": "mission"
+            }
+          ],
+          "short_name": "Embarque"
+        },
+        {
+          "id": "branch",
+          "name": "Pasarela de embarque",
+          "description": "La pasarela recorre el borde del embarque sin entrar en el agua.",
+          "image": "res://assets/exploration/v4/loc_port_terminal_branch.png",
+          "indoor": false,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.18,
+            0.27
+          ],
+          "exits": [
+            {
+              "to": "primary",
+              "direction": "back",
+              "anchor": [
+                0.53,
+                0.68
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            },
+            {
+              "to": "approach",
+              "direction": "left",
+              "anchor": [
+                0.13,
+                0.8
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            }
+          ],
+          "interactions": [],
+          "short_name": "Embarque"
+        }
+      ]
+    },
+    {
+      "location_id": "loc_port_container",
+      "name": "Terminal 47",
+      "entry": "approach",
+      "mission_node": "focus",
+      "hostile_node": "focus",
+      "vendor_id": "vendor_port_container",
+      "contact_name": "Sena",
+      "greeting": "Piezas de seguridad y munición. El stock cambia con las llegadas al puerto.",
+      "contact": "res://assets/combat/v3/contacts/loc_port_container.png",
+      "nodes": [
+        {
+          "id": "approach",
+          "name": "Acceso al mercado",
+          "description": "Las calles del mercado se forman entre filas de contenedores.",
+          "image": "res://assets/exploration/locations_v2/loc_port_container_approach.png",
+          "indoor": false,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.15,
+            0.8
+          ],
+          "exits": [
+            {
+              "to": "primary",
+              "direction": "forward",
+              "anchor": [
+                0.52,
+                0.59
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            },
+            {
+              "to": "branch",
+              "direction": "right",
+              "anchor": [
+                0.81,
+                0.64
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            }
+          ],
+          "interactions": [],
+          "short_name": "Acceso"
+        },
+        {
+          "id": "primary",
+          "name": "Calle de contenedores",
+          "description": "La calle conduce al puesto comercial y al almacén lateral.",
+          "image": "res://assets/locations/loc_port_container_market_v1.png",
+          "indoor": false,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.44,
+            0.52
+          ],
+          "exits": [
+            {
+              "to": "approach",
+              "direction": "back",
+              "anchor": [
+                0.17,
+                0.84
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            },
+            {
+              "to": "focus",
+              "direction": "right",
+              "anchor": [
+                0.79,
+                0.62
+              ],
+              "minutes": 2,
+              "kind": "walk"
+            },
+            {
+              "to": "branch",
+              "direction": "left",
+              "anchor": [
+                0.23,
+                0.51
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            }
+          ],
+          "interactions": [],
+          "short_name": "Mercado"
+        },
+        {
+          "id": "focus",
+          "name": "Puesto comercial",
+          "description": "El puesto conecta con el interior del comercio. La mercancía no se entrega fuera del mostrador.",
+          "image": "res://assets/exploration/locations_v2/loc_port_container_focus.png",
+          "indoor": false,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.76,
+            0.34
+          ],
+          "exits": [
+            {
+              "to": "primary",
+              "direction": "back",
+              "anchor": [
+                0.22,
+                0.74
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            },
+            {
+              "to": "shop",
+              "direction": "forward",
+              "anchor": [
+                0.73,
+                0.56
+              ],
+              "minutes": 1,
+              "kind": "door"
+            }
+          ],
+          "interactions": [
+            {
+              "id": "mission",
+              "label": "OPERACIÓN EN ESTE PUNTO",
+              "anchor": [
+                0.57,
+                0.51
+              ],
+              "condition": "mission"
+            }
+          ],
+          "short_name": "Puesto"
+        },
+        {
+          "id": "branch",
+          "name": "Almacén comercial",
+          "description": "Las puertas de acero del almacén dan a la misma calle de contenedores.",
+          "image": "res://assets/exploration/v4/loc_port_container_branch.png",
+          "indoor": true,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.18,
+            0.27
+          ],
+          "exits": [
+            {
+              "to": "primary",
+              "direction": "back",
+              "anchor": [
+                0.53,
+                0.68
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            },
+            {
+              "to": "approach",
+              "direction": "left",
+              "anchor": [
+                0.13,
+                0.8
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            }
+          ],
+          "interactions": [],
+          "short_name": "Almacén"
+        },
+        {
+          "id": "shop",
+          "name": "Bazar del contenedor",
+          "description": "Piezas de seguridad y munición. El stock cambia con las llegadas al puerto.",
+          "image": "res://assets/exploration/v4/loc_port_container_shop.png",
+          "indoor": true,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.93,
+            0.23
+          ],
+          "exits": [
+            {
+              "to": "focus",
+              "direction": "back",
+              "anchor": [
+                0.16,
+                0.72
+              ],
+              "minutes": 2,
+              "kind": "door"
+            }
+          ],
+          "interactions": [
+            {
+              "id": "vendor",
+              "label": "HABLAR CON SENA",
+              "value": "vendor_port_container",
+              "anchor": [
+                0.36,
+                0.6
+              ],
+              "condition": "open"
+            }
+          ],
+          "short_name": "Comercio"
+        }
+      ]
+    },
+    {
+      "location_id": "loc_port_customs",
+      "name": "Aduana del puerto",
+      "entry": "approach",
+      "mission_node": "focus",
+      "hostile_node": "focus",
+      "vendor_id": "",
+      "contact_name": "",
+      "greeting": "",
+      "contact": "res://assets/combat/v3/contacts/loc_port_customs.png",
+      "nodes": [
+        {
+          "id": "approach",
+          "name": "Acceso a la aduana",
+          "description": "Las barreras regulan el acceso a los patios de la aduana.",
+          "image": "res://assets/exploration/locations_v2/loc_port_customs_approach.png",
+          "indoor": false,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.15,
+            0.8
+          ],
+          "exits": [
+            {
+              "to": "primary",
+              "direction": "forward",
+              "anchor": [
+                0.52,
+                0.59
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            }
+          ],
+          "interactions": [],
+          "short_name": "Acceso"
+        },
+        {
+          "id": "primary",
+          "name": "Patio de revisión",
+          "description": "El patio comunica el puesto de inspección con un corredor peatonal.",
+          "image": "res://assets/locations/loc_port_customs_yard_v1.png",
+          "indoor": false,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.44,
+            0.52
+          ],
+          "exits": [
+            {
+              "to": "approach",
+              "direction": "back",
+              "anchor": [
+                0.17,
+                0.84
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            },
+            {
+              "to": "focus",
+              "direction": "right",
+              "anchor": [
+                0.79,
+                0.62
+              ],
+              "minutes": 2,
+              "kind": "walk"
+            },
+            {
+              "to": "branch",
+              "direction": "left",
+              "anchor": [
+                0.23,
+                0.51
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            }
+          ],
+          "interactions": [],
+          "short_name": "Revisión"
+        },
+        {
+          "id": "focus",
+          "name": "Puesto de inspección",
+          "description": "El puesto guarda los documentos de las operaciones de aduana.",
+          "image": "res://assets/exploration/locations_v2/loc_port_customs_focus.png",
+          "indoor": false,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.76,
+            0.34
+          ],
+          "exits": [
+            {
+              "to": "primary",
+              "direction": "back",
+              "anchor": [
+                0.22,
+                0.74
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            }
+          ],
+          "interactions": [
+            {
+              "id": "mission",
+              "label": "OPERACIÓN EN ESTE PUNTO",
+              "anchor": [
+                0.57,
+                0.51
+              ],
+              "condition": "mission"
+            }
+          ],
+          "short_name": "Inspección"
+        },
+        {
+          "id": "branch",
+          "name": "Corredor de revisión",
+          "description": "El corredor permite volver al acceso sin atravesar las filas de carga.",
+          "image": "res://assets/exploration/v4/loc_port_customs_branch.png",
+          "indoor": false,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.18,
+            0.27
+          ],
+          "exits": [
+            {
+              "to": "primary",
+              "direction": "back",
+              "anchor": [
+                0.53,
+                0.68
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            }
+          ],
+          "interactions": [],
+          "short_name": "Corredor"
+        }
+      ]
+    },
+    {
+      "location_id": "loc_port_floodgate",
+      "name": "Compuerta portuaria",
+      "entry": "approach",
+      "mission_node": "focus",
+      "hostile_node": "focus",
+      "vendor_id": "",
+      "contact_name": "",
+      "greeting": "",
+      "contact": "res://assets/combat/v3/contacts/loc_port_floodgate.png",
+      "nodes": [
+        {
+          "id": "approach",
+          "name": "Acceso hidráulico",
+          "description": "Una pasarela sobre el canal conduce a la estación.",
+          "image": "res://assets/exploration/locations_v2/loc_port_floodgate_approach.png",
+          "indoor": false,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.15,
+            0.8
+          ],
+          "exits": [
+            {
+              "to": "primary",
+              "direction": "forward",
+              "anchor": [
+                0.52,
+                0.59
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            },
+            {
+              "to": "branch",
+              "direction": "right",
+              "anchor": [
+                0.81,
+                0.64
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            }
+          ],
+          "interactions": [],
+          "short_name": "Acceso"
+        },
+        {
+          "id": "primary",
+          "name": "Estación de compuertas",
+          "description": "El edificio de control se levanta junto a las compuertas, con acceso a la galería.",
+          "image": "res://assets/locations/loc_port_floodgate_control_v1.png",
+          "indoor": false,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.44,
+            0.52
+          ],
+          "exits": [
+            {
+              "to": "approach",
+              "direction": "back",
+              "anchor": [
+                0.17,
+                0.84
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            },
+            {
+              "to": "focus",
+              "direction": "right",
+              "anchor": [
+                0.79,
+                0.62
+              ],
+              "minutes": 2,
+              "kind": "walk"
+            },
+            {
+              "to": "branch",
+              "direction": "left",
+              "anchor": [
+                0.23,
+                0.51
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            }
+          ],
+          "interactions": [],
+          "short_name": "Compuertas"
+        },
+        {
+          "id": "focus",
+          "name": "Consola de control",
+          "description": "Las funciones de infraestructura disponibles se consultan desde esta consola.",
+          "image": "res://assets/exploration/locations_v2/loc_port_floodgate_focus.png",
+          "indoor": false,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.76,
+            0.34
+          ],
+          "exits": [
+            {
+              "to": "primary",
+              "direction": "back",
+              "anchor": [
+                0.22,
+                0.74
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            }
+          ],
+          "interactions": [
+            {
+              "id": "mission",
+              "label": "OPERACIÓN EN ESTE PUNTO",
+              "anchor": [
+                0.57,
+                0.51
+              ],
+              "condition": "mission"
+            }
+          ],
+          "short_name": "Control"
+        },
+        {
+          "id": "branch",
+          "name": "Galería hidráulica",
+          "description": "La galería recorre los mecanismos de la compuerta. La vigilancia autónoma protege el perímetro.",
+          "image": "res://assets/exploration/v4/loc_port_floodgate_branch.png",
+          "indoor": false,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.18,
+            0.27
+          ],
+          "exits": [
+            {
+              "to": "primary",
+              "direction": "back",
+              "anchor": [
+                0.53,
+                0.68
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            },
+            {
+              "to": "approach",
+              "direction": "left",
+              "anchor": [
+                0.13,
+                0.8
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            }
+          ],
+          "interactions": [],
+          "short_name": "Galería"
+        }
+      ]
+    },
+    {
+      "location_id": "loc_port_repair",
+      "name": "Dique de reparación",
+      "entry": "approach",
+      "mission_node": "focus",
+      "hostile_node": "focus",
+      "vendor_id": "",
+      "contact_name": "",
+      "greeting": "",
+      "contact": "res://assets/combat/v3/contacts/loc_port_repair.png",
+      "nodes": [
+        {
+          "id": "approach",
+          "name": "Acceso al dique",
+          "description": "El acceso bordea el dique y las naves de servicio.",
+          "image": "res://assets/exploration/locations_v2/loc_port_repair_approach.png",
+          "indoor": false,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.15,
+            0.8
+          ],
+          "exits": [
+            {
+              "to": "primary",
+              "direction": "forward",
+              "anchor": [
+                0.52,
+                0.59
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            },
+            {
+              "to": "branch",
+              "direction": "right",
+              "anchor": [
+                0.81,
+                0.64
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            }
+          ],
+          "interactions": [],
+          "short_name": "Acceso"
+        },
+        {
+          "id": "primary",
+          "name": "Dique naval",
+          "description": "La nave de reparación comparte el paso con el taller.",
+          "image": "res://assets/locations/loc_port_ship_repair_v1.png",
+          "indoor": false,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.44,
+            0.52
+          ],
+          "exits": [
+            {
+              "to": "approach",
+              "direction": "back",
+              "anchor": [
+                0.17,
+                0.84
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            },
+            {
+              "to": "focus",
+              "direction": "right",
+              "anchor": [
+                0.79,
+                0.62
+              ],
+              "minutes": 2,
+              "kind": "walk"
+            },
+            {
+              "to": "branch",
+              "direction": "left",
+              "anchor": [
+                0.23,
+                0.51
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            }
+          ],
+          "interactions": [],
+          "short_name": "Dique"
+        },
+        {
+          "id": "focus",
+          "name": "Puesto del taller",
+          "description": "El puesto del taller reúne las funciones de esta ubicación.",
+          "image": "res://assets/exploration/locations_v2/loc_port_repair_focus.png",
+          "indoor": false,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.76,
+            0.34
+          ],
+          "exits": [
+            {
+              "to": "primary",
+              "direction": "back",
+              "anchor": [
+                0.22,
+                0.74
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            }
+          ],
+          "interactions": [
+            {
+              "id": "mission",
+              "label": "OPERACIÓN EN ESTE PUNTO",
+              "anchor": [
+                0.57,
+                0.51
+              ],
+              "condition": "mission"
+            }
+          ],
+          "short_name": "Taller"
+        },
+        {
+          "id": "branch",
+          "name": "Nave de herramientas",
+          "description": "La nave guarda herramientas y equipos de reparación pesada; el paso regresa al dique.",
+          "image": "res://assets/exploration/v4/loc_port_repair_branch.png",
+          "indoor": true,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.18,
+            0.27
+          ],
+          "exits": [
+            {
+              "to": "primary",
+              "direction": "back",
+              "anchor": [
+                0.53,
+                0.68
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            },
+            {
+              "to": "approach",
+              "direction": "left",
+              "anchor": [
+                0.13,
+                0.8
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            }
+          ],
+          "interactions": [],
+          "short_name": "Herramientas"
+        }
+      ]
+    },
+    {
+      "location_id": "loc_port_barrier",
+      "name": "Barrera marítima",
+      "entry": "approach",
+      "mission_node": "focus",
+      "hostile_node": "focus",
+      "vendor_id": "",
+      "contact_name": "",
+      "greeting": "",
+      "contact": "res://assets/combat/v3/contacts/loc_port_barrier.png",
+      "nodes": [
+        {
+          "id": "approach",
+          "name": "Acceso a la barrera",
+          "description": "La calzada elevada conecta la barrera con el puerto.",
+          "image": "res://assets/exploration/locations_v2/loc_port_barrier_approach.png",
+          "indoor": false,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.15,
+            0.8
+          ],
+          "exits": [
+            {
+              "to": "primary",
+              "direction": "forward",
+              "anchor": [
+                0.52,
+                0.59
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            }
+          ],
+          "interactions": [],
+          "short_name": "Acceso"
+        },
+        {
+          "id": "primary",
+          "name": "Paso de la barrera",
+          "description": "El paso peatonal sigue el borde protegido de la barrera.",
+          "image": "res://assets/locations/loc_port_storm_barrier_v1.png",
+          "indoor": false,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.44,
+            0.52
+          ],
+          "exits": [
+            {
+              "to": "approach",
+              "direction": "back",
+              "anchor": [
+                0.17,
+                0.84
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            },
+            {
+              "to": "focus",
+              "direction": "right",
+              "anchor": [
+                0.79,
+                0.62
+              ],
+              "minutes": 2,
+              "kind": "walk"
+            },
+            {
+              "to": "branch",
+              "direction": "left",
+              "anchor": [
+                0.23,
+                0.51
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            }
+          ],
+          "interactions": [],
+          "short_name": "Barrera"
+        },
+        {
+          "id": "focus",
+          "name": "Centro de control",
+          "description": "El centro de control permite consultar las funciones de infraestructura disponibles.",
+          "image": "res://assets/exploration/locations_v2/loc_port_barrier_focus.png",
+          "indoor": false,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.76,
+            0.34
+          ],
+          "exits": [
+            {
+              "to": "primary",
+              "direction": "back",
+              "anchor": [
+                0.22,
+                0.74
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            }
+          ],
+          "interactions": [
+            {
+              "id": "mission",
+              "label": "OPERACIÓN EN ESTE PUNTO",
+              "anchor": [
+                0.57,
+                0.51
+              ],
+              "condition": "mission"
+            }
+          ],
+          "short_name": "Control"
+        },
+        {
+          "id": "branch",
+          "name": "Mirador de mantenimiento",
+          "description": "Desde el mirador se reconoce el puerto y la propia barrera; no es una ruta al mar.",
+          "image": "res://assets/exploration/v4/loc_port_barrier_branch.png",
+          "indoor": false,
+          "image_focus": [
+            0.5,
+            0.67
+          ],
+          "position": [
+            0.18,
+            0.27
+          ],
+          "exits": [
+            {
+              "to": "primary",
+              "direction": "back",
+              "anchor": [
+                0.53,
+                0.68
+              ],
+              "minutes": 1,
+              "kind": "walk"
+            }
+          ],
+          "interactions": [],
+          "short_name": "Mirador"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "starting_situations": [
+    {"starting_situation_id": "disowned", "label_key": "situation.disowned", "description_key": "situation.disowned.desc", "starting_credits": 0, "starting_debt": 5000, "starting_items": [], "tags": ["debt"]},
+    {"starting_situation_id": "gang_member", "label_key": "situation.gang_member", "description_key": "situation.gang_member.desc", "starting_credits": 100, "starting_debt": 0, "starting_items": [{"item_id": "street_knife", "quantity": 1}], "tags": ["gang"]},
+    {"starting_situation_id": "arriving_in_cyber_city", "label_key": "situation.arriving", "description_key": "situation.arriving.desc", "starting_credits": 400, "starting_debt": 0, "starting_items": [], "tags": ["traveler"]},
+    {"starting_situation_id": "debtor", "label_key": "situation.debtor", "description_key": "situation.debtor.desc", "starting_credits": 200, "starting_debt": 12000, "starting_items": [], "tags": ["debt"]},
+    {"starting_situation_id": "corporate_fugitive", "label_key": "situation.corporate_fugitive", "description_key": "situation.corporate_fugitive.desc", "starting_credits": 800, "starting_debt": 0, "starting_items": [{"item_id": "corporate_pistol", "quantity": 1}], "tags": ["corporate", "wanted"]},
+    {"starting_situation_id": "ex_cop", "label_key": "situation.ex_cop", "description_key": "situation.ex_cop.desc", "starting_credits": 600, "starting_debt": 0, "starting_items": [{"item_id": "police_baton", "quantity": 1}], "tags": ["law_enforcement"]},
+    {"starting_situation_id": "military_deserter", "label_key": "situation.military_deserter", "description_key": "situation.military_deserter.desc", "starting_credits": 150, "starting_debt": 0, "starting_items": [{"item_id": "military_pistol", "quantity": 1}], "tags": ["military", "wanted"]},
+    {"starting_situation_id": "failed_celebrity", "label_key": "situation.failed_celebrity", "description_key": "situation.failed_celebrity.desc", "starting_credits": 1000, "starting_debt": 3000, "starting_items": [], "tags": ["celebrity"]},
+    {"starting_situation_id": "underground_netrunner", "label_key": "situation.netrunner", "description_key": "situation.netrunner.desc", "starting_credits": 250, "starting_debt": 0, "starting_items": [{"item_id": "hacking_deck", "quantity": 1}], "tags": ["netrunner"]}
+  ]
+}

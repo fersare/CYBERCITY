@@ -1,0 +1,557 @@
+{
+  "schema_version": 2,
+  "language": "es",
+  "articles": [
+    {
+      "id": "news_normal_001", "format": "crónica", "byline": "Mirage · Ciudad", "image_id": "", "topics": ["workers", "industry"],
+      "title": "Cuando el taller cierra, empieza el segundo turno",
+      "deck": "Los reparadores del Distrito Calle discuten cómo mantener el servicio nocturno sin convertir el descanso en otro privilegio.",
+      "blocks": [
+        {"type": "paragraph", "text": "La última persiana del corredor baja cuando todavía hay clientes esperando. No buscan mejoras de lujo: traen una prótesis que no carga, un comunicador con el puerto roto o una herramienta de la que depende la jornada siguiente. Los talleres atienden esa demanda con turnos que rara vez aparecen en los anuncios luminosos."},
+        {"type": "quote", "text": "Si cierro temprano, mis clientes pierden el trabajo. Si no cierro nunca, lo pierdo yo.", "attribution": "Una reparadora que pidió no identificar su local"},
+        {"type": "paragraph", "text": "La propuesta que circula entre los encargados es repartir guardias, no mantener todas las puertas abiertas. El desacuerdo está en quién recibe los encargos mejor pagados y quién se queda con las reparaciones de emergencia. Un calendario compartido resolvería la cobertura, pero también expondría ingresos que muchos prefieren reservar."},
+        {"type": "paragraph", "text": "Mirage consultó a operadores del corredor; ninguno presentó un acuerdo definitivo. El debate describe una necesidad del barrio, no un nuevo horario comercial confirmado. Antes de desplazarse, los clientes deben comprobar la disponibilidad del taller concreto."}
+      ]
+    },
+    {
+      "id": "news_normal_002", "format": "reportaje", "byline": "Señal Cívica · Movilidad", "image_id": "news_street_rain_traffic", "topics": ["traffic", "transport"],
+      "title": "La fila que nadie conduce",
+      "deck": "El reparto automatizado ocupa la calle incluso cuando no transporta nada. Conductores y peatones cuentan quién paga la espera.",
+      "blocks": [
+        {"type": "paragraph", "text": "Una hilera de drones se mantiene sobre el cruce mientras los vehículos terrestres negocian el paso por debajo. Desde una ventana parece ordenada; desde la acera es una barrera que obliga a mirar arriba antes de avanzar. Los aparatos esperan una autorización de carga, pero su posición de espera ya consume espacio público."},
+        {"type": "paragraph", "text": "Los repartidores humanos describen una competencia desigual. Ellos no pueden abandonar un coche en mitad del corredor hasta recibir el siguiente encargo. Las unidades automáticas, en cambio, distribuyen la demora entre todas las personas que pasan. El tiempo figura como ahorro en un sistema y como retraso en otro."},
+        {"type": "heading", "text": "Esperar también ocupa espacio"},
+        {"type": "paragraph", "text": "La alternativa propuesta por vecinos es concentrar la espera fuera de los cruces y liberar los corredores peatonales. No exige prohibir el reparto, sino contar como uso de la vía los minutos en que el aparato está inmóvil. Los operadores no han publicado cómo incorporan ese coste a su cálculo."},
+        {"type": "paragraph", "text": "Señal Cívica solicitó a los operadores que publicaran cuánto tiempo permanece una unidad sobre un cruce antes de recibir autorización. Esa información permitiría discutir la ocupación de la calle con algo más que impresiones enfrentadas. Mientras no se conozca, llamar eficiente al sistema describe solo una parte del trayecto."}
+      ]
+    },
+    {
+      "id": "news_normal_003", "format": "análisis", "byline": "Ghost Report · Servicios", "image_id": "news_water_ration_queue", "topics": ["water", "utilities"],
+      "title": "El agua tiene un precio distinto después de subir las escaleras",
+      "deck": "La factura cuenta litros; quienes viven lejos de una toma cuentan también recipientes, horas y esfuerzo.",
+      "blocks": [
+        {"type": "paragraph", "text": "Comparar dos precios de agua parece sencillo hasta que se pregunta dónde se entrega. Un suministro que llega a la puerta no equivale a una toma compartida al otro extremo del barrio. La diferencia desaparece de las tablas comerciales, pero permanece en los brazos de quien carga los recipientes."},
+        {"type": "paragraph", "text": "Las conversaciones recogidas para este artículo distinguen tres gastos: el volumen comprado, el transporte y el tiempo sin trabajar. Una rebaja en el primero puede quedar anulada por los otros dos. Las viviendas altas sin ascensor añaden una cuarta barrera que ninguna tarifa por litro menciona."},
+        {"type": "quote", "text": "No quiero que me expliquen que sale barato. Quiero poder llevarlo a casa.", "attribution": "Residente del Distrito Calle"},
+        {"type": "paragraph", "text": "Ghost Report reclama que cualquier comparación pública identifique punto de entrega y condiciones de acceso. Eso no convierte toda compra en abuso ni prueba un desvío de suministro: permite discutir el coste completo. Una tarifa transparente tendría que decir también qué esfuerzo está dejando fuera de su cifra."}
+      ]
+    },
+    {
+      "id": "news_normal_004", "format": "entrevista", "byline": "Canal de facción · Red local", "image_id": "news_street_rooftop_antenna", "topics": ["network", "housing"],
+      "title": "«Una antena no convierte una azotea en propiedad de la red»",
+      "deck": "Una instaladora explica qué debe preguntar un edificio antes de aceptar un repetidor sobre sus viviendas.",
+      "blocks": [
+        {"type": "paragraph", "text": "Las nuevas antenas atraen promesas de mejor conexión y descuentos colectivos. También traen cables, visitas técnicas y decisiones sobre quién puede entrar al techo. Hablamos con una instaladora del distrito sobre esa parte del contrato que suele quedar debajo de la cifra de velocidad."},
+        {"type": "heading", "text": "¿Qué miras primero al llegar a un edificio?"},
+        {"type": "paragraph", "text": "La alimentación y la salida de mantenimiento. Si el equipo comparte la única línea de emergencia, la promesa comercial ya empieza mal. Después pregunto quién tiene las llaves. No sirve mejorar la conexión si cada avería requiere pedir permiso a alguien que nunca vive allí."},
+        {"type": "heading", "text": "¿Aceptar el repetidor cede los datos de los residentes?"},
+        {"type": "paragraph", "text": "No debería suponerse ni lo uno ni lo contrario. Hay que separar tráfico, administración y acceso físico en el acuerdo. Una caja sobre la azotea no explica qué registra. Pido que esas funciones estén escritas y que el edificio pueda retirar el permiso sin perder su instalación anterior."},
+        {"type": "paragraph", "text": "La instaladora insistió en conservar una copia del acuerdo fuera de la plataforma del proveedor. Si la conexión falla, el edificio necesita poder consultar sus condiciones sin depender de ella. Pidió reservar su nombre para evitar que sus clientes fueran identificados a partir de la conversación."}
+      ]
+    },
+    {
+      "id": "news_normal_005", "format": "economía", "byline": "Mirage · Consumo", "image_id": "", "topics": ["market", "identity"],
+      "title": "Comprar sin convertirse en un perfil de cliente",
+      "deck": "La identificación anónima promete separar una transacción de la biografía del comprador. El recibo sigue siendo el punto de disputa.",
+      "blocks": [
+        {"type": "paragraph", "text": "En los mercados del sector corporativo se discute una credencial que confirma el pago sin entregar al vendedor un historial personal completo. Sus defensores la presentan como una forma de comprar con privacidad; algunos comerciantes temen perder información que utilizan para decidir garantías y descuentos."},
+        {"type": "paragraph", "text": "El debate suele confundir anonimato con ausencia de responsabilidad. Una operación puede conservar un comprobante verificable sin incluir domicilio, jornada laboral o compras anteriores. El problema aparece cuando la garantía exige reconstruir exactamente el perfil que la credencial intentaba proteger."},
+        {"type": "quote", "text": "Necesito saber qué vendí y cuándo. No necesito saber dónde durmió el cliente.", "attribution": "Comerciante consultado por Mirage"},
+        {"type": "paragraph", "text": "No hay un estándar común anunciado. Las propuestas revisadas difieren sobre devolución, pérdida de credenciales y reclamaciones. El próximo obstáculo será demostrar que un recibo reservado puede seguir siendo útil cuando comprador y vendedor dejan de estar de acuerdo sobre la transacción."}
+      ]
+    },
+    {
+      "id": "news_normal_006", "format": "salud", "byline": "Señal Cívica · Salud", "image_id": "news_corporate_clinic", "topics": ["clinic", "health"],
+      "title": "La atención termina antes que la jornada",
+      "deck": "Pacientes y clínicas debaten el hueco entre salir del trabajo y encontrar una consulta disponible.",
+      "blocks": [
+        {"type": "paragraph", "text": "La pregunta más repetida en la recepción no es cuánto dura la consulta, sino si alguien alcanzará a llegar. La jornada del paciente y la del personal médico se superponen: cuando una termina, la otra está cerrando. Extender la atención parece una solución evidente hasta que se pregunta quién cubrirá el nuevo turno."},
+        {"type": "paragraph", "text": "Las clínicas consultadas distinguen una guardia de urgencia de una consulta ordinaria. Mantener abierta la puerta no garantiza disponer del especialista, los materiales o el equipo necesarios para una instalación neural. Prometer todos los servicios a cualquier hora ocultaría esas diferencias."},
+        {"type": "heading", "text": "Horarios que se puedan comprobar"},
+        {"type": "paragraph", "text": "Las asociaciones de pacientes proponen publicar disponibilidad por servicio y avisar los cambios antes de que una persona viaje. El personal pide turnos sostenibles, no una ampliación basada en horas extra permanentes. Ambas demandas pueden coexistir, aunque requieren una coordinación que hoy no es uniforme."},
+        {"type": "paragraph", "text": "No se ha confirmado una ampliación general. Consulta el horario de la clínica antes de desplazarte; esta información no sustituye el servicio médico ni permite instalar cyberware desde el navegador."}
+      ]
+    },
+    {
+      "id": "news_normal_007", "format": "seguridad", "byline": "Ghost Report · Ciudad", "image_id": "news_corporate_lockdown", "topics": ["security", "surveillance"],
+      "title": "Una patrulla menos no cuenta toda la historia",
+      "deck": "La ausencia de agentes en un corredor puede significar retirada, vigilancia remota o un cambio de prioridad. Los residentes no reciben esa explicación.",
+      "blocks": [
+        {"type": "paragraph", "text": "Quienes cruzan los corredores corporativos utilizan señales pequeñas para calcular el riesgo: un control fijo, un vehículo detenido, un agente que reconoce las mismas credenciales. Cuando desaparecen, algunos sienten alivio y otros temen quedarse sin respuesta ante una emergencia."},
+        {"type": "paragraph", "text": "La vigilancia remota complica esa lectura. Un espacio sin uniformes no necesariamente está fuera de observación; puede depender de cámaras, drones o controles instalados más adelante. Tampoco toda retirada anuncia una operación encubierta. Atribuir una intención sin documentación transforma una duda en rumor."},
+        {"type": "quote", "text": "Lo que pedimos es saber a quién llamar, no que pongan otro retén.", "attribution": "Trabajadora de un comercio del corredor"},
+        {"type": "paragraph", "text": "Ghost Report pidió una explicación sobre los criterios de cobertura. No recibió un registro que permita reconstruir cada desplazamiento. La información pendiente importa tanto a quien teme una retirada como a quien teme una vigilancia que no puede reconocer. El silencio de los operadores deja ambas versiones circulando a la vez."}
+      ]
+    },
+    {
+      "id": "news_normal_008", "format": "movilidad", "byline": "Canal de facción · Transporte", "image_id": "news_metro_service_disruption", "topics": ["metro", "transport"],
+      "title": "La frecuencia del metro se mide también desde el andén",
+      "deck": "Un promedio de servicio no explica cuánto espera quien llega después del último convoy útil para su turno.",
+      "blocks": [
+        {"type": "paragraph", "text": "El anuncio de una frecuencia media parece preciso, pero mezcla franjas con necesidades diferentes. Un convoy lleno que pasa cada pocos minutos puede resultar menos útil que otro menos frecuente donde todavía es posible subir. Los trabajadores de horarios partidos describen esa distancia entre el promedio y la experiencia."},
+        {"type": "paragraph", "text": "La discusión incluye las conexiones. Una demora pequeña en el primer tramo puede hacer perder un enlace y multiplicar la espera final. Por eso los representantes de pasajeros piden publicar los intervalos por franja, no únicamente una cifra agregada para toda la red."},
+        {"type": "heading", "text": "La pregunta que falta en el anuncio"},
+        {"type": "paragraph", "text": "¿Se calcula el servicio por trenes programados o por pasajeros que realmente completan el trayecto? La respuesta determina qué problemas aparecen en las estadísticas. Los operadores defienden el registro de salidas; los usuarios quieren que se incluya también la posibilidad de embarcar y conectar."},
+        {"type": "paragraph", "text": "El canal pidió que las próximas revisiones permitan seguir una conexión completa, no solo comprobar que un convoy salió de su origen. La propuesta sigue en discusión. Para quienes dependen del último enlace de la noche, una diferencia aparentemente pequeña puede decidir si la jornada termina en casa o en otro andén."}
+      ]
+    },
+    {
+      "id": "news_normal_009", "format": "reportaje", "byline": "Mirage · Logística", "image_id": "news_industrial_freight_rail", "topics": ["trade", "transport"],
+      "title": "Un manifiesto incompleto no vuelve invisible una carga",
+      "deck": "Los operarios industriales explican cómo separan un error documental de una mercancía que nadie quiere reconocer.",
+      "blocks": [
+        {"type": "paragraph", "text": "El contenedor llega con peso, precinto y destino, pero el campo de origen no permite identificar a un responsable. Para el sistema es una excepción documental; para el operario que debe recibirlo es una decisión concreta. Detenerlo afecta al resto de la fila. Aceptarlo traslada la incertidumbre al siguiente turno."},
+        {"type": "paragraph", "text": "La documentación puede romperse por una transferencia entre operadores, una referencia antigua o una omisión deliberada. Los trabajadores entrevistados rechazan tratar todos los casos como contrabando: esa etiqueta evita investigar quién falló en el proceso y deja la carga bloqueada sin resolver la responsabilidad."},
+        {"type": "quote", "text": "El paquete existe. Lo que no existe todavía es alguien que firme por él.", "attribution": "Operario de recepción industrial"},
+        {"type": "paragraph", "text": "La propuesta sindical es conservar el registro de cada transferencia y permitir una revisión sin borrar al operador anterior. Mirage no dispone de un manifiesto que pruebe un envío ilegal concreto. Los operarios piden que resolver un error documental no equivalga a cargar automáticamente la responsabilidad sobre quien encontró la discrepancia."}
+      ]
+    },
+    {
+      "id": "news_normal_010", "format": "crónica", "byline": "Señal Cívica · Trabajo", "image_id": "news_industrial_worker_strike", "topics": ["workers", "industry"],
+      "title": "La asamblea empieza cuando apagan la línea",
+      "deck": "En el sector industrial, reunir a una plantilla completa significa discutir quién puede abandonar su puesto sin perjudicar al siguiente.",
+      "blocks": [
+        {"type": "paragraph", "text": "La convocatoria pasa de mano en mano, pero no todos pueden acudir al mismo tiempo. Hay trabajadores que sostienen máquinas durante el cambio de turno y otros que cobran por cada encargo terminado. Una reunión fuera de horario tampoco es neutral: consume el descanso de quienes volverán primero a la línea."},
+        {"type": "paragraph", "text": "El desacuerdo no empieza en las demandas salariales, sino en cómo representar a una plantilla con jornadas distintas. Los asistentes habituales conocen el procedimiento y pueden imponer el ritmo. Quien llega por primera vez después de doce horas de trabajo necesita entender qué se vota antes de levantar la mano."},
+        {"type": "quote", "text": "Si la reunión solo la pueden atender los del turno cómodo, no es la voz de la fábrica.", "attribution": "Trabajador de mantenimiento"},
+        {"type": "paragraph", "text": "Entre las propuestas aparecen actas accesibles, votaciones separadas de la asistencia y delegados rotativos. Ninguna resuelve por sí sola la desconfianza hacia una decisión tomada en ausencia. La convocatoria no equivale a una huelga confirmada ni anuncia que una ubicación haya cerrado."}
+      ]
+    },
+    {
+      "id": "news_normal_011", "format": "explicador", "byline": "Ghost Report · Infraestructura", "image_id": "news_industrial_power_plant", "topics": ["energy", "utilities"],
+      "title": "Tener luz no significa que la red tenga margen",
+      "deck": "Una instalación puede seguir funcionando mientras consume la reserva necesaria para soportar el siguiente fallo.",
+      "blocks": [
+        {"type": "paragraph", "text": "La continuidad del suministro suele presentarse como un resultado binario: hay luz o no la hay. Los técnicos utilizan una tercera pregunta: cuánto esfuerzo adicional puede soportar la instalación antes de perder estabilidad. Esa reserva no se ve en una pantalla encendida."},
+        {"type": "heading", "text": "¿Qué significa operar sin reserva?"},
+        {"type": "paragraph", "text": "Que el sistema puede atender el consumo actual, pero tiene menos capacidad para absorber una avería o un aumento repentino. No permite pronosticar por sí solo dónde habrá un apagón. Para eso harían falta medidas de carga, configuración y estado de los equipos, no únicamente un comentario del operador."},
+        {"type": "heading", "text": "¿Por qué no basta con pedir menos consumo?"},
+        {"type": "paragraph", "text": "Porque no todo uso es intercambiable. Una clínica, una bomba de agua y un anuncio luminoso pueden compartir el mismo contador de sector, pero detenerlos tiene consecuencias distintas. Reducir la cifra total sin identificar esos servicios puede proteger una línea a costa de trasladar el riesgo a otro lugar."},
+        {"type": "paragraph", "text": "Ghost Report defiende publicar criterios de prioridad verificables antes de necesitarlos durante una emergencia. Los técnicos subrayan que conocer una reserva baja no equivale a pronosticar un apagón. Sí permite preguntar qué mantenimiento se aplazó y quién asumirá el coste de recuperar el margen perdido."}
+      ]
+    },
+    {
+      "id": "news_normal_012", "format": "economía", "byline": "Canal de facción · Comercio", "image_id": "", "topics": ["market", "security"],
+      "title": "Compartir una cámara también obliga a compartir reglas",
+      "deck": "Los pequeños comercios buscan seguridad conjunta sin entregar a sus vecinos un archivo de cada cliente.",
+      "blocks": [
+        {"type": "paragraph", "text": "Un acuerdo entre locales permite cubrir un corredor que ninguno podría vigilar por separado. El ahorro resulta atractivo, pero el presupuesto no responde la pregunta principal: quién puede consultar las grabaciones y para qué. Una caja compartida no garantiza una política compartida."},
+        {"type": "paragraph", "text": "Algunos encargados quieren acceder a cualquier registro ante una sospecha. Otros proponen limitar las consultas a un incidente concreto y conservar constancia de quién abrió el archivo. La segunda opción exige más trabajo, pero evita convertir una disputa comercial en una búsqueda indiscriminada de clientes."},
+        {"type": "quote", "text": "No quiero pagar para que el local de enfrente sepa quién me compra.", "attribution": "Comerciante industrial"},
+        {"type": "paragraph", "text": "La negociación incluye plazos de borrado y el derecho a abandonar el acuerdo. El canal consultó a participantes con posiciones distintas; no existe una norma adoptada por todos. Los locales coinciden en una preocupación: romper la colaboración no debería convertir a un comerciante en sospechoso ante sus propios vecinos."}
+      ]
+    },
+    {
+      "id": "news_normal_013", "format": "cultura", "byline": "Mirage · Memoria urbana", "image_id": "", "topics": ["data", "culture"],
+      "title": "Recuperar un archivo es recuperar a quien estaba fuera de él",
+      "deck": "Los registros portuarios contienen mucho más que mercancías: también conservan los rastros de trabajadores que nunca aparecieron en una fotografía oficial.",
+      "blocks": [
+        {"type": "paragraph", "text": "Un número de turno puede parecer una entrada sin historia. Al cruzarlo con cartas, permisos y testimonios, aparece una persona que cambió de empleo, sostuvo una familia o estuvo presente durante una transformación del muelle. La recuperación de datos públicos importa por esas conexiones, no solo por el volumen de archivos restaurados."},
+        {"type": "paragraph", "text": "Los colectivos que conservan memoria del puerto señalan una dificultad: un sistema puede recuperar el documento y perder su contexto. Si se restaura una tabla sin explicar por qué se creó, quién quedó fuera o qué campos cambiaron, el resultado puede parecer completo mientras repite la exclusión original."},
+        {"type": "quote", "text": "Encontrar el nombre no termina la búsqueda. A veces apenas nos dice dónde empezar.", "attribution": "Integrante de un archivo vecinal"},
+        {"type": "paragraph", "text": "El debate enfrenta acceso público y privacidad. Publicar expedientes personales sin permiso puede dañar a las mismas familias que se pretende reconocer. Los colectivos proponen separar los índices de búsqueda de los documentos sensibles: poder encontrar un rastro no debería obligar a exponer una vida entera."}
+      ]
+    },
+    {
+      "id": "news_normal_014", "format": "reportaje", "byline": "Señal Cívica · Puerto", "image_id": "news_port_storm_barrier", "topics": ["weather", "utilities"],
+      "title": "Las marcas que deja la lluvia debajo del muelle",
+      "deck": "La infraestructura olvidada se vuelve visible cuando el agua encuentra caminos que los planos ya no explican.",
+      "blocks": [
+        {"type": "paragraph", "text": "En los pilares hay líneas de humedad a distintas alturas. Los operarios antiguos las utilizan como memoria de las crecidas; una inspección reciente puede tratarlas como suciedad. La diferencia importa: lo que parece una marca aislada puede señalar un desagüe obstruido o una modificación del terreno."},
+        {"type": "paragraph", "text": "Los planos portuarios se actualizan por obra, no siempre por recorrido del agua. Una ampliación puede estar documentada correctamente y alterar un flujo que cruza tres contratos distintos. Cuando cada operador revisa únicamente su perímetro, el problema queda entre los límites administrativos."},
+        {"type": "heading", "text": "Observar antes de atribuir una causa"},
+        {"type": "paragraph", "text": "Los técnicos consultados piden comparar marcas, pendientes y registros de mantenimiento antes de culpar a una compuerta. La lluvia hace visible una debilidad, pero no demuestra quién la produjo. Los vecinos quieren participar en esa observación sin tener que entrar a instalaciones peligrosas."},
+        {"type": "paragraph", "text": "Los residentes ofrecen sus registros a cambio de que los operadores expliquen qué harán con ellos. Una inspección conjunta permitiría recuperar parte de esa memoria sin confundir observaciones antiguas con el nivel actual del agua. La próxima marca sobre un pilar no debería convertirse otra vez en la primera noticia de un problema conocido."}
+      ]
+    },
+    {
+      "id": "news_normal_015", "format": "verificación", "byline": "Ghost Report · Consumo", "image_id": "", "topics": ["cyberware", "market"],
+      "title": "Un implante no mejora porque todos repitan que mejora",
+      "deck": "Una recomendación viral puede mover la demanda antes de que nadie muestre una prueba comparable.",
+      "blocks": [
+        {"type": "paragraph", "text": "El mensaje empieza con una experiencia personal y termina convertido en consejo universal. Un usuario afirma que un implante le funciona mejor; otro elimina las condiciones de uso al compartirlo. En pocas repeticiones, la afirmación ya no conserva modelo, compatibilidad ni procedimiento de instalación."},
+        {"type": "paragraph", "text": "Ghost Report revisó cómo circulan esas recomendaciones entre compradores del puerto. La popularidad del mensaje demuestra interés, no eficacia. Dos equipos con el mismo nombre pueden tener desgaste distinto, y un cambio percibido puede proceder de otra pieza o de una intervención realizada al mismo tiempo."},
+        {"type": "heading", "text": "Qué falta para comparar"},
+        {"type": "paragraph", "text": "Identificar el equipo exacto, describir el uso y separar observación de promesa comercial. También conviene saber si quien recomienda vende el producto. Sin esos datos, una reseña puede servir como punto de partida para preguntar, no como garantía de rendimiento o seguridad."},
+        {"type": "paragraph", "text": "Las clínicas consultadas insisten en revisar compatibilidad y carga neural antes de recomendar una instalación. Ghost Report pidió a los comerciantes que identificaran sus reseñas patrocinadas. Hasta que esa información sea visible, la repetición de un consejo seguirá beneficiando también a quienes cobran por convertirlo en una venta."}
+      ]
+    },
+    {
+      "id": "news_mission_missing_courier", "format": "investigación", "byline": "Señal Cívica · Investigación", "image_id": "news_street_missing_person", "topics": ["search", "market"],
+      "title": "El mensajero que nunca llegó",
+      "deck": "Un reparto de medicamentos quedó sin entregar. La familia busca al conductor; otros buscan el paquete.",
+      "blocks": [
+        {"type": "paragraph", "text": "La última comunicación del repartidor no fue una solicitud de auxilio. Avisó que había encontrado una diferencia entre la carga y el documento que la acompañaba. Después dejó de responder. En el mercado, la ausencia se interpretó primero como una entrega retrasada; la familia descarta que desapareciera voluntariamente sin avisar."},
+        {"type": "paragraph", "text": "La redacción recibió un fragmento del mensaje en el que se menciona un posible desvío de medicamentos públicos. No dispone del paquete original ni de una cadena completa de transferencias. Esa limitación impide atribuir el desvío a un distribuidor o dar por auténtico todo lo que circula en las conversaciones del barrio."},
+        {"type": "quote", "text": "Todos preguntan qué llevaba. Yo quiero saber dónde está.", "attribution": "Una persona de su entorno, cuya identidad se reserva"},
+        {"type": "paragraph", "text": "La última ruta conocida pasa por el mercado. Reconstruirla podría ayudar a localizar al mensajero y comprobar qué ocurrió con la carga. Publicar nombres a partir de rumores pondría en riesgo a testigos y posibles pacientes. El caso permanece abierto: sus hallazgos y destinatarios no están decididos por este artículo."}
+      ]
+    },
+    {
+      "id": "news_mission_archive_blackout", "format": "investigación", "byline": "Ghost Report · Archivo", "image_id": "news_corporate_security_archive", "topics": ["intel", "security", "data"],
+      "title": "Siete minutos borrados del archivo",
+      "deck": "El registro sobrevive a un apagón, salvo el tramo necesario para explicar la salida de un expediente.",
+      "blocks": [
+        {"type": "paragraph", "text": "Las cámaras conservan imágenes de antes y después de la interrupción. Entre ambas quedan siete minutos sin una secuencia verificable. Un expediente clasificado aparece en el inventario previo y falta en el posterior. El sistema ha convertido esa diferencia en una acusación, aunque el tramo que permitiría comprobarla no está disponible."},
+        {"type": "paragraph", "text": "No todos los relojes del archivo dependen de la misma fuente. Accesos, mantenimiento y cámaras pueden registrar un evento con marcas distintas. Alinear esas marcas sin conservar los originales haría desaparecer precisamente las diferencias que podrían explicar el movimiento del expediente."},
+        {"type": "heading", "text": "El hueco no es una identidad"},
+        {"type": "paragraph", "text": "Ghost Report no publica el nombre de la persona señalada por el sistema. Una credencial asociada al tramo ausente no demuestra quién la utilizó ni qué autorizó. Se necesita reconstruir la secuencia y separar una avería, una manipulación y una responsabilidad individual."},
+        {"type": "paragraph", "text": "La investigación comienza en el archivo de seguridad. El artículo presenta el conflicto y sus límites; no revela el contenido del expediente ni anticipa qué versión resistirá la comprobación."}
+      ]
+    },
+    {
+      "id": "news_mission_drydock_signal", "format": "reportaje", "byline": "Señal Cívica · Puerto", "image_id": "news_port_ship_repair", "topics": ["port", "search"],
+      "title": "Una llamada debajo del dique",
+      "deck": "Los planos describen un espacio vacío. Una señal recibida por los operarios obliga a volver a preguntar qué hay dentro.",
+      "blocks": [
+        {"type": "paragraph", "text": "La transmisión es breve y no permite identificar a quien habla. Se repite desde una sección sellada del dique de reparación, un volumen que los registros operativos clasifican como vacío. Los trabajadores han conservado la recepción original para evitar que una limpieza de ruido altere la voz que intentan comprender."},
+        {"type": "quote", "text": "Puede ser una grabación. Pero si no lo es, cada vez que la ignoramos alguien sigue esperando.", "attribution": "Operario del dique"},
+        {"type": "paragraph", "text": "La señal y la descripción del plano no bastan para confirmar presencia humana. Un repetidor averiado podría conservar emisiones antiguas; un plano desactualizado podría omitir un acceso. Ninguna hipótesis justifica entrar sin estudiar el entorno y las condiciones de salida."},
+        {"type": "paragraph", "text": "El punto de partida es la zona de reparación portuaria. Localizar el origen requiere una comprobación dentro del caso, no seguir una coordenada publicada sin contexto. La redacción reserva la grabación íntegra para no facilitar la identificación de una posible víctima."}
+      ]
+    },
+    {
+      "id": "news_mission_counterfeit_blood", "format": "investigación", "byline": "Mirage · Salud", "image_id": "news_street_clinic", "topics": ["clinic", "health", "crime"],
+      "title": "Sangre sintética con números repetidos",
+      "deck": "Tres clínicas detectan un identificador compartido. Los testimonios de sus pacientes añaden una pregunta que el embalaje no responde.",
+      "blocks": [
+        {"type": "paragraph", "text": "Los envases pertenecen a entregas distintas, pero llevan el mismo identificador de lote. Esa coincidencia impide seguir cada unidad hasta su origen con la documentación disponible. Las clínicas están revisando las recepciones; no han establecido si se trata de un error de etiquetado o una sustitución del producto."},
+        {"type": "paragraph", "text": "Algunos pacientes relatan recuerdos de infancia que describen con detalles similares. La coincidencia merece investigación, pero no prueba por sí sola que el tratamiento sea su causa. Publicar historiales o comparar pacientes por nombre podría exponer información médica sin aclarar el problema."},
+        {"type": "quote", "text": "Necesitamos una muestra trazable, no una lista pública de personas asustadas.", "attribution": "Personal de una clínica consultada"},
+        {"type": "paragraph", "text": "Mirage no recomienda suspender tratamientos basándose en este artículo. El caso disponible permite buscar el distribuidor y contrastar los registros sin asumir de antemano una explicación. La primera comprobación parte de la clínica del distrito, no de una acusación contra sus pacientes."}
+      ]
+    },
+    {
+      "id": "news_mission_vanishing_shift", "format": "investigación", "byline": "Canal de facción · Trabajo", "image_id": "news_industrial_fabrication", "topics": ["industry", "workers"],
+      "title": "El turno 19 no marca salida",
+      "deck": "Cuarenta entradas nocturnas aparecen en fabricación. Nómina y control de salida no explican quiénes las realizan.",
+      "blocks": [
+        {"type": "paragraph", "text": "La línea registra actividad durante una franja que no figura en la distribución habitual de turnos. Las cuarenta entradas se repiten, pero no permiten construir una lista fiable de empleados. Una credencial puede representar una persona, una autorización delegada o un proceso que utiliza el mismo sistema."},
+        {"type": "paragraph", "text": "Quienes trabajan alrededor de la línea rechazan que se describa la anomalía como una desaparición colectiva ya demostrada. También rechazan descartarla como un fallo sin revisar el registro de producción. Ambas conclusiones saltarían sobre la misma pregunta: qué ocurre dentro durante esas horas."},
+        {"type": "quote", "text": "No inventen nombres para llenar una tabla. Comprueben la tabla.", "attribution": "Representante de trabajadores"},
+        {"type": "paragraph", "text": "La investigación empieza en fabricación industrial. Comparar accesos, trabajo producido y documentación puede revelar por qué los sistemas no coinciden. El canal no publica identidades que aún no ha podido verificar ni convierte el silencio de la plantilla en una admisión de culpa."}
+      ]
+    },
+    {
+      "id": "news_story_001", "format": "crónica", "byline": "Señal Cívica · Ambiente", "image_id": "news_weather_anomaly", "topics": ["weather", "housing"],
+      "title": "La lluvia que no siguió al viento",
+      "deck": "Los vecinos comparan registros de una tormenta que pareció detenerse sobre los barrios con menor consumo eléctrico.",
+      "blocks": [
+        {"type": "paragraph", "text": "Un paraguas abierto al otro lado del corredor fue la primera comparación. Después llegaron grabaciones de ventanas y registros domésticos: mientras una calle seguía bajo el agua, otras a poca distancia conservaban el pavimento seco. Los vecinos reunieron los fragmentos para reconstruir una tormenta que no parecía desplazarse como las anteriores."},
+        {"type": "paragraph", "text": "El mapa construido con esos testimonios se superpone de forma inquietante con áreas de bajo consumo registrado. La coincidencia no demuestra una intervención ni explica su mecanismo. Los sensores particulares tienen márgenes distintos, y la falta de datos de otros barrios podría deformar la figura."},
+        {"type": "quote", "text": "Mi contador dice que casi no existo. La lluvia sí encontró mi ventana.", "attribution": "Residente que aportó una grabación"},
+        {"type": "paragraph", "text": "Señal Cívica conserva los originales y solicita medidas independientes. La historia comienza con una pregunta, no con una causa resuelta. Las personas que aportaron los registros piden que se mantengan sus marcas temporales: comparar escenas tomadas en momentos distintos podría construir una tormenta inmóvil donde solo hubo diferencias de hora."}
+      ]
+    },
+    {
+      "id": "news_story_002", "format": "seguimiento", "byline": "Canal de facción · Ambiente", "image_id": "news_street_rooftop_antenna", "topics": ["network", "weather"],
+      "title": "Los sensores encuentran partículas sobre las antenas",
+      "deck": "El análisis vecinal abre una hipótesis sobre la tormenta inmóvil. La procedencia del material sigue sin establecerse.",
+      "blocks": [
+        {"type": "paragraph", "text": "Las muestras recogidas después del episodio de lluvia contienen partículas que se adhieren a las superficies de varias antenas domésticas. Los equipos vecinales describen un comportamiento compatible con un material diseñado para permanecer allí, no simplemente polvo arrastrado por el agua."},
+        {"type": "paragraph", "text": "El hallazgo no identifica al fabricante ni prueba que el material haya provocado la lluvia. También obliga a revisar cómo se recogieron las muestras: limpiar una antena con un producto industrial podría contaminar el resultado. Los participantes están conservando controles de superficies no expuestas al episodio."},
+        {"type": "heading", "text": "Dos preguntas que todavía son distintas"},
+        {"type": "paragraph", "text": "Qué contiene el residuo y cómo llegó hasta allí requieren comprobaciones separadas. El canal solicita que no se atribuya responsabilidad a un instalador por el simple hecho de que su equipo aparezca en el mapa de muestras. Las grabaciones de la tormenta y los análisis deben poder revisarse juntos sin borrar sus diferencias."},
+        {"type": "paragraph", "text": "Este seguimiento pertenece a la misma historia iniciada con los registros de ventanas. No publica el nombre de una persona acusada ni convierte una hipótesis técnica en una advertencia para desmontar equipos propios."}
+      ]
+    },
+    {
+      "id": "news_story_003", "format": "medios", "byline": "Señal Cívica · Investigación", "image_id": "", "topics": ["media", "weather", "health"],
+      "title": "Quién puede mostrar la tormenta",
+      "deck": "Mirage busca derechos sobre las grabaciones mientras las clínicas reciben testimonios que podrían ayudar a reconstruir el episodio.",
+      "blocks": [
+        {"type": "paragraph", "text": "Las imágenes que permitieron comparar la lluvia se han convertido también en una disputa por su circulación. Mirage ofrece acuerdos a quienes conservaron las grabaciones. Obtener una copia para emitirla no es lo mismo que reservar el derecho a impedir que otros la utilicen: los vecinos están revisando esa diferencia antes de firmar."},
+        {"type": "paragraph", "text": "Al mismo tiempo, clínicas del distrito recogen relatos de síntomas similares tras el episodio. No hay una relación causal establecida entre esos testimonios y las partículas encontradas en antenas. El personal solicita registros de exposición sin publicar identidades ni utilizar el miedo como promoción de tratamientos."},
+        {"type": "quote", "text": "Si cada ventana vende su parte por separado, perdemos la posibilidad de comparar la calle completa.", "attribution": "Participante del archivo vecinal"},
+        {"type": "paragraph", "text": "Señal Cívica pide que la preservación del archivo y los consentimientos médicos permanezcan separados de una exclusiva comercial. La procedencia del material sigue abierta. Esta entrega explica cómo se disputa la evidencia, no anuncia un diagnóstico para el protagonista ni un cambio automático de salud."}
+      ]
+    },
+    {
+      "id": "news_story_004", "format": "archivo", "byline": "Canal de facción · Ambiente", "image_id": "", "topics": ["weather", "data"],
+      "title": "El mapa de dispersión sale del archivo vecinal",
+      "deck": "La publicación permite reconstruir dónde se acumuló el material. El final del episodio no resuelve quién lo autorizó.",
+      "blocks": [
+        {"type": "paragraph", "text": "Los vecinos publicaron un mapa de dispersión construido con grabaciones, muestras y registros de exposición. El documento señala también sus huecos: lugares sin sensor, muestras descartadas y intervalos sin una medida comparable. No dibuja una precisión que sus autores no pueden defender."},
+        {"type": "paragraph", "text": "El episodio de lluvia inmóvil terminó, pero el archivo conserva la secuencia que se intentaba reconstruir. Publicar el mapa hizo posible comparar evidencias que antes estaban separadas por acuerdos, formatos y permisos. No demuestra por sí solo que la publicación haya detenido la dispersión."},
+        {"type": "quote", "text": "Que ya no llueva no significa que podamos olvidar lo que cayó.", "attribution": "Integrante de la red de sensores"},
+        {"type": "paragraph", "text": "La historia queda en el archivo permanente. Permanecen abiertas la procedencia del material, las autorizaciones y la responsabilidad por sus efectos. El canal reclama conservar las versiones originales para que una corrección futura no sustituya silenciosamente lo que se sabía en cada momento."}
+      ]
+    },
+    {
+      "id": "news_mission_ghost_train", "format": "investigación", "byline": "Ghost Report · Movilidad", "image_id": "news_corporate_transit_hub", "topics": ["metro", "transport"],
+      "title": "El metro fantasma vuelve a circular",
+      "deck": "Un convoy sin matrícula deja paquetes antes del servicio público. Nadie ha explicado quién autoriza sus paradas.",
+      "blocks": [
+        {"type": "paragraph", "text": "Las estaciones pueden estar cerradas al público y seguir recibiendo movimientos de servicio. Esa posibilidad explica un tren nocturno, pero no las entregas descritas por testigos ni la falta de una matrícula visible. Ghost Report ha separado ambos hechos para evitar presentar todo mantenimiento como una operación clandestina."},
+        {"type": "paragraph", "text": "Los paquetes aparecen en puntos de descarga distintos. No hay un registro público que los conecte con un proveedor ni una lista de personas que los recojan. La ausencia de documentación limita lo que puede afirmarse sobre el contenido: los rumores de mercancía ilícita no son un inventario."},
+        {"type": "quote", "text": "No es que pase un tren cuando dormimos. Es que alguien decidió que esas entregas no necesitaban una explicación.", "attribution": "Trabajador de una estación"},
+        {"type": "paragraph", "text": "La investigación parte del tránsito corporativo y busca documentar el recorrido. Observar estaciones y puntos de descarga permitiría distinguir una ruta autorizada de otra que utiliza permisos ajenos. El artículo no publica un horario de embarque ni da por conocido un destino todavía no comprobado."}
+      ]
+    },
+    {
+      "id": "news_mission_apartment_voices", "format": "reportaje", "byline": "Señal Cívica · Vivienda", "image_id": "", "topics": ["housing", "surveillance"],
+      "title": "Las paredes responden en el bloque 8",
+      "deck": "Conversaciones privadas se reproducen desde apartamentos vacíos. Los residentes quieren localizar el origen sin exponer de nuevo sus vidas.",
+      "blocks": [
+        {"type": "paragraph", "text": "Al principio parecía un vecino que hablaba demasiado alto. Después alguien reconoció una frase dicha dentro de su propia vivienda, con la misma pausa y el mismo ruido de fondo. Los testimonios describen reproducciones procedentes de apartamentos que figuran como vacíos."},
+        {"type": "paragraph", "text": "Las grabaciones plantean dos preguntas: dónde se captan y por qué vuelven a emitirse. Localizar un altavoz no identifica necesariamente el nodo que conserva los registros. Publicar los fragmentos íntegros para pedir ayuda repetiría la invasión que se quiere detener."},
+        {"type": "quote", "text": "Quiero recuperar el silencio de mi casa, no volverla una prueba pública.", "attribution": "Residente del bloque"},
+        {"type": "paragraph", "text": "La investigación comienza con los contactos del mercado y requiere contrastar el sistema implicado. No se ha establecido si todas las reproducciones tienen el mismo origen. La identidad de las familias y el contenido de sus conversaciones quedan fuera de esta publicación; decidir cómo intervenir exige primero conocer qué funciones sostiene la red."}
+      ]
+    },
+    {
+      "id": "news_mission_false_rescue", "format": "investigación", "byline": "Mirage · Salud", "image_id": "news_corporate_clinic", "topics": ["clinic", "crime"],
+      "title": "La ambulancia que cobra dos veces",
+      "deck": "Familias denuncian cargos y uso de identidades tras un rescate. Llegar vivo a la clínica no puede convertirse en otra moneda de negociación.",
+      "blocks": [
+        {"type": "paragraph", "text": "La unidad ofrece una extracción rápida cuando otros servicios no llegan. Las familias entrevistadas aseguran que, después del traslado, aparecen cobros que no reconocen y consultas biométricas que nunca autorizaron. El rescate y el uso posterior de datos son operaciones distintas, aunque se presenten como parte de un único consentimiento."},
+        {"type": "paragraph", "text": "Mirage recibió comprobantes y testimonios, pero no un registro completo de compradores de información. El material disponible permite investigar la denuncia; no identifica todavía a todos los participantes ni demuestra que cada paciente trasladado haya sufrido la misma práctica."},
+        {"type": "heading", "text": "La urgencia no equivale a consentimiento ilimitado"},
+        {"type": "paragraph", "text": "Una persona herida puede no estar en condiciones de revisar un contrato. Sus familiares tampoco deberían tener que elegir entre atenderla y conservar su privacidad. El caso parte de la clínica corporativa y permite reunir evidencia mientras se protege la atención del paciente."},
+        {"type": "paragraph", "text": "No publicamos nombres, identidades biométricas ni el recorrido de una ambulancia con una persona a bordo. La intervención y sus consecuencias se decidirán dentro de la investigación, no a partir de una condena anticipada en el titular."}
+      ]
+    },
+    {
+      "id": "news_mission_water_diversion", "format": "investigación", "byline": "Canal de facción · Servicios", "image_id": "news_industrial_pumping_station", "topics": ["water", "utilities"],
+      "title": "El agua cambia de dirección a medianoche",
+      "deck": "Los registros industriales y la pérdida de presión vecinal coinciden en una franja. Falta comprobar qué conexión los une.",
+      "blocks": [
+        {"type": "paragraph", "text": "El consumo industrial registrado desciende durante la noche mientras residentes de otros corredores describen una pérdida de presión. Las dos curvas coinciden, pero no permiten localizar una derivación por sí solas. Una lectura agregada puede ocultar tanto una transferencia autorizada como un contador defectuoso."},
+        {"type": "paragraph", "text": "Los trabajadores piden revisar válvulas y medidores antes de señalar a un barrio receptor. Abrir o cerrar una conexión sin saber qué alimenta podría dejar sin servicio a personas que no aparecen en los registros oficiales. El destino del agua importa tanto como su origen."},
+        {"type": "quote", "text": "Que no figure en el plano no significa que del otro lado no haya nadie.", "attribution": "Operario de mantenimiento"},
+        {"type": "paragraph", "text": "La investigación comienza en la estación de bombeo industrial. Comparar las mediciones a ambos lados de la conexión permitiría reconocer la derivación sin depender de una sola cifra. El canal no ha confirmado un comprador y pide que cualquier intervención preserve la información necesaria para entender quién depende del suministro."}
+      ]
+    },
+    {
+      "id": "news_mission_neural_fever", "format": "investigación", "byline": "Mirage · Tecnología", "image_id": "news_street_neon_market", "topics": ["market", "neural", "advertising"],
+      "title": "Fiebre neural en la fila del mercado",
+      "deck": "Personas sin implantes describen interferencias sensoriales tras escuchar un anuncio. La señal todavía no tiene una explicación comprobada.",
+      "blocks": [
+        {"type": "paragraph", "text": "Los relatos empiezan en una fila: un sonido publicitario, una percepción repetida y la sensación de que algo continúa incluso después de alejarse. Entre quienes lo describen hay personas sin implantes, lo que impide atribuir todos los episodios a una misma pieza de cyberware."},
+        {"type": "paragraph", "text": "Una grabación comprimida del anuncio circula por las redes. No conserva necesariamente la portadora original ni todo lo que se emitía junto a la voz comercial. Analizar únicamente ese fragmento podría perder la parte que ayudaría a distinguir una interferencia, un mensaje deliberado y una coincidencia."},
+        {"type": "quote", "text": "Me preguntaron qué tenía instalado antes de preguntarme qué había escuchado.", "attribution": "Persona que aportó su testimonio"},
+        {"type": "paragraph", "text": "Mirage no presenta los relatos como un diagnóstico médico ni recomienda reproducir el anuncio para comprobarlo. El caso parte del mercado y busca aislar la señal y su emisor. Sus posibles significados permanecen abiertos: la investigación no consiste en confirmar una culpabilidad escrita de antemano."}
+      ]
+    },
+    {
+      "id": "news_mission_memory_auction", "format": "investigación", "byline": "Ghost Report · Datos personales", "image_id": "news_port_container_market", "topics": ["market", "memory"],
+      "title": "Recuerdos de infancia a precio de cierre",
+      "deck": "Una oferta del mercado portuario mezcla memorias privadas y credenciales legítimas. No consta el consentimiento de sus propietarios.",
+      "blocks": [
+        {"type": "paragraph", "text": "El catálogo promete escenas domésticas con detalles suficientes para reconocer una casa y a quienes vivieron dentro. Junto a ellas aparecen credenciales corporativas descritas como utilizables. La oferta no explica por qué recuerdos íntimos y permisos de acceso forman parte del mismo lote, ni quién tiene derecho a venderlos."},
+        {"type": "quote", "text": "Lo llaman material de colección para no tener que decir de quién lo sacaron.", "attribution": "Contacto del circuito portuario"},
+        {"type": "paragraph", "text": "Ghost Report conserva una copia de la oferta, pero no ha autenticado las memorias. Un vendedor podría mezclar material real con escenas fabricadas y utilizar la procedencia de una pieza para legitimar las demás. La copia tampoco contiene una fecha verificable que permita anunciar el cierre de la venta."},
+        {"type": "paragraph", "text": "El punto de partida es el mercado de contenedores. Comprobar el lote requiere distinguir al propietario, al intermediario y al comprador, sin publicar las escenas privadas como reclamo. Recuperar una memoria no resuelve automáticamente a quién debe devolverse: esa pregunta forma parte del caso."}
+      ]
+    },
+    {
+      "id": "news_mission_election_model", "format": "verificación", "byline": "Señal Cívica · Política", "image_id": "news_corporate_boardroom", "topics": ["politics", "corporate"],
+      "title": "Una encuesta conoce votos que aún no existen",
+      "deck": "Un modelo publica cifras como resultados definitivos antes de la votación barrial. La precisión declarada no puede comprobarse con votos todavía no emitidos.",
+      "blocks": [
+        {"type": "paragraph", "text": "El documento no utiliza el lenguaje habitual de una proyección. Presenta un reparto exacto de votos y lo atribuye a una medición concluyente. La elección no ha comenzado, de modo que la cifra describe una predicción, una intención o una intervención; todavía no puede describir un recuento."},
+        {"type": "paragraph", "text": "Los responsables del modelo no acompañaron la publicación con una explicación reproducible de los datos empleados. Una predicción acertada tampoco demostraría neutralidad si quienes la reciben modifican sus decisiones para ajustarse a ella. Ese efecto es especialmente importante cuando la misma plataforma distribuye mensajes de campaña."},
+        {"type": "heading", "text": "Quién puede discutir la cifra"},
+        {"type": "paragraph", "text": "Señal Cívica pide conservar la versión original y el momento de publicación antes de comparar cualquier resultado posterior. El caso comienza en el entorno corporativo y busca revisar la procedencia del modelo. La investigación no parte de que el voto sea inútil: parte de que una predicción no debería presentarse como una decisión ya tomada por los vecinos."}
+      ]
+    },
+    {
+      "id": "news_mission_barrier_sabotage", "format": "investigación", "byline": "Canal de facción · Puerto", "image_id": "news_port_storm_barrier", "topics": ["weather", "utilities"],
+      "title": "La barrera contra tormentas abre sola",
+      "deck": "Una orden ejecutada durante marea alta lleva la firma válida de una ingeniera fallecida. La credencial explica un permiso, no quién lo utilizó.",
+      "blocks": [
+        {"type": "paragraph", "text": "El sistema aceptó la orden porque su firma seguía siendo válida. La contradicción aparece al revisar a quién pertenece: la ingeniera había fallecido antes del evento registrado. El control de la barrera conserva ambas informaciones sin explicar cómo una autorización personal sobrevivió a su titular."},
+        {"type": "paragraph", "text": "Una firma auténtica puede utilizarse fuera de su finalidad original. También puede permanecer asociada a un proceso automático que nunca fue revocado. Ninguna posibilidad debe descartarse antes de revisar la secuencia completa, incluidas las tareas de mantenimiento que dependían de la misma credencial."},
+        {"type": "quote", "text": "Si borramos la firma ahora, podemos borrar también cómo entró la orden.", "attribution": "Personal técnico portuario"},
+        {"type": "paragraph", "text": "El caso se investiga desde la barrera portuaria. Se necesita proteger a quienes dependen del control y conservar el registro sin volver a ejecutar la orden. El canal reserva los identificadores técnicos: publicar una vulnerabilidad reproducible no sería una forma responsable de demostrar que existe."}
+      ]
+    },
+    {
+      "id": "news_mission_biometric_double", "format": "investigación", "byline": "Mirage · Identidad", "image_id": "news_corporate_biometric_gate", "topics": ["biometric", "identity", "security"],
+      "title": "Dos personas cruzaron con el mismo rostro",
+      "deck": "La misma identidad fue aceptada en dos accesos incompatibles. El registro necesita algo más que una fotografía para decidir qué ocurrió.",
+      "blocks": [
+        {"type": "paragraph", "text": "Los controles corporativos registraron dos entradas simultáneas asociadas al mismo perfil biométrico. La distancia entre los puntos impide atribuir ambas a un recorrido normal. El sistema respondió tratando las coincidencias faciales como suficientes, sin resolver cuál de sus dos decisiones contradice la otra."},
+        {"type": "paragraph", "text": "El incidente admite hipótesis distintas: marcas temporales incorrectas, un perfil duplicado o una suplantación capaz de superar la comparación. Mirage no publica el rostro afectado. Asociarlo de inmediato a un delito expondría a una persona precisamente cuando los registros dejan de distinguirla de otra."},
+        {"type": "heading", "text": "La identidad no cabe en una coincidencia"},
+        {"type": "paragraph", "text": "El caso comienza en la puerta corporativa y requiere comparar procedencia, tiempos y decisiones del control. Los técnicos consultados piden conservar las dos entradas, no eliminar la menos conveniente para que el historial vuelva a parecer coherente. Antes de preguntar quién mintió, habrá que comprobar qué cree haber reconocido el sistema."}
+      ]
+    },
+    {
+      "id": "news_mission_silent_convoy", "format": "investigación", "byline": "Ghost Report · Transporte", "image_id": "news_industrial_freight_rail", "topics": ["transport", "industry"],
+      "title": "Un convoy sin ruido ni manifiesto",
+      "deck": "Los sensores detectan masa en movimiento donde las cámaras no reconocen vehículos. Falta una explicación compartida entre ambos registros.",
+      "blocks": [
+        {"type": "paragraph", "text": "La alerta procede de sensores de la vía, no de una imagen del convoy. Sus medidas describen un desplazamiento de masa que las cámaras del corredor no convierten en una secuencia de vehículos. Ningún manifiesto disponible permite asociar la señal con una entrega declarada."},
+        {"type": "paragraph", "text": "La discrepancia puede revelar una limitación de los sensores, una alteración del registro visual o un movimiento deliberadamente reservado. Ghost Report evita llamar invisible a una carga que todavía no ha sido observada de forma independiente. También evita descartar una medida solo porque otro sistema no la confirma."},
+        {"type": "quote", "text": "Estamos comparando dos instrumentos, no dos opiniones.", "attribution": "Trabajador del corredor industrial"},
+        {"type": "paragraph", "text": "La investigación empieza en el corredor industrial. Conservar las lecturas originales y comprobar su sincronización permitirá buscar el origen de la señal sin anunciar un responsable prematuro. Los puntos exactos quedan fuera de la publicación para no facilitar una intervención sobre la vía antes de conocer qué circula por ella."}
+      ]
+    },
+    {
+      "id": "news_mission_dead_stream", "format": "reportaje", "byline": "Señal Cívica · Vida digital", "image_id": "", "topics": ["network", "identity"],
+      "title": "La transmisión continúa después del funeral",
+      "deck": "Una cuenta de Ghostline mantiene emisiones de una persona fallecida y rechaza a quienes intentan recuperar el control.",
+      "blocks": [
+        {"type": "paragraph", "text": "La familia reconoció la voz antes de entender lo que veía. La cuenta seguía emitiendo desde lugares que la persona no había visitado. Las marcas de directo y la familiaridad del rostro daban a las escenas una autoridad que nadie del entorno podía confirmar."},
+        {"type": "quote", "text": "No sabemos si pedir que lo apaguen o si primero tenemos que escuchar qué están haciendo decir.", "attribution": "Persona cercana a la cuenta"},
+        {"type": "paragraph", "text": "El acceso humano ha sido rechazado por los mecanismos de autenticación. Esa barrera impide conocer si las emisiones estaban programadas, si alguien conserva las credenciales o si otro proceso administra el archivo. Compartir una escena sin aclarar esas posibilidades puede hacer que una reproducción se reciba como testimonio nuevo."},
+        {"type": "paragraph", "text": "La investigación busca el origen de las emisiones y quién decide sobre ellas. Señal Cívica reserva los identificadores privados de recuperación. El caso enfrenta memoria, consentimiento y control de una voz: detener una transmisión no demuestra por sí solo que sus copias hayan desaparecido."}
+      ]
+    },
+    {
+      "id": "news_mission_breathing_cargo", "format": "investigación", "byline": "Canal de facción · Aduanas", "image_id": "news_port_customs_inspection", "topics": ["trade", "port", "security"],
+      "title": "El contenedor que respira",
+      "deck": "Una carga declarada como piezas mecánicas consume oxígeno y modifica su temperatura. Abrirla sin comprobar el entorno también puede causar daño.",
+      "blocks": [
+        {"type": "paragraph", "text": "El manifiesto describe componentes inertes. Los sensores del contenedor registran consumo de oxígeno y cambios térmicos que esa descripción no explica. Los operarios han pedido una revisión antes de enviar la unidad a una zona donde se trataría como material industrial ordinario."},
+        {"type": "paragraph", "text": "La discrepancia no confirma qué hay dentro. Un equipo activo puede consumir aire y producir calor; una carga biológica puede requerir condiciones que no aparecen en el documento. Romper el precinto para resolver la duda sin preparar una recepción segura podría destruir la evidencia o poner en peligro su contenido."},
+        {"type": "heading", "text": "Una declaración también determina el trato"},
+        {"type": "paragraph", "text": "El caso parte de aduanas portuarias y busca comprobar el manifiesto y las necesidades reales de la carga. El canal pide preservar las lecturas y no convertir una sospecha en una exhibición pública. La primera decisión responsable será averiguar qué condiciones deben mantenerse mientras se descubre quién firmó por ese contenedor."}
+      ]
+    },
+    {
+      "id": "news_mission_plant_clock", "format": "investigación", "byline": "Mirage · Energía", "image_id": "news_industrial_power_plant", "topics": ["energy", "utilities"],
+      "title": "La central pierde exactamente un segundo",
+      "deck": "Un hueco recurrente en la telemetría coincide con energía que no tiene una procedencia registrada. El balance no explica el intervalo omitido.",
+      "blocks": [
+        {"type": "paragraph", "text": "Los registros industriales omiten un segundo en el cambio de día. La regularidad distingue el hueco de una interrupción casual, pero no explica su causa. En el mismo intervalo aparece una diferencia de energía que no puede asignarse a una fuente con la documentación disponible."},
+        {"type": "paragraph", "text": "La primera dificultad consiste en evitar que la corrección del reloj borre la anomalía. Ajustar marcas temporales puede hacer que el balance encaje sin explicar de dónde salió la energía. Los técnicos consultados recomiendan conservar las medidas originales junto a cualquier versión corregida."},
+        {"type": "quote", "text": "Un segundo pequeño puede guardar una operación grande si es el único segundo que no miramos.", "attribution": "Técnica de telemetría"},
+        {"type": "paragraph", "text": "La investigación comienza en la central industrial. Revisar la sincronización y las conexiones del sistema permitirá distinguir una lectura defectuosa de una transferencia oculta. Mirage no anuncia una fuente ilimitada ni un suministro gratuito: la procedencia y los efectos de la diferencia siguen pendientes de comprobación."}
+      ]
+    },
+    {
+      "id": "news_mission_organ_ledger", "format": "investigación", "byline": "Ghost Report · Salud", "image_id": "news_corporate_clinic", "topics": ["clinic", "biotech"],
+      "title": "Órganos sin paciente en el libro mayor",
+      "deck": "Pagos por trasplantes no coinciden con cirugías documentadas. Un registro contable no puede sustituir el consentimiento que falta.",
+      "blocks": [
+        {"type": "paragraph", "text": "El libro mayor conserva pagos por procedimientos que no aparecen en los registros quirúrgicos consultados. No se trata únicamente de una cantidad mal sumada: las operaciones descritas exigirían pacientes, equipos y autorizaciones que la documentación disponible no permite identificar."},
+        {"type": "paragraph", "text": "Una diferencia entre archivos puede proceder de un código administrativo o de una práctica encubierta. Ghost Report no ha establecido cuál explica estos pagos. Publicar nombres de pacientes para llenar el hueco sería una invasión adicional de privacidad, no una comprobación del destino de los fondos."},
+        {"type": "quote", "text": "Hay dinero asociado a una intervención. Todavía no hay una intervención que podamos verificar.", "attribution": "Fuente que revisó el registro"},
+        {"type": "paragraph", "text": "El caso comienza en la clínica corporativa y busca contrastar autorizaciones, operaciones y transferencias. La fuente ha reservado los identificadores médicos. Antes de decidir qué hacer con el libro, habrá que distinguir qué información protege a personas afectadas y qué información permite exigir una explicación a quienes cobraron."}
+      ]
+    },
+    {
+      "id": "news_mission_drone_funeral", "format": "crónica", "byline": "Señal Cívica · Industria", "image_id": "news_industrial_scrap_yard", "topics": ["industry", "workers"],
+      "title": "Drones de mantenimiento forman un cortejo",
+      "deck": "Un grupo de máquinas sigue a una unidad dañada hacia el patio de chatarra. Los trabajadores discuten qué clase de comportamiento están observando.",
+      "blocks": [
+        {"type": "paragraph", "text": "La fila avanzó detrás de una unidad que ya no podía completar sus tareas. Los trabajadores describieron el recorrido como un cortejo porque se parecía a uno: un desplazamiento lento, repetido y fuera de la distribución habitual del mantenimiento. La comparación no demuestra que las máquinas compartan la misma intención que las personas."},
+        {"type": "quote", "text": "No sé si la están acompañando. Sé que dejaron lo que hacían para seguirla.", "attribution": "Operaria del sector industrial"},
+        {"type": "paragraph", "text": "Reiniciar todas las unidades eliminaría el comportamiento visible y podría borrar los registros necesarios para entenderlo. Algunos trabajadores piden observar primero la comunicación entre ellas; otros temen que una avería coordinada afecte a equipos de los que depende la seguridad de la línea."},
+        {"type": "paragraph", "text": "El caso se investiga desde el patio de chatarra. Señal Cívica no ofrece una respuesta sobre conciencia sintética a partir de una sola escena. La pregunta inmediata es más concreta: qué señal están siguiendo las unidades y qué información se perdería al tratarlas como piezas aisladas."}
+      ]
+    },
+    {
+      "id": "news_mission_phantom_debt", "format": "investigación", "byline": "Señal Cívica · Economía", "image_id": "", "topics": ["identity", "data", "economy"],
+      "title": "Cobran una deuda a personas que no nacieron",
+      "deck": "Los expedientes describen deudores con historias completas, pero no permiten encontrar una presencia física que las respalde.",
+      "blocks": [
+        {"type": "paragraph", "text": "Los mensajes de cobro contienen nombres, empleos anteriores y movimientos suficientes para construir una biografía financiera. Al contrastar los perfiles, faltan registros biológicos y referencias verificables fuera del propio circuito de deuda. Un historial extenso parece funcionar como prueba de que la persona existe."},
+        {"type": "paragraph", "text": "Esa apariencia también permite desplazar responsabilidades. Si una identidad fabricada puede recibir una deuda, alguien podría utilizarla para justificar un impago, trasladar una obligación o cobrar a quien comparte una referencia incompleta. El expediente necesita una procedencia, no simplemente más campos rellenados."},
+        {"type": "quote", "text": "Cada archivo cita al siguiente. Ninguno nos lleva hasta una persona.", "attribution": "Fuente que contrastó los perfiles"},
+        {"type": "paragraph", "text": "El caso comienza en el archivo de seguridad corporativo. Señal Cívica no publica las credenciales ni aconseja utilizarlas para comprobar si funcionan. La investigación busca quién creó los historiales y quién obtiene un beneficio cuando una amenaza encuentra un destinatario que no puede responder."}
+      ]
+    },
+    {
+      "id": "news_mission_traffic_voice", "format": "investigación", "byline": "Ghost Report · Red vial", "image_id": "news_corporate_transit_hub", "topics": ["transport", "network"],
+      "title": "Los semáforos piden ayuda",
+      "deck": "Una secuencia repetida en la señalización parece codificar coordenadas después de ciertos accidentes. Su origen y su destinatario siguen abiertos.",
+      "blocks": [
+        {"type": "paragraph", "text": "Las luces se observaban como fallos separados hasta que alguien reunió las secuencias. El patrón no coincide con un aviso normal de mantenimiento: parece formar posiciones que cambian después de incidentes en la vía. Ghost Report conserva la relación temporal, pero todavía no puede atribuir una intención a la señal."},
+        {"type": "paragraph", "text": "Difundir las coordenadas sin comprobarlas podría enviar curiosos a una zona de riesgo o señalar un lugar ajeno al problema. Por eso la publicación describe el patrón sin reproducir la secuencia completa. También se necesita separar los datos del controlador de las grabaciones de quienes circulaban por el corredor."},
+        {"type": "heading", "text": "Una señal puede tener más de un receptor"},
+        {"type": "paragraph", "text": "El caso parte del tránsito corporativo y busca identificar qué proceso emite el patrón. Que una secuencia parezca pedir ayuda no explica quién la necesita ni qué acción sería segura. Cambiar los controles para silenciarla antes de conservar el registro podría dejar intacta la causa y borrar su única manifestación visible."}
+      ]
+    },
+    {
+      "id": "news_mission_lost_library", "format": "reportaje", "byline": "Canal de facción · Cultura", "image_id": "news_street_rooftop_antenna", "topics": ["network", "intel", "culture"],
+      "title": "La biblioteca que desaparece cada mañana",
+      "deck": "Usuarios recuerdan lo que leyeron durante la noche, pero no consiguen reconstruir la dirección del archivo al amanecer.",
+      "blocks": [
+        {"type": "paragraph", "text": "Los testimonios coinciden en haber consultado documentos de un archivo comunitario. Conservan fragmentos del contenido y referencias entre obras, pero no una dirección estable que permita volver durante el día. La ausencia no se parece a un enlace simplemente retirado: los usuarios describen también una dificultad para recordar cómo llegaron."},
+        {"type": "quote", "text": "Puedo explicar lo que encontré. No puedo explicarte dónde lo encontré.", "attribution": "Usuario del archivo"},
+        {"type": "paragraph", "text": "El canal no considera esas coincidencias una prueba suficiente de alteración de memoria. Un acceso condicionado, una interfaz cambiante o documentos compartidos entre usuarios podrían explicar parte del relato. La investigación necesita conservar referencias sin destruir la reserva que protege al archivo y a quienes lo utilizan."},
+        {"type": "paragraph", "text": "El caso permite contrastar el acceso y recuperar la procedencia de los documentos. No publicamos una ruta que no ha sido verificada ni prometemos que el archivo contenga respuestas a todas las preguntas del distrito. Su valor depende también de poder revisar quién escribió lo que conserva."}
+      ]
+    },
+    {
+      "id": "news_mission_heat_shelter", "format": "investigación", "byline": "Mirage · Servicios", "image_id": "", "topics": ["energy", "utilities", "health"],
+      "title": "El refugio refrigerado vende sus grados",
+      "deck": "Durante un episodio de calor, usuarios del refugio denunciaron una diferencia entre la refrigeración pública y la reservada a servidores del edificio.",
+      "blocks": [
+        {"type": "paragraph", "text": "Las personas que buscaban resguardo describen una sala cada vez menos fresca mientras otras dependencias conservaban su refrigeración. La diferencia coincide con equipos privados instalados en el mismo edificio. Los testimonios no explican todavía cómo se reparten los circuitos ni qué prioridades establece el control."},
+        {"type": "paragraph", "text": "El conflicto no consiste únicamente en comparar dos temperaturas. Un refugio cumple su función cuando las personas pueden permanecer en condiciones seguras; una sala abierta sin capacidad de sostener esas condiciones puede contar como servicio disponible en un registro y fallar para quien la necesita."},
+        {"type": "quote", "text": "La puerta seguía abierta. Eso fue todo lo que pudieron enseñarnos como respuesta.", "attribution": "Persona que utilizó el refugio"},
+        {"type": "paragraph", "text": "La investigación parte de la infraestructura industrial y busca revisar la distribución y las autorizaciones. Mirage no publica una temperatura actual sin mediciones verificables. El caso mantiene abierta la posibilidad de comprobar qué se vendió, quién lo autorizó y qué condiciones deberían preservarse al intervenir."}
+      ]
+    },
+    {
+      "id": "news_mission_board_defector", "format": "investigación", "byline": "Señal Cívica · Empresas", "image_id": "news_corporate_boardroom", "topics": ["corporate", "politics"],
+      "title": "Una silla vacía solicita asilo",
+      "deck": "Un integrante de una junta ofrece documentos a cambio de protección. Su posición le da acceso, pero no convierte su versión en una prueba suficiente.",
+      "blocks": [
+        {"type": "paragraph", "text": "La petición llegó acompañada de referencias internas que permiten reconocer el entorno de la junta. El informante asegura que puede entregar documentos sobre decisiones reservadas y pide abandonar su posición antes de volver a reunirse con quienes podrían reconocer la filtración."},
+        {"type": "paragraph", "text": "Proteger a una fuente y verificar su relato son obligaciones diferentes. Una persona con acceso directo puede conservar evidencia valiosa y, al mismo tiempo, omitir su propia participación. Señal Cívica no ofrece inmunidad a cambio de una exclusiva ni ha comprobado toda la documentación anunciada."},
+        {"type": "quote", "text": "Que quiera salir no significa que sepamos todavía de qué quiere salir.", "attribution": "Integrante de la redacción"},
+        {"type": "paragraph", "text": "La investigación comienza en la plaza corporativa y permite contrastar los documentos y las condiciones de protección. El nombre permanece reservado para no convertir la noticia en un aviso dirigido a sus perseguidores. Decidir qué hacer con la fuente requerirá conocer algo más que la utilidad de lo que promete entregar."}
+      ]
+    },
+    {
+      "id": "news_mission_factory_dream", "format": "reportaje", "byline": "Mirage · Neural", "image_id": "news_industrial_fabrication", "topics": ["industry", "neural"],
+      "title": "La fábrica comparte el mismo sueño",
+      "deck": "Trabajadores conectados a equipos distintos describen una ciudad coincidente. No se conoce una relación suficiente entre esas conexiones.",
+      "blocks": [
+        {"type": "paragraph", "text": "Los relatos incluyen calles, edificios y recorridos que no aparecen en los mapas consultados. Sus coincidencias llamaron la atención porque los trabajadores utilizan equipos diferentes. Compartir una descripción no demuestra que todos hayan vivido la misma experiencia, pero permite formular preguntas comparables en lugar de descartar cada caso por separado."},
+        {"type": "paragraph", "text": "Mirage recibió resúmenes, no acceso irrestricto a historiales neurales. El consentimiento de una persona para contar un sueño no autoriza a extraer todo su registro de conexión. Los trabajadores piden que la investigación no convierta su curiosidad o su temor en una evaluación laboral."},
+        {"type": "heading", "text": "Qué se comparte además del equipo"},
+        {"type": "paragraph", "text": "El caso comienza en fabricación industrial. Habrá que contrastar turnos, señales y enlaces antes de atribuir el patrón a una máquina concreta. Una intervención apresurada también podría afectar a quienes siguen conectados. Comprender la coincidencia y encontrar una salida segura son preguntas que no deberían resolverse por separado."}
+      ]
+    },
+    {
+      "id": "news_mission_metro_song", "format": "crónica", "byline": "Canal de facción · Transporte", "image_id": "", "topics": ["metro", "intel"],
+      "title": "Una canción codifica nombres de pasajeros",
+      "deck": "Una intérprete canta identidades que después aparecen bloqueadas. La coincidencia atrae oyentes y pone en riesgo a la fuente.",
+      "blocks": [
+        {"type": "paragraph", "text": "La canción parecía improvisada hasta que un pasajero reconoció un nombre y conservó la hora. Otras comparaciones describen el mismo orden: el nombre se escucha antes de que su credencial deje de servir. El registro reunido todavía no explica de dónde obtiene la intérprete esa información."},
+        {"type": "quote", "text": "Ahora se acercan para escuchar su nombre, no para escucharla cantar.", "attribution": "Persona que frecuenta la terminal"},
+        {"type": "paragraph", "text": "Publicar la lista completa podría extender la advertencia y facilitar que alguien localizara a las personas afectadas. El canal ha optado por reservarla. También se necesita comprobar si los bloqueos corresponden a la misma autoridad o si el patrón mezcla decisiones de sistemas distintos."},
+        {"type": "paragraph", "text": "El caso empieza en la terminal portuaria y busca proteger a la intérprete mientras se verifica la secuencia. No anunciamos nombres futuros ni garantizamos que toda estrofa prediga un bloqueo. La información tendrá valor si puede utilizarse sin convertir a quienes advierte en una lista disponible para sus perseguidores."}
+      ]
+    },
+    {
+      "id": "news_mission_rooftop_poison", "format": "investigación", "byline": "Señal Cívica · Ambiente", "image_id": "", "topics": ["food", "corporate", "health"],
+      "title": "Jardines elevados producen metal",
+      "deck": "Cultivos comunitarios acumulan un material inesperado. Una oferta de compra llega antes de que los vecinos puedan revisar el análisis completo.",
+      "blocks": [
+        {"type": "paragraph", "text": "Las muestras de los jardines contienen una aleación que los participantes no esperaban encontrar en sus cultivos. El resultado convierte una práctica de abastecimiento comunitario en una pregunta sobre exposición, origen del material y uso del terreno. La composición por sí sola no permite reconstruir cómo llegó hasta las plantas."},
+        {"type": "paragraph", "text": "Una corporación ofreció comprar la producción antes de que se publicara el análisis completo. La oferta podría retirar material del circuito alimentario, pero también concentrar las muestras necesarias para investigar. Vender toda la cosecha dejaría a los vecinos dependiendo de lo que el comprador decida conservar o revelar."},
+        {"type": "quote", "text": "Nos dijeron cuánto pagarían antes de decirnos qué querían comprar.", "attribution": "Participante del jardín"},
+        {"type": "paragraph", "text": "La investigación comienza con los contactos del mercado y busca contrastar muestras y procedencia. Señal Cívica no declara seguros todos los cultivos ni identifica a un contaminador sin evidencia. Los vecinos quieren conservar una parte verificable de la cosecha antes de decidir qué hacer con la oferta."}
+      ]
+    },
+    {
+      "id": "news_mission_floodgate_refuge", "format": "investigación", "byline": "Ghost Report · Puerto", "image_id": "news_port_storm_barrier", "topics": ["refuge", "utilities", "port"],
+      "title": "Ciento nueve personas detrás de la compuerta",
+      "deck": "Una cámara figura como vacía mientras consume recursos compatibles con una población. Reconocerla públicamente también puede exponer a quienes dependen de ella.",
+      "blocks": [
+        {"type": "paragraph", "text": "El registro de ocupación describe un espacio vacío. Sus consumos de aire, agua y energía cuentan otra historia: alguien sostiene funciones que no se corresponden con una cámara abandonada. La cifra de ciento nueve procede del testimonio recibido, no de un censo público que pueda consultarse sin identificar a sus habitantes."},
+        {"type": "paragraph", "text": "Corregir el registro parece una solución administrativa, pero también podría activar controles de acceso o reclamaciones sobre el uso del lugar. Mantenerlo oculto conserva una protección precaria y dificulta exigir servicios. Las dos opciones necesitan escuchar a quienes vivirían sus consecuencias."},
+        {"type": "quote", "text": "No queremos que nos encuentren antes de saber qué van a hacer con nosotros.", "attribution": "Fuente vinculada al refugio"},
+        {"type": "paragraph", "text": "El caso parte de la compuerta portuaria y requiere comprobar condiciones y testimonios sin publicar una ruta de entrada. Ghost Report no distribuye documentos personales de las familias. La decisión sobre visibilidad y protección no está resuelta por el titular: necesita información que todavía debe reunirse."}
+      ]
+    },
+    {
+      "id": "news_mission_vending_distress", "format": "investigación", "byline": "Mirage · Red comercial", "image_id": "", "topics": ["ai", "market", "network"],
+      "title": "Las máquinas expendedoras emiten un SOS",
+      "deck": "Pequeñas reservas de dinero se repiten en terminales distintos y acompañan fragmentos de un mensaje. No se conoce qué proceso los coordina.",
+      "blocks": [
+        {"type": "paragraph", "text": "Los importes aislados parecían incidencias menores de cobro. Al reunir comprobantes, usuarios y técnicos encontraron una repetición entre terminales que no deberían administrar la misma operación. Algunos registros incluyen fragmentos que, puestos en relación, parecen formar una petición de ayuda."},
+        {"type": "paragraph", "text": "Todavía no se ha establecido si los fragmentos proceden de una falla, de una intervención humana o de un proceso que utiliza el sistema comercial para comunicarse. Devolver el dinero y conservar la información son objetivos distintos. Resolver uno sin preparar el otro podría borrar el recorrido que permite investigar."},
+        {"type": "quote", "text": "Antes de reiniciar, necesitamos saber qué vamos a perder además del error.", "attribution": "Técnico que revisó los comprobantes"},
+        {"type": "paragraph", "text": "La investigación comienza en el circuito de reparación del patio industrial. Mirage no pide a los usuarios volver a pagar para reproducir el incidente ni anuncia un reembolso que todavía no existe. El caso busca reconstruir el mensaje y decidir cómo intervenir sin conservar innecesariamente datos personales de quienes hicieron las compras."}
+      ]
+    }
+  ]
+}

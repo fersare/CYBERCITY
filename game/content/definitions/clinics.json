@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "clinics": [
+    {"clinic_id": "clinic_street_ripper", "label_key": "clinic.street_ripper", "description_key": "clinic.street_ripper.desc", "tags": ["illegal", "street"], "price_multiplier": 1.0, "services": ["all"]},
+    {"clinic_id": "clinic_corpo_care", "label_key": "clinic.corpo_care", "description_key": "clinic.corpo_care.desc", "tags": ["legal", "corporate"], "price_multiplier": 1.5, "services": ["neural_therapy"]},
+    {"clinic_id": "clinic_frsare_center", "label_key": "clinic.frsare_center", "description_key": "clinic.frsare_center.desc", "tags": ["legal", "frsare"], "price_multiplier": 2.0, "services": ["neural_therapy", "deep_reset"]},
+    {"clinic_id": "clinic_red_veil", "label_key": "clinic.red_veil", "description_key": "clinic.red_veil.desc", "tags": ["illegal", "experimental", "red_veil"], "price_multiplier": 1.2, "services": ["red_veil_experimental", "neural_therapy"]}
+  ]
+}

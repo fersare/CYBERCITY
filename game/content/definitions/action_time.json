@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "actions": [
+    {"action_id": "scan_node", "label_key": "action.scan_node", "minutes": 15},
+    {"action_id": "wait_15", "label_key": "action.wait_15", "minutes": 15},
+    {"action_id": "wait_30", "label_key": "action.wait_30", "minutes": 30},
+    {"action_id": "wait_60", "label_key": "action.wait_60", "minutes": 60},
+    {"action_id": "wait_180", "label_key": "action.wait_180", "minutes": 180},
+    {"action_id": "wait_360", "label_key": "action.wait_360", "minutes": 360}
+  ]
+}

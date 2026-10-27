@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "maps": [
+    {
+      "map_id": "alley_neon_docks",
+      "label_key": "map.alley_neon_docks",
+      "background": "res://assets/locations/loc_street_market_v1.png",
+      "bounds": {"width": 100, "height": 100},
+      "walkable": [[8, 8], [92, 8], [92, 92], [8, 92]],
+      "obstacles": [
+        {"shape": "circle", "x": 60, "y": 40, "radius": 8},
+        {"shape": "circle", "x": 30, "y": 65, "radius": 6}
+      ],
+      "parallax_drift": {"speed": 2.0, "zoom": 1.05},
+      "spawn": {"x": 15, "y": 80},
+      "doors": [
+        {"door_id": "alley_gate", "label_key": "door.alley_gate", "x": 90, "y": 50, "locked": true, "key_item_id": "toolkit", "target_map": "", "interact_range": 8}
+      ],
+      "terminals": [
+        {"terminal_id": "dock_terminal", "label_key": "terminal.dock_terminal", "x": 30, "y": 30, "loot_table_id": "loot_street_cache", "interact_range": 8, "quickhack": true}
+      ],
+      "cover": [
+        {"x": 45, "y": 60, "radius": 6},
+        {"x": 70, "y": 75, "radius": 5}
+      ],
+      "npc_spawns": [
+        {"npc_id": "alley_guard", "x": 70, "y": 30},
+        {"npc_id": "dock_worker", "x": 25, "y": 70}
+      ],
+      "entry_transition": "district_street_entry"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "manufacturers": [
+    {"manufacturer_id": "mfg_kestrel", "label_key": "mfg.kestrel", "description_key": "mfg.kestrel.desc", "tags": ["military"]},
+    {"manufacturer_id": "mfg_volk", "label_key": "mfg.volk", "description_key": "mfg.volk.desc", "tags": ["industrial"]},
+    {"manufacturer_id": "mfg_onom", "label_key": "mfg.onom", "description_key": "mfg.onom.desc", "tags": ["corporate", "precision"]},
+    {"manufacturer_id": "mfg_heliox", "label_key": "mfg.heliox", "description_key": "mfg.heliox.desc", "tags": ["energy"]},
+    {"manufacturer_id": "mfg_street", "label_key": "mfg.street", "description_key": "mfg.street.desc", "tags": ["street", "modified"]},
+    {"manufacturer_id": "mfg_frsare", "label_key": "mfg.frsare", "description_key": "mfg.frsare.desc", "tags": ["corporate", "neural"]},
+    {"manufacturer_id": "mfg_vitara", "label_key": "mfg.vitara", "description_key": "mfg.vitara.desc", "tags": ["corporate", "biotech"]}
+  ]
+}

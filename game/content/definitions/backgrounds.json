@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "backgrounds": [
+    {
+      "background_id": "street_kid",
+      "label_key": "background.street_kid",
+      "description_key": "background.street_kid.desc",
+      "starting_attributes": {"agility": 1, "intelligence": 1},
+      "starting_skills": {"street_knowledge": 1},
+      "starting_credits": 200,
+      "starting_items": [{"item_id": "street_knife", "quantity": 1}],
+      "tags": ["street", "black_market_access"]
+    },
+    {
+      "background_id": "corporate_family",
+      "label_key": "background.corporate_family",
+      "description_key": "background.corporate_family.desc",
+      "starting_attributes": {"intelligence": 1, "technique": 1},
+      "starting_skills": {"negotiation": 1},
+      "starting_credits": 1500,
+      "starting_items": [{"item_id": "corporate_pistol", "quantity": 1}],
+      "tags": ["corporate", "negotiation"]
+    },
+    {
+      "background_id": "nomad_outsider",
+      "label_key": "background.nomad_outsider",
+      "description_key": "background.nomad_outsider.desc",
+      "starting_attributes": {"endurance": 1, "agility": 1},
+      "starting_skills": {"driving": 1},
+      "starting_credits": 300,
+      "starting_items": [{"item_id": "field_knife", "quantity": 1}],
+      "tags": ["nomad", "travel"]
+    },
+    {
+      "background_id": "military_childhood",
+      "label_key": "background.military_childhood",
+      "description_key": "background.military_childhood.desc",
+      "starting_attributes": {"strength": 1, "endurance": 1},
+      "starting_skills": {"firearms": 1},
+      "starting_credits": 100,
+      "starting_items": [{"item_id": "military_pistol", "quantity": 1}],
+      "tags": ["military", "combat"]
+    },
+    {
+      "background_id": "tech_family",
+      "label_key": "background.tech_family",
+      "description_key": "background.tech_family.desc",
+      "starting_attributes": {"technique": 1, "intelligence": 1},
+      "starting_skills": {"engineering": 1},
+      "starting_credits": 500,
+      "starting_items": [{"item_id": "toolkit", "quantity": 1}],
+      "tags": ["tech", "crafting"]
+    }
+  ]
+}

@@ -1,0 +1,595 @@
+{
+  "schema_version": 1,
+  "global_image": "res://assets/maps/v6/city_digital_master_candidate_v1.png",
+  "default_location": "loc_neon_market",
+  "sectors": [
+    {
+      "sector_id": "sector_street",
+      "label_key": "sector.street",
+      "image": "res://assets/maps/v6/sector_street_digital_v3.png",
+      "global_anchor": [
+        75,
+        25
+      ],
+      "global_bounds": [
+        0.5,
+        0,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "sector_id": "sector_corporate",
+      "label_key": "sector.corporate",
+      "image": "res://assets/maps/v6/sector_corporate_registration_v2.png",
+      "global_anchor": [
+        25,
+        25
+      ],
+      "global_bounds": [
+        0,
+        0,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "sector_id": "sector_industrial",
+      "label_key": "sector.industrial",
+      "image": "res://assets/maps/v6/sector_industrial_digital_v3.png",
+      "global_anchor": [
+        25,
+        75
+      ],
+      "global_bounds": [
+        0,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "sector_id": "sector_port",
+      "label_key": "sector.port",
+      "image": "res://assets/maps/v6/sector_port_digital_v3.png",
+      "global_anchor": [
+        75,
+        75
+      ],
+      "global_bounds": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "locations": [
+    {
+      "location_id": "loc_neon_market",
+      "label_key": "loc.neon_market",
+      "sector_id": "sector_street",
+      "x": 30,
+      "y": 58.4,
+      "type": "market",
+      "hours": {
+        "open": 6,
+        "close": 24
+      },
+      "discovered_from_start": true,
+      "hidden": false,
+      "discovery": {
+        "method": "visit"
+      },
+      "tags": [
+        "market",
+        "starting_point"
+      ],
+      "clinic_id": "",
+      "node_icon": "node_shop",
+      "image": "res://assets/locations/loc_street_market_v1.png",
+      "road_node": "sm",
+      "entry_transition": "district_street_entry"
+    },
+    {
+      "location_id": "loc_street_clinic",
+      "label_key": "loc.street_clinic",
+      "sector_id": "sector_street",
+      "x": 31,
+      "y": 86.6,
+      "type": "clinic",
+      "hours": {
+        "open": 0,
+        "close": 24
+      },
+      "discovered_from_start": true,
+      "hidden": false,
+      "discovery": {
+        "method": "visit"
+      },
+      "tags": [
+        "clinic",
+        "street"
+      ],
+      "clinic_id": "clinic_street_ripper",
+      "node_icon": "node_location",
+      "image": "res://assets/locations/loc_street_clinic_v1.png",
+      "road_node": "sc",
+      "entry_transition": "district_street_entry"
+    },
+    {
+      "location_id": "loc_hidden_antenna",
+      "label_key": "loc.hidden_antenna",
+      "sector_id": "sector_street",
+      "x": 70.6,
+      "y": 95,
+      "type": "intel",
+      "hours": {
+        "open": 0,
+        "close": 24
+      },
+      "discovered_from_start": false,
+      "hidden": true,
+      "discovery": {
+        "method": "intel"
+      },
+      "tags": [
+        "intel",
+        "hidden"
+      ],
+      "clinic_id": "",
+      "node_icon": "node_intel",
+      "image": "res://assets/locations/v2_missing/loc_hidden_antenna.png",
+      "road_node": "sea",
+      "entry_transition": "district_street_entry"
+    },
+    {
+      "location_id": "loc_corpo_gate",
+      "label_key": "loc.corpo_gate",
+      "sector_id": "sector_corporate",
+      "x": 46.25199362041467,
+      "y": 12.360446570972888,
+      "type": "gate",
+      "hours": {
+        "open": 8,
+        "close": 20
+      },
+      "discovered_from_start": true,
+      "hidden": false,
+      "discovery": {
+        "method": "visit"
+      },
+      "tags": [
+        "gate",
+        "corporate"
+      ],
+      "clinic_id": "",
+      "node_icon": "node_danger",
+      "image": "res://assets/locations/v2_missing/loc_corpo_gate.png",
+      "road_node": "cn",
+      "entry_transition": "district_corporate_entry"
+    },
+    {
+      "location_id": "loc_corporate_clinic",
+      "label_key": "loc.corporate_clinic",
+      "sector_id": "sector_corporate",
+      "x": 15.151515151515152,
+      "y": 58.05422647527911,
+      "type": "clinic",
+      "hours": {
+        "open": 7,
+        "close": 22
+      },
+      "discovered_from_start": true,
+      "hidden": false,
+      "discovery": {
+        "method": "visit"
+      },
+      "tags": [
+        "clinic",
+        "corporate"
+      ],
+      "clinic_id": "clinic_corpo_care",
+      "node_icon": "node_location",
+      "image": "res://assets/locations/loc_corporate_clinic_v1.png",
+      "road_node": "cwm",
+      "entry_transition": "district_corporate_entry"
+    },
+    {
+      "location_id": "loc_corporate_plaza",
+      "label_key": "loc.corporate_plaza",
+      "sector_id": "sector_corporate",
+      "x": 41.2,
+      "y": 39.2,
+      "type": "mission",
+      "hours": {
+        "open": 0,
+        "close": 24
+      },
+      "discovered_from_start": true,
+      "hidden": false,
+      "discovery": {
+        "method": "visit"
+      },
+      "tags": [
+        "mission",
+        "corporate",
+        "factions"
+      ],
+      "clinic_id": "",
+      "node_icon": "node_faction",
+      "image": "res://assets/locations/loc_corporate_plaza_v1.png",
+      "road_node": "pw",
+      "entry_transition": "district_corporate_entry"
+    },
+    {
+      "location_id": "loc_security_archive",
+      "label_key": "loc.security_archive",
+      "sector_id": "sector_corporate",
+      "x": 79.50558213716108,
+      "y": 48.08612440191388,
+      "type": "intel",
+      "hours": {
+        "open": 8,
+        "close": 20
+      },
+      "discovered_from_start": true,
+      "hidden": false,
+      "discovery": {
+        "method": "intel"
+      },
+      "tags": [
+        "intel",
+        "corporate"
+      ],
+      "clinic_id": "",
+      "node_icon": "node_intel",
+      "image": "res://assets/locations/loc_corporate_security_archive_v1.png",
+      "road_node": "ce",
+      "entry_transition": "district_corporate_entry"
+    },
+    {
+      "location_id": "loc_server_atrium",
+      "label_key": "loc.server_atrium",
+      "sector_id": "sector_corporate",
+      "x": 79.50558213716108,
+      "y": 54.864433811802236,
+      "type": "mission",
+      "hours": {
+        "open": 0,
+        "close": 24
+      },
+      "discovered_from_start": true,
+      "hidden": false,
+      "discovery": {
+        "method": "visit"
+      },
+      "tags": [
+        "mission",
+        "corporate"
+      ],
+      "clinic_id": "",
+      "node_icon": "node_objective",
+      "image": "res://assets/locations/loc_corporate_server_atrium_v1.png",
+      "road_node": "cem",
+      "entry_transition": "district_corporate_entry"
+    },
+    {
+      "location_id": "loc_corporate_transit",
+      "label_key": "loc.corporate_transit",
+      "sector_id": "sector_corporate",
+      "x": 15.6,
+      "y": 70.4,
+      "type": "transport",
+      "hours": {
+        "open": 0,
+        "close": 24
+      },
+      "discovered_from_start": true,
+      "hidden": false,
+      "discovery": {
+        "method": "visit"
+      },
+      "tags": [
+        "transport",
+        "corporate"
+      ],
+      "clinic_id": "",
+      "node_icon": "node_fast_travel",
+      "image": "res://assets/locations/loc_corporate_transit_hub_v1.png",
+      "road_node": "cws",
+      "entry_transition": "district_corporate_entry"
+    },
+    {
+      "location_id": "loc_industrial_fabrication",
+      "label_key": "loc.industrial_fabrication",
+      "sector_id": "sector_industrial",
+      "x": 15.550239234449762,
+      "y": 3.1100478468899553,
+      "type": "mission",
+      "hours": {
+        "open": 6,
+        "close": 22
+      },
+      "discovered_from_start": true,
+      "hidden": false,
+      "discovery": {
+        "method": "visit"
+      },
+      "tags": [
+        "industrial",
+        "mission",
+        "jobs"
+      ],
+      "clinic_id": "",
+      "node_icon": "node_mission",
+      "image": "res://assets/locations/loc_industrial_fabrication_hall_v1.png",
+      "road_node": "iw",
+      "entry_transition": "district_industrial_entry"
+    },
+    {
+      "location_id": "loc_industrial_rail",
+      "label_key": "loc.industrial_rail",
+      "sector_id": "sector_industrial",
+      "x": 82.8,
+      "y": 20.799999999999997,
+      "type": "transport",
+      "hours": {
+        "open": 0,
+        "close": 24
+      },
+      "discovered_from_start": true,
+      "hidden": false,
+      "discovery": {
+        "method": "visit"
+      },
+      "tags": [
+        "industrial",
+        "transport"
+      ],
+      "clinic_id": "",
+      "node_icon": "node_transport",
+      "image": "res://assets/locations/loc_industrial_freight_rail_v1.png",
+      "road_node": "ir",
+      "entry_transition": "district_industrial_entry"
+    },
+    {
+      "location_id": "loc_industrial_plant",
+      "label_key": "loc.industrial_plant",
+      "sector_id": "sector_industrial",
+      "x": 35.96491228070175,
+      "y": 37.55980861244018,
+      "type": "property",
+      "hours": {
+        "open": 0,
+        "close": 24
+      },
+      "discovered_from_start": true,
+      "hidden": false,
+      "discovery": {
+        "method": "visit"
+      },
+      "tags": [
+        "industrial",
+        "property"
+      ],
+      "clinic_id": "",
+      "node_icon": "node_property",
+      "image": "res://assets/locations/loc_industrial_plant_v1.png",
+      "road_node": "ifm",
+      "entry_transition": "district_industrial_entry"
+    },
+    {
+      "location_id": "loc_industrial_pumping",
+      "label_key": "loc.industrial_pumping",
+      "sector_id": "sector_industrial",
+      "x": 36.76236044657097,
+      "y": 65.7097288676236,
+      "type": "property",
+      "hours": {
+        "open": 0,
+        "close": 24
+      },
+      "discovered_from_start": true,
+      "hidden": false,
+      "discovery": {
+        "method": "visit"
+      },
+      "tags": [
+        "industrial",
+        "utilities",
+        "net"
+      ],
+      "clinic_id": "",
+      "node_icon": "node_discovered",
+      "image": "res://assets/locations/loc_industrial_pumping_station_v1.png",
+      "road_node": "ism",
+      "entry_transition": "district_industrial_entry"
+    },
+    {
+      "location_id": "loc_industrial_scrap",
+      "label_key": "loc.industrial_scrap",
+      "sector_id": "sector_industrial",
+      "x": 67.30462519936205,
+      "y": 74.48165869218502,
+      "type": "market",
+      "hours": {
+        "open": 6,
+        "close": 24
+      },
+      "discovered_from_start": true,
+      "hidden": false,
+      "discovery": {
+        "method": "visit"
+      },
+      "tags": [
+        "industrial",
+        "market"
+      ],
+      "clinic_id": "",
+      "node_icon": "node_shop",
+      "image": "res://assets/locations/loc_industrial_scrap_yard_v1.png",
+      "road_node": "ise",
+      "entry_transition": "district_industrial_entry"
+    },
+    {
+      "location_id": "loc_port_terminal",
+      "label_key": "loc.port_terminal",
+      "sector_id": "sector_port",
+      "x": 12.799999999999997,
+      "y": 39.80000000000001,
+      "type": "transport",
+      "hours": {
+        "open": 0,
+        "close": 24
+      },
+      "discovered_from_start": true,
+      "hidden": false,
+      "discovery": {
+        "method": "visit"
+      },
+      "tags": [
+        "port",
+        "transport"
+      ],
+      "clinic_id": "",
+      "node_icon": "node_travel",
+      "image": "res://assets/locations/loc_port_terminal_v1.png",
+      "road_node": "pt",
+      "entry_transition": "district_port_entry"
+    },
+    {
+      "location_id": "loc_port_container",
+      "label_key": "loc.port_container",
+      "sector_id": "sector_port",
+      "x": 21.132376395534294,
+      "y": 49.60127591706538,
+      "type": "market",
+      "hours": {
+        "open": 6,
+        "close": 24
+      },
+      "discovered_from_start": true,
+      "hidden": false,
+      "discovery": {
+        "method": "visit"
+      },
+      "tags": [
+        "port",
+        "market"
+      ],
+      "clinic_id": "",
+      "node_icon": "node_shop",
+      "image": "res://assets/locations/loc_port_container_market_v1.png",
+      "road_node": "pc",
+      "entry_transition": "district_port_entry"
+    },
+    {
+      "location_id": "loc_port_customs",
+      "label_key": "loc.port_customs",
+      "sector_id": "sector_port",
+      "x": 61.722488038277504,
+      "y": 17.86283891547049,
+      "type": "gate",
+      "hours": {
+        "open": 6,
+        "close": 22
+      },
+      "discovered_from_start": true,
+      "hidden": false,
+      "discovery": {
+        "method": "visit"
+      },
+      "tags": [
+        "port",
+        "security"
+      ],
+      "clinic_id": "",
+      "node_icon": "node_danger",
+      "image": "res://assets/locations/loc_port_customs_yard_v1.png",
+      "road_node": "pu",
+      "entry_transition": "district_port_entry"
+    },
+    {
+      "location_id": "loc_port_floodgate",
+      "label_key": "loc.port_floodgate",
+      "sector_id": "sector_port",
+      "x": 12.400000000000006,
+      "y": 21,
+      "type": "property",
+      "hours": {
+        "open": 0,
+        "close": 24
+      },
+      "discovered_from_start": true,
+      "hidden": false,
+      "discovery": {
+        "method": "visit"
+      },
+      "tags": [
+        "port",
+        "utilities",
+        "crime"
+      ],
+      "clinic_id": "",
+      "node_icon": "node_crisis",
+      "image": "res://assets/locations/loc_port_floodgate_control_v1.png",
+      "road_node": "pl",
+      "entry_transition": "district_port_entry"
+    },
+    {
+      "location_id": "loc_port_repair",
+      "label_key": "loc.port_repair",
+      "sector_id": "sector_port",
+      "x": 29.90430622009569,
+      "y": 59.649122807017534,
+      "type": "property",
+      "hours": {
+        "open": 0,
+        "close": 24
+      },
+      "discovered_from_start": true,
+      "hidden": false,
+      "discovery": {
+        "method": "visit"
+      },
+      "tags": [
+        "port",
+        "repair",
+        "property"
+      ],
+      "clinic_id": "",
+      "node_icon": "node_property",
+      "image": "res://assets/locations/loc_port_ship_repair_v1.png",
+      "road_node": "pr",
+      "entry_transition": "district_port_entry"
+    },
+    {
+      "location_id": "loc_port_barrier",
+      "label_key": "loc.port_barrier",
+      "sector_id": "sector_port",
+      "x": 46.172248803827756,
+      "y": 80.78149920255186,
+      "type": "property",
+      "hours": {
+        "open": 0,
+        "close": 24
+      },
+      "discovered_from_start": true,
+      "hidden": false,
+      "discovery": {
+        "method": "visit"
+      },
+      "tags": [
+        "port",
+        "utilities",
+        "property"
+      ],
+      "clinic_id": "",
+      "node_icon": "node_time_event",
+      "image": "res://assets/locations/loc_port_storm_barrier_v1.png",
+      "road_node": "pb",
+      "entry_transition": "district_port_entry"
+    }
+  ]
+}

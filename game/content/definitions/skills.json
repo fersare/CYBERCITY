@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "trees": [
+    {
+      "tree_id": "strength",
+      "label_key": "tree.strength",
+      "attribute_id": "strength",
+      "branches": [
+        {"branch_id": "heavy_weapons", "label_key": "branch.heavy_weapons", "skills": [{"skill_id": "heavy_weapons_mastery", "label_key": "skill.heavy_weapons_mastery", "description_key": "skill.heavy_weapons_mastery.desc", "max_rank": 5}]},
+        {"branch_id": "melee", "label_key": "branch.melee", "skills": [{"skill_id": "melee_mastery", "label_key": "skill.melee_mastery", "description_key": "skill.melee_mastery.desc", "max_rank": 5}]},
+        {"branch_id": "physical_dominance", "label_key": "branch.physical_dominance", "skills": [{"skill_id": "guard_break", "label_key": "skill.guard_break", "description_key": "skill.guard_break.desc", "max_rank": 3}]}
+      ]
+    },
+    {
+      "tree_id": "agility",
+      "label_key": "tree.agility",
+      "attribute_id": "agility",
+      "branches": [
+        {"branch_id": "reflex", "label_key": "branch.reflex", "skills": [{"skill_id": "firearms", "label_key": "skill.firearms", "description_key": "skill.firearms.desc", "max_rank": 5}, {"skill_id": "driving", "label_key": "skill.driving", "description_key": "skill.driving.desc", "max_rank": 3}]},
+        {"branch_id": "blades", "label_key": "branch.blades", "skills": [{"skill_id": "blade_mastery", "label_key": "skill.blade_mastery", "description_key": "skill.blade_mastery.desc", "max_rank": 5}]},
+        {"branch_id": "stealth", "label_key": "branch.stealth", "skills": [{"skill_id": "stealth_mastery", "label_key": "skill.stealth_mastery", "description_key": "skill.stealth_mastery.desc", "max_rank": 5}]}
+      ]
+    },
+    {
+      "tree_id": "endurance",
+      "label_key": "tree.endurance",
+      "attribute_id": "endurance",
+      "branches": [
+        {"branch_id": "survival", "label_key": "branch.survival", "skills": [{"skill_id": "survival_mastery", "label_key": "skill.survival_mastery", "description_key": "skill.survival_mastery.desc", "max_rank": 5}]},
+        {"branch_id": "armor", "label_key": "branch.armor", "skills": [{"skill_id": "armor_mastery", "label_key": "skill.armor_mastery", "description_key": "skill.armor_mastery.desc", "max_rank": 5}]},
+        {"branch_id": "stamina", "label_key": "branch.stamina", "skills": [{"skill_id": "stamina_mastery", "label_key": "skill.stamina_mastery", "description_key": "skill.stamina_mastery.desc", "max_rank": 5}]}
+      ]
+    },
+    {
+      "tree_id": "technique",
+      "label_key": "tree.technique",
+      "attribute_id": "technique",
+      "branches": [
+        {"branch_id": "engineering", "label_key": "branch.engineering", "skills": [{"skill_id": "engineering", "label_key": "skill.engineering", "description_key": "skill.engineering.desc", "max_rank": 5}, {"skill_id": "cyberware_maintenance", "label_key": "skill.cyberware_maintenance", "description_key": "skill.cyberware_maintenance.desc", "max_rank": 3}]},
+        {"branch_id": "drones", "label_key": "branch.drones", "skills": [{"skill_id": "drone_mastery", "label_key": "skill.drone_mastery", "description_key": "skill.drone_mastery.desc", "max_rank": 3}]},
+        {"branch_id": "weapon_modification", "label_key": "branch.weapon_modification", "skills": [{"skill_id": "weapon_modification", "label_key": "skill.weapon_modification", "description_key": "skill.weapon_modification.desc", "max_rank": 3}]}
+      ]
+    },
+    {
+      "tree_id": "intelligence",
+      "label_key": "tree.intelligence",
+      "attribute_id": "intelligence",
+      "branches": [
+        {"branch_id": "netrunning", "label_key": "branch.netrunning", "skills": [{"skill_id": "netrunning_mastery", "label_key": "skill.netrunning_mastery", "description_key": "skill.netrunning_mastery.desc", "max_rank": 5}]},
+        {"branch_id": "quickhacking", "label_key": "branch.quickhacking", "skills": [{"skill_id": "quickhacking_mastery", "label_key": "skill.quickhacking_mastery", "description_key": "skill.quickhacking_mastery.desc", "max_rank": 5}]},
+        {"branch_id": "information", "label_key": "branch.information", "skills": [{"skill_id": "street_knowledge", "label_key": "skill.street_knowledge", "description_key": "skill.street_knowledge.desc", "max_rank": 3}, {"skill_id": "negotiation", "label_key": "skill.negotiation", "description_key": "skill.negotiation.desc", "max_rank": 3}]}
+      ]
+    },
+    {
+      "tree_id": "neural_integrity",
+      "label_key": "tree.neural_integrity",
+      "attribute_id": "neural_integrity",
+      "branches": [
+        {"branch_id": "stability", "label_key": "branch.stability", "skills": [{"skill_id": "neural_stability", "label_key": "skill.neural_stability", "description_key": "skill.neural_stability.desc", "max_rank": 5}]},
+        {"branch_id": "overclock", "label_key": "branch.overclock", "skills": [{"skill_id": "overclock_mastery", "label_key": "skill.overclock_mastery", "description_key": "skill.overclock_mastery.desc", "max_rank": 3}]},
+        {"branch_id": "cyberware_synchronization", "label_key": "branch.cyberware_synchronization", "skills": [{"skill_id": "cyberware_sync", "label_key": "skill.cyberware_sync", "description_key": "skill.cyberware_sync.desc", "max_rank": 3}]}
+      ]
+    }
+  ]
+}

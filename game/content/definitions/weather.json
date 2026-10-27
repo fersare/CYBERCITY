@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "weather": [
+    {"weather_id":"clear","name":"DESPEJADO","surface_time":1.0,"metro_time":1.0,"risk":1.0,"confidence":1.0},
+    {"weather_id":"rain","name":"LLUVIA","surface_time":1.10,"metro_time":1.0,"risk":1.05,"confidence":1.0},
+    {"weather_id":"fog","name":"NIEBLA","surface_time":1.0,"metro_time":1.0,"risk":1.15,"confidence":0.80},
+    {"weather_id":"storm","name":"TORMENTA","surface_time":1.20,"metro_time":1.15,"risk":1.20,"confidence":0.75},
+    {"weather_id":"blackout","name":"APAGÓN","surface_time":1.0,"metro_time":1.05,"risk":1.25,"confidence":0.65,"unlocks_underground":true}
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "derived_stats": [
+    {"stat_id": "hp", "label_key": "stat.hp", "base": 100, "attribute": "endurance", "per_point": 10},
+    {"stat_id": "stamina", "label_key": "stat.stamina", "base": 80, "attribute": "endurance", "per_point": 8},
+    {"stat_id": "armor", "label_key": "stat.armor", "base": 0, "attribute": "strength", "per_point": 1},
+    {"stat_id": "critical_chance", "label_key": "stat.critical_chance", "base": 5.0, "attribute": "agility", "per_point": 0.5},
+    {"stat_id": "critical_damage", "label_key": "stat.critical_damage", "base": 150.0, "attribute": "technique", "per_point": 1.0},
+    {"stat_id": "attack_speed", "label_key": "stat.attack_speed", "base": 1.0, "attribute": "agility", "per_point": 0.01},
+    {"stat_id": "carry_capacity", "label_key": "stat.carry_capacity", "base": 50, "attribute": "strength", "per_point": 10},
+    {"stat_id": "ram", "label_key": "stat.ram", "base": 4, "attribute": "intelligence", "per_point": 0.5},
+    {"stat_id": "hack_power", "label_key": "stat.hack_power", "base": 0, "attribute": "intelligence", "per_point": 2},
+    {"stat_id": "hack_resistance", "label_key": "stat.hack_resistance", "base": 0, "attribute": "neural_integrity", "per_point": 2},
+    {"stat_id": "neural_capacity", "label_key": "stat.neural_capacity", "base": 50, "attribute": "neural_integrity", "per_point": 5},
+    {"stat_id": "neural_recovery", "label_key": "stat.neural_recovery", "base": 1, "attribute": "neural_integrity", "per_point": 0.1},
+    {"stat_id": "detection", "label_key": "stat.detection", "base": 10, "attribute": "agility", "per_point": -0.2},
+    {"stat_id": "stealth", "label_key": "stat.stealth", "base": 0, "attribute": "agility", "per_point": 0.5},
+    {"stat_id": "movement", "label_key": "stat.movement", "base": 100, "attribute": "agility", "per_point": 2},
+    {"stat_id": "parry_window", "label_key": "stat.parry_window", "base": 0.15, "attribute": "agility", "per_point": 0.005},
+    {"stat_id": "dodge_cost", "label_key": "stat.dodge_cost", "base": 20, "attribute": "agility", "per_point": -0.5, "min_value": 5.0}
+  ]
+}

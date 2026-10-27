@@ -1,0 +1,373 @@
+{
+  "schema_version": 1,
+  "condition_effects": {"pristine": 1.1, "good": 1.0, "used": 0.9, "damaged": 0.75, "unstable": 0.6},
+  "wear": {"max": 100, "damage_penalty_at_full": 0.5},
+  "weapons": [
+    {
+      "weapon_id": "w_kestrel_p9",
+      "label_key": "weapon.w_kestrel_p9",
+      "family": "pistols",
+      "manufacturer": "mfg_kestrel",
+      "quality": "professional",
+      "damage_type": "kinetic",
+      "base_damage": 24,
+      "armor_penetration": 3,
+      "impact": 10,
+      "range_ids": [
+        "close",
+        "mid"
+      ],
+      "stamina_cost": 10,
+      "magazine_size": 12,
+      "ammo_item_id": "ammo_pistol",
+      "mod_slots": [
+        "optic",
+        "barrel",
+        "magazine"
+      ],
+      "combat_action_id": "gear_pistol_shot",
+      "tags": [
+        "ranged",
+        "pistol"
+      ],
+      "condition": "good"
+    },
+    {
+      "weapon_id": "w_volk_snub",
+      "label_key": "weapon.w_volk_snub",
+      "family": "pistols",
+      "manufacturer": "mfg_volk",
+      "quality": "civilian",
+      "damage_type": "kinetic",
+      "base_damage": 18,
+      "armor_penetration": 1,
+      "impact": 8,
+      "range_ids": [
+        "close"
+      ],
+      "stamina_cost": 8,
+      "magazine_size": 6,
+      "ammo_item_id": "ammo_pistol",
+      "mod_slots": [
+        "magazine"
+      ],
+      "combat_action_id": "gear_pistol_shot",
+      "tags": [
+        "ranged",
+        "pistol"
+      ],
+      "condition": "used"
+    },
+    {
+      "weapon_id": "w_onom_exec",
+      "label_key": "weapon.w_onom_exec",
+      "family": "pistols",
+      "manufacturer": "mfg_onom",
+      "quality": "security",
+      "damage_type": "kinetic",
+      "base_damage": 28,
+      "armor_penetration": 5,
+      "impact": 12,
+      "range_ids": [
+        "close",
+        "mid"
+      ],
+      "stamina_cost": 12,
+      "magazine_size": 8,
+      "ammo_item_id": "ammo_pistol",
+      "mod_slots": [
+        "optic",
+        "barrel",
+        "magazine",
+        "firmware"
+      ],
+      "combat_action_id": "gear_pistol_shot",
+      "tags": [
+        "ranged",
+        "pistol"
+      ],
+      "condition": "good"
+    },
+    {
+      "weapon_id": "w_volk_scatter",
+      "label_key": "weapon.w_volk_scatter",
+      "family": "shotguns",
+      "manufacturer": "mfg_volk",
+      "quality": "professional",
+      "damage_type": "kinetic",
+      "base_damage": 46,
+      "armor_penetration": 2,
+      "impact": 30,
+      "range_ids": [
+        "close"
+      ],
+      "stamina_cost": 22,
+      "magazine_size": 4,
+      "ammo_item_id": "ammo_shell",
+      "mod_slots": [
+        "barrel",
+        "magazine"
+      ],
+      "combat_action_id": "gear_shotgun_blast",
+      "tags": [
+        "ranged",
+        "shotgun"
+      ],
+      "condition": "good"
+    },
+    {
+      "weapon_id": "w_kestrel_breacher",
+      "label_key": "weapon.w_kestrel_breacher",
+      "family": "shotguns",
+      "manufacturer": "mfg_kestrel",
+      "quality": "military",
+      "damage_type": "kinetic",
+      "base_damage": 58,
+      "armor_penetration": 4,
+      "impact": 36,
+      "range_ids": [
+        "close"
+      ],
+      "stamina_cost": 26,
+      "magazine_size": 6,
+      "ammo_item_id": "ammo_shell",
+      "mod_slots": [
+        "barrel",
+        "magazine",
+        "internal"
+      ],
+      "combat_action_id": "gear_shotgun_blast",
+      "tags": [
+        "ranged",
+        "shotgun"
+      ],
+      "condition": "good"
+    },
+    {
+      "weapon_id": "w_kestrel_rifle_k7",
+      "label_key": "weapon.w_kestrel_rifle_k7",
+      "family": "rifles",
+      "manufacturer": "mfg_kestrel",
+      "quality": "military",
+      "damage_type": "kinetic",
+      "base_damage": 34,
+      "armor_penetration": 6,
+      "impact": 16,
+      "range_ids": [
+        "mid",
+        "far"
+      ],
+      "stamina_cost": 16,
+      "magazine_size": 30,
+      "ammo_item_id": "ammo_rifle",
+      "mod_slots": [
+        "optic",
+        "barrel",
+        "magazine",
+        "firmware"
+      ],
+      "combat_action_id": "gear_rifle_burst",
+      "tags": [
+        "ranged",
+        "rifle"
+      ],
+      "condition": "good"
+    },
+    {
+      "weapon_id": "w_onom_marksman",
+      "label_key": "weapon.w_onom_marksman",
+      "family": "rifles",
+      "manufacturer": "mfg_onom",
+      "quality": "prototype",
+      "damage_type": "thermal",
+      "base_damage": 42,
+      "armor_penetration": 8,
+      "impact": 14,
+      "range_ids": [
+        "mid",
+        "far"
+      ],
+      "stamina_cost": 20,
+      "magazine_size": 10,
+      "ammo_item_id": "ammo_cell",
+      "mod_slots": [
+        "optic",
+        "barrel",
+        "firmware"
+      ],
+      "combat_action_id": "gear_rifle_burst",
+      "tags": [
+        "ranged",
+        "rifle"
+      ],
+      "condition": "pristine"
+    },
+    {
+      "weapon_id": "w_volk_carbine",
+      "label_key": "weapon.w_volk_carbine",
+      "family": "rifles",
+      "manufacturer": "mfg_volk",
+      "quality": "security",
+      "damage_type": "kinetic",
+      "base_damage": 28,
+      "armor_penetration": 4,
+      "impact": 12,
+      "range_ids": [
+        "close",
+        "mid"
+      ],
+      "stamina_cost": 14,
+      "magazine_size": 24,
+      "ammo_item_id": "ammo_rifle",
+      "mod_slots": [
+        "barrel",
+        "magazine"
+      ],
+      "combat_action_id": "gear_rifle_burst",
+      "tags": [
+        "ranged",
+        "rifle"
+      ],
+      "condition": "good"
+    },
+    {
+      "weapon_id": "w_street_machete",
+      "label_key": "weapon.w_street_machete",
+      "family": "blades",
+      "manufacturer": "mfg_street",
+      "quality": "civilian",
+      "damage_type": "kinetic",
+      "base_damage": 20,
+      "armor_penetration": 2,
+      "impact": 14,
+      "range_ids": [
+        "close"
+      ],
+      "stamina_cost": 10,
+      "magazine_size": 0,
+      "ammo_item_id": "",
+      "mod_slots": [
+        "internal"
+      ],
+      "combat_action_id": "gear_blade_arc",
+      "tags": [
+        "melee",
+        "blade"
+      ],
+      "condition": "used"
+    },
+    {
+      "weapon_id": "w_onom_monoedge",
+      "label_key": "weapon.w_onom_monoedge",
+      "family": "blades",
+      "manufacturer": "mfg_onom",
+      "quality": "prototype",
+      "damage_type": "kinetic",
+      "base_damage": 32,
+      "armor_penetration": 7,
+      "impact": 16,
+      "range_ids": [
+        "close"
+      ],
+      "stamina_cost": 12,
+      "magazine_size": 0,
+      "ammo_item_id": "",
+      "mod_slots": [
+        "internal",
+        "firmware"
+      ],
+      "combat_action_id": "gear_blade_arc",
+      "tags": [
+        "melee",
+        "blade"
+      ],
+      "condition": "pristine"
+    },
+    {
+      "weapon_id": "w_heliox_torchblade",
+      "label_key": "weapon.w_heliox_torchblade",
+      "family": "blades",
+      "manufacturer": "mfg_heliox",
+      "quality": "experimental",
+      "damage_type": "thermal",
+      "base_damage": 36,
+      "armor_penetration": 5,
+      "impact": 18,
+      "range_ids": [
+        "close"
+      ],
+      "stamina_cost": 16,
+      "magazine_size": 0,
+      "ammo_item_id": "",
+      "mod_slots": [
+        "internal",
+        "firmware"
+      ],
+      "combat_action_id": "gear_blade_arc",
+      "tags": [
+        "melee",
+        "blade"
+      ],
+      "condition": "pristine"
+    },
+    {
+      "weapon_id": "w_volk_sledge",
+      "label_key": "weapon.w_volk_sledge",
+      "family": "blunt",
+      "manufacturer": "mfg_volk",
+      "quality": "professional",
+      "damage_type": "kinetic",
+      "base_damage": 30,
+      "armor_penetration": 1,
+      "impact": 34,
+      "range_ids": [
+        "close"
+      ],
+      "stamina_cost": 20,
+      "magazine_size": 0,
+      "ammo_item_id": "",
+      "mod_slots": [
+        "internal"
+      ],
+      "combat_action_id": "training_basic_attack",
+      "tags": [
+        "melee",
+        "blunt"
+      ],
+      "condition": "good"
+    },
+    {
+      "weapon_id": "w_oathkeeper",
+      "label_key": "weapon.w_oathkeeper",
+      "family": "blades",
+      "manufacturer": "mfg_street",
+      "quality": "experimental",
+      "damage_type": "kinetic",
+      "base_damage": 40,
+      "armor_penetration": 9,
+      "impact": 22,
+      "range_ids": [
+        "close"
+      ],
+      "stamina_cost": 14,
+      "magazine_size": 0,
+      "ammo_item_id": "",
+      "mod_slots": [
+        "internal",
+        "firmware"
+      ],
+      "combat_action_id": "gear_blade_arc",
+      "tags": [
+        "melee",
+        "blade",
+        "signature"
+      ],
+      "signature": true,
+      "unlock": {
+        "type": "character_episode",
+        "ref": "episode_oathkeeper"
+      },
+      "condition": "pristine"
+    }
+  ]
+}
