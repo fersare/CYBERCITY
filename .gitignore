@@ -1,0 +1,22 @@
+# Godot generated files
+game/.godot/
+game/android/
+
+# Local exports and reports
+builds/
+reports/
+*.log
+*.tmp
+
+# Local configuration and secrets
+.env
+.env.*
+*.keystore
+*.jks
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

@@ -1,0 +1,183 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+[   0% ] [90m[1mfirst_scan_filesystem[22m | Started Inicialización del proyecto (5 steps)[39m[0m
+[   0% ] [90m[1mfirst_scan_filesystem[22m | Escaneando la estructura del archivo...[39m[0m
+[  16% ] [90m[1mfirst_scan_filesystem[22m | Cargando nombres de clases globales...[39m[0m
+[  33% ] [90m[1mfirst_scan_filesystem[22m | Verificando GDExtensions...[39m[0m
+[  50% ] [90m[1mfirst_scan_filesystem[22m | Creando scripts de carga automática...[39m[0m
+[  66% ] [90m[1mfirst_scan_filesystem[22m | Inicializando plugins...[39m[0m
+[  83% ] [90m[1mfirst_scan_filesystem[22m | Iniciando escaneo de archivos...[39m[0m
+[92m[ DONE ][39m [1mfirst_scan_filesystem[22m
+[0m
+[   0% ] [90m[1mupdate_scripts_classes[22m | Started Registrando clases globales... (2 steps)[39m[0m
+[   0% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  33% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[92m[ DONE ][39m [1mupdate_scripts_classes[22m
+[0m
+[   0% ] [90m[1m_update_scan_actions[22m | Started Escaneando acciones... (50 steps)[39m[0m
+[   0% ] [90m[1m_update_scan_actions[22m | news_city_power_grid.png[39m[0m
+[   1% ] [90m[1m_update_scan_actions[22m | news_corporate_biometric_gate.png[39m[0m
+[   3% ] [90m[1m_update_scan_actions[22m | news_corporate_boardroom.png[39m[0m
+[   5% ] [90m[1m_update_scan_actions[22m | news_corporate_clinic.png[39m[0m
+[   7% ] [90m[1m_update_scan_actions[22m | news_corporate_convoy.png[39m[0m
+[   9% ] [90m[1m_update_scan_actions[22m | news_corporate_data_leak.png[39m[0m
+[  11% ] [90m[1m_update_scan_actions[22m | news_corporate_lockdown.png[39m[0m
+[  13% ] [90m[1m_update_scan_actions[22m | news_corporate_plaza.png[39m[0m
+[  15% ] [90m[1m_update_scan_actions[22m | news_corporate_product_launch.png[39m[0m
+[  17% ] [90m[1m_update_scan_actions[22m | news_corporate_security_archive.png[39m[0m
+[  19% ] [90m[1m_update_scan_actions[22m | news_corporate_server_atrium.png[39m[0m
+[  21% ] [90m[1m_update_scan_actions[22m | news_corporate_tower_fire.png[39m[0m
+[  23% ] [90m[1m_update_scan_actions[22m | news_corporate_transit_hub.png[39m[0m
+[  25% ] [90m[1m_update_scan_actions[22m | news_cyberware_malfunction.png[39m[0m
+[  27% ] [90m[1m_update_scan_actions[22m | news_frsare_pursuit.png[39m[0m
+[  29% ] [90m[1m_update_scan_actions[22m | news_heliox_energy_incident.png[39m[0m
+[  31% ] [90m[1m_update_scan_actions[22m | news_hospital_overflow.png[39m[0m
+[  33% ] [90m[1m_update_scan_actions[22m | news_industrial_accident.png[39m[0m
+[  35% ] [90m[1m_update_scan_actions[22m | news_industrial_fabrication.png[39m[0m
+[  37% ] [90m[1m_update_scan_actions[22m | news_industrial_freight_rail.png[39m[0m
+[  39% ] [90m[1m_update_scan_actions[22m | news_industrial_maintenance_drones.png[39m[0m
+[  41% ] [90m[1m_update_scan_actions[22m | news_industrial_power_plant.png[39m[0m
+[  43% ] [90m[1m_update_scan_actions[22m | news_industrial_pumping_station.png[39m[0m
+[  45% ] [90m[1m_update_scan_actions[22m | news_industrial_scrap_yard.png[39m[0m
+[  47% ] [90m[1m_update_scan_actions[22m | news_industrial_worker_strike.png[39m[0m
+[  49% ] [90m[1m_update_scan_actions[22m | news_kestrel_patrol.png[39m[0m
+[  50% ] [90m[1m_update_scan_actions[22m | news_metro_service_disruption.png[39m[0m
+[  52% ] [90m[1m_update_scan_actions[22m | news_network_blackout.png[39m[0m
+[  54% ] [90m[1m_update_scan_actions[22m | news_onom_executive_event.png[39m[0m
+[  56% ] [90m[1m_update_scan_actions[22m | news_port_container_market.png[39m[0m
+[  58% ] [90m[1m_update_scan_actions[22m | news_port_customs_inspection.png[39m[0m
+[  60% ] [90m[1m_update_scan_actions[22m | news_port_ship_repair.png[39m[0m
+[  62% ] [90m[1m_update_scan_actions[22m | news_port_storm_barrier.png[39m[0m
+[  64% ] [90m[1m_update_scan_actions[22m | news_street_alley_drone.png[39m[0m
+[  66% ] [90m[1m_update_scan_actions[22m | news_street_clinic.png[39m[0m
+[  68% ] [90m[1m_update_scan_actions[22m | news_street_housing_blackout.png[39m[0m
+[  70% ] [90m[1m_update_scan_actions[22m | news_street_memorial.png[39m[0m
+[  72% ] [90m[1m_update_scan_actions[22m | news_street_metro_platform.png[39m[0m
+[  74% ] [90m[1m_update_scan_actions[22m | news_street_missing_person.png[39m[0m
+[  76% ] [90m[1m_update_scan_actions[22m | news_street_neon_market.png[39m[0m
+[  78% ] [90m[1m_update_scan_actions[22m | news_street_nightlife.png[39m[0m
+[  80% ] [90m[1m_update_scan_actions[22m | news_street_protest.png[39m[0m
+[  82% ] [90m[1m_update_scan_actions[22m | news_street_rain_traffic.png[39m[0m
+[  84% ] [90m[1m_update_scan_actions[22m | news_street_rooftop_antenna.png[39m[0m
+[  86% ] [90m[1m_update_scan_actions[22m | news_street_vendor_row.png[39m[0m
+[  88% ] [90m[1m_update_scan_actions[22m | news_surveillance_swarm.png[39m[0m
+[  90% ] [90m[1m_update_scan_actions[22m | news_vitara_biotech_lab.png[39m[0m
+[  92% ] [90m[1m_update_scan_actions[22m | news_volk_shipment.png[39m[0m
+[  94% ] [90m[1m_update_scan_actions[22m | news_water_ration_queue.png[39m[0m
+[  96% ] [90m[1m_update_scan_actions[22m | news_weather_anomaly.png[39m[0m
+[92m[ DONE ][39m [1m_update_scan_actions[22m
+[0m
+[   0% ] [90m[1mreimport[22m | Started (Re)Importación de Assets (50 steps)[39m[0m
+[   0% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[   1% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[   3% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[   5% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[   7% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[   9% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  11% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  13% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  15% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  17% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  19% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  21% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  23% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  25% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  27% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  29% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  31% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  33% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  35% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  37% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  39% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  41% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  43% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  45% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  47% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  49% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  50% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  52% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  54% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  56% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  58% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  60% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  62% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  64% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  66% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  68% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  70% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  72% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  74% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  76% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  78% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  80% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  82% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  84% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  86% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  88% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  90% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  92% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  94% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  96% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[   0% ] [90m[1mreimport[22m | Ejecutando operaciones de pre-reimportación...[39m[0m
+[   0% ] [90m[1mreimport[22m | news_kestrel_patrol.png[39m[0m
+[   1% ] [90m[1mreimport[22m | news_metro_service_disruption.png[39m[0m
+[   3% ] [90m[1mreimport[22m | news_network_blackout.png[39m[0m
+[   5% ] [90m[1mreimport[22m | news_onom_executive_event.png[39m[0m
+[   7% ] [90m[1mreimport[22m | news_port_container_market.png[39m[0m
+[   9% ] [90m[1mreimport[22m | news_port_customs_inspection.png[39m[0m
+[  11% ] [90m[1mreimport[22m | news_port_ship_repair.png[39m[0m
+[  13% ] [90m[1mreimport[22m | news_port_storm_barrier.png[39m[0m
+[  15% ] [90m[1mreimport[22m | news_street_alley_drone.png[39m[0m
+[  17% ] [90m[1mreimport[22m | news_street_clinic.png[39m[0m
+[  19% ] [90m[1mreimport[22m | news_street_housing_blackout.png[39m[0m
+[  21% ] [90m[1mreimport[22m | news_street_memorial.png[39m[0m
+[  23% ] [90m[1mreimport[22m | news_street_metro_platform.png[39m[0m
+[  25% ] [90m[1mreimport[22m | news_street_missing_person.png[39m[0m
+[  27% ] [90m[1mreimport[22m | news_street_neon_market.png[39m[0m
+[  29% ] [90m[1mreimport[22m | news_street_nightlife.png[39m[0m
+[  31% ] [90m[1mreimport[22m | news_street_protest.png[39m[0m
+[  33% ] [90m[1mreimport[22m | news_street_rain_traffic.png[39m[0m
+[  35% ] [90m[1mreimport[22m | news_street_rooftop_antenna.png[39m[0m
+[  37% ] [90m[1mreimport[22m | news_street_vendor_row.png[39m[0m
+[  39% ] [90m[1mreimport[22m | news_surveillance_swarm.png[39m[0m
+[  41% ] [90m[1mreimport[22m | news_vitara_biotech_lab.png[39m[0m
+[  43% ] [90m[1mreimport[22m | news_volk_shipment.png[39m[0m
+[  45% ] [90m[1mreimport[22m | news_water_ration_queue.png[39m[0m
+[  47% ] [90m[1mreimport[22m | news_weather_anomaly.png[39m[0m
+[  49% ] [90m[1mreimport[22m | news_city_power_grid.png[39m[0m
+[  50% ] [90m[1mreimport[22m | news_corporate_biometric_gate.png[39m[0m
+[  52% ] [90m[1mreimport[22m | news_corporate_boardroom.png[39m[0m
+[  54% ] [90m[1mreimport[22m | news_corporate_clinic.png[39m[0m
+[  56% ] [90m[1mreimport[22m | news_corporate_convoy.png[39m[0m
+[  58% ] [90m[1mreimport[22m | news_corporate_data_leak.png[39m[0m
+[  60% ] [90m[1mreimport[22m | news_corporate_lockdown.png[39m[0m
+[  62% ] [90m[1mreimport[22m | news_corporate_plaza.png[39m[0m
+[  64% ] [90m[1mreimport[22m | news_corporate_product_launch.png[39m[0m
+[  66% ] [90m[1mreimport[22m | news_corporate_security_archive.png[39m[0m
+[  68% ] [90m[1mreimport[22m | news_corporate_server_atrium.png[39m[0m
+[  70% ] [90m[1mreimport[22m | news_corporate_tower_fire.png[39m[0m
+[  72% ] [90m[1mreimport[22m | news_corporate_transit_hub.png[39m[0m
+[  74% ] [90m[1mreimport[22m | news_cyberware_malfunction.png[39m[0m
+[  76% ] [90m[1mreimport[22m | news_frsare_pursuit.png[39m[0m
+[  78% ] [90m[1mreimport[22m | news_heliox_energy_incident.png[39m[0m
+[  80% ] [90m[1mreimport[22m | news_hospital_overflow.png[39m[0m
+[  82% ] [90m[1mreimport[22m | news_industrial_accident.png[39m[0m
+[  84% ] [90m[1mreimport[22m | news_industrial_fabrication.png[39m[0m
+[  86% ] [90m[1mreimport[22m | news_industrial_freight_rail.png[39m[0m
+[  88% ] [90m[1mreimport[22m | news_industrial_maintenance_drones.png[39m[0m
+[  90% ] [90m[1mreimport[22m | news_industrial_power_plant.png[39m[0m
+[  92% ] [90m[1mreimport[22m | news_industrial_pumping_station.png[39m[0m
+[  94% ] [90m[1mreimport[22m | news_industrial_scrap_yard.png[39m[0m
+[  96% ] [90m[1mreimport[22m | news_industrial_worker_strike.png[39m[0m
+[  98% ] [90m[1mreimport[22m | Finalizando la importación de recursos...[39m[0m
+[92m[ DONE ][39m [1mreimport[22m
+[0m
+[   0% ] [90m[1mreimport[22m | Started (Re)Importación de Assets (50 steps)[39m[0m
+[   0% ] [90m[1mreimport[22m | Ejecutando operaciones post-reimportación...[39m[0m
+[92m[ DONE ][39m [1mreimport[22m
+[0m
+[   0% ] [90m[1mloading_editor_layout[22m | Started Cargando editor (5 steps)[39m[0m
+[   0% ] [90m[1mloading_editor_layout[22m | Cargando diseño del editor...[39m[0m
+[  16% ] [90m[1mloading_editor_layout[22m | Cargando docks...[39m[0m
+[92m[ DONE ][39m [1mloading_editor_layout[22m
+[0m
